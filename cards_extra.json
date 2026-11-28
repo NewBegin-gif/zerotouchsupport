@@ -2518,7 +2518,7 @@
   ],
   "price": "$362",
   "price_note": "Visitors Premium · per location per month, billed annually",
-  "verified": "2026-10-04",
+  "verified": "2026-11-28",
   "catch": "None of the prices on that page is a price you can budget from.",
   "best": "Companies with a real office and a front desk problem: visitor compliance, desk booking and deliveries in one system."
  },
@@ -6303,7 +6303,7 @@
   ],
   "price": "$29",
   "price_note": "500-credit plan… · per month",
-  "verified": "2026-10-03",
+  "verified": "2026-11-28",
   "catch": "The credit model plus US carrier (10DLC) fees and per-number/per-seat add-ons mean the sticker isn't the whole bill, and SMS marketing only works with genuine opt-in and a real offer, not blasting a cold list.",
   "best": "US businesses that want straightforward, compliant SMS marketing and two-way texting with rollover credits."
  },
@@ -7403,7 +7403,7 @@
   ],
   "price": "$29",
   "price_note": "from · a month, or $22 billed yearly at 25% off",
-  "verified": "2026-10-03",
+  "verified": "2026-11-25",
   "catch": "The entry price is high for a landing-page tool, and the visitor caps bite if a campaign takes off.",
   "best": "PPC specialists and agencies running paid campaigns who want A/B testing and Smart Traffic (AI routing each visitor to the best-converting variant)."
  },
@@ -7448,11 +7448,16 @@
     "🧩",
     "Add-ons extra",
     "addons_extra"
+   ],
+   [
+    "📅",
+    "Annual commit",
+    "annual_lock"
    ]
   ],
   "price": "$399",
   "price_note": "Core · per month excluding tax, and it includes only 3 users and 100 sales…",
-  "verified": "2026-10-04",
+  "verified": "2026-11-28",
   "catch": "The 100 sales orders a month included on both bundles is the number that decides your bill, not the $399.",
   "best": "Manufacturers and wholesalers who have outgrown spreadsheets and need real-time stock across multiple warehouses, with batch and serial tracking."
  },
