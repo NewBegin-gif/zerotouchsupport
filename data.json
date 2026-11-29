@@ -3464,15 +3464,6 @@
   "platform": "shopify"
  },
  {
-  "name": "Helm",
-  "category": "Analytics",
-  "domain": "pactai.app",
-  "desc": "Shopify business-intelligence app (sold on the vendor's own site under the GrowGiant brand, by PactAI, LLC of Texas) that reads Shopify, QuickBooks Online, Meta Ads, Google Ads and GA4 together and flags what is costing money: discount and pricing drift, unexplained cost movements, inventory risk, ad performance deteriorating beyond normal variation, and sales anomalies against day, week, month and last year. Adds a drag-and-drop KPI dashboard, scenario modelling and a recurring management review. Integrations are read-only; the listing requests view permissions only. Launched 7 September 2026, still no reviews as of 16 Sep 2026.",
-  "link": "https://aibuildermarketplace.com/b2b/helm-review/",
-  "platform": "shopify",
-  "brand": "Helm (GrowGiant)"
- },
- {
   "name": "PhotoGenerator",
   "category": "Design & Content",
   "domain": "photogenerator.ai",
@@ -5150,7 +5141,7 @@
   "category": "E-commerce",
   "domain": "apps.shopify.com",
   "desc": "Shopify app that hides prices behind an Add to quote button, lets merchants build quotes with custom prices and PO numbers, and converts them into draft orders.",
-  "link": "https://apps.shopify.com/"
+  "link": "https://aibuildermarketplace.com/b2b/bss-b2b-request-a-quote-review/"
  },
  {
   "name": "KeepCart",
@@ -5206,5 +5197,27 @@
   "domain": "pabbly.com",
   "desc": "Workflow automation tool that connects apps with webhooks, formatters and API steps. Only actions on outside apps count as tasks, and there is a free plan.",
   "link": "https://aibuildermarketplace.com/b2b/pabbly-connect-review/"
+ },
+ {
+  "name": "Reviewers.com",
+  "category": "E-commerce",
+  "domain": "reviewers.com",
+  "desc": "Shopify app that gets video reviews from real US shoppers who order your product with a free code, with a free first campaign of up to 10 videos.",
+  "link": "https://aibuildermarketplace.com/b2b/reviewers-com-review/",
+  "platform": "shopify"
+ },
+ {
+  "name": "Guideflow",
+  "category": "Sales & CRM",
+  "domain": "guideflow.com",
+  "desc": "Interactive product demo builder: turn screenshots, video or slides into a clickable demo with hotspots, share it by link or embed, and add lead forms and analytics on paid plans.",
+  "link": "https://aibuildermarketplace.com/b2b/guideflow-review/"
+ },
+ {
+  "name": "WiseStamp",
+  "category": "IT & Productivity",
+  "domain": "wisestamp.com",
+  "desc": "Email signature maker for individuals and teams: design a branded signature from templates and install it in Gmail or Outlook, with directory sync and banners on team plans.",
+  "link": "https://aibuildermarketplace.com/b2b/wisestamp-review/"
  }
 ]
