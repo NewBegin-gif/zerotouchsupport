@@ -11829,5 +11829,38 @@
   "verified": "2026-11-28",
   "catch": "Shopify app that gets video reviews from real buyers; the first campaign of up to 10 videos is free, then $150 a month.",
   "best": "Shopify brands that want video reviews from US shoppers and are ready to give the product away."
+ },
+ "Guideflow": {
+  "flags": [
+   [
+    "🆓",
+    "Free tier",
+    "free_tier"
+   ]
+  ],
+  "price": "$40",
+  "price_note": "Solo · Solo $40 a month on guideflow.com/pricing, read 29 November…",
+  "verified": "2026-11-29",
+  "catch": "Interactive product demo builder: upload screenshots, video or slides and share a clickable demo link in minutes; click capture needs the extension.",
+  "best": "Product marketers and sales teams who want a clickable demo from screenshots or video without a developer."
+ },
+ "WiseStamp": {
+  "flags": [
+   [
+    "🪑",
+    "Per-seat pricing",
+    "per_seat"
+   ],
+   [
+    "🧩",
+    "Add-ons extra",
+    "addons_extra"
+   ]
+  ],
+  "price": "$9",
+  "price_note": "Pro+ · Pro+ $9 a month billed $108 yearly on wisestamp.com/pricing, read…",
+  "verified": "2026-11-29",
+  "catch": "Email signature maker with a 14 day trial and no card; copying the signature out needs a paid plan or the Chrome extension.",
+  "best": "Individuals and small teams who want a designed, consistent email signature without writing HTML."
  }
 }
