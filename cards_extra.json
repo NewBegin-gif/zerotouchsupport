@@ -577,7 +577,7 @@
   ],
   "price": "$129",
   "price_note": "from · a month, billed annually (a stated $360/yr saving), 5 seats",
-  "verified": "2026-10-07",
+  "verified": "2026-11-29",
   "catch": "Two honest notes. It's credit-metered: AI credits and brand-tracking slots cap what you can generate and monitor, so a heavy user burns through Core's allowance and steps up to Plus.",
   "best": "Performance marketers and creative teams that want competitor ad research and AI ad-creative generation for Meta and TikTok in one platform."
  },
@@ -734,8 +734,8 @@
  },
  "BabyLoveGrowth": {
   "price": "€99",
-  "price_note": "from · a month, or €49–€59 billed yearly",
-  "verified": "2026-10-07",
+  "price_note": "from · a month, or €59 billed yearly",
+  "verified": "2026-11-29",
   "catch": "The honest concern here isn't the price: it's the model, and the guarantee that is supposed to cover you if the model fails.",
   "coupon": {
    "code": "GROW20",
@@ -1794,7 +1794,7 @@
   ],
   "price": "$239",
   "price_note": "from · a month at 1,000 MAU billed yearly ($298.75 monthly)",
-  "verified": "2026-10-07",
+  "verified": "2026-11-29",
   "catch": "The pricing cliff is the honest headline: from a 100-MAU free tier straight to ~$239/mo is a brutal jump for an early-stage app, and users report plan structures changing under them.",
   "best": "Product teams that want proven in-app text/voice/video chat with SDKs for every major framework, without building messaging infrastructure themselves."
  },
@@ -3899,7 +3899,7 @@
   ],
   "price": "$12",
   "price_note": "from · per user a month billed annually, or $15 monthly (up to 5 users)",
-  "verified": "2026-10-07",
+  "verified": "2026-11-29",
   "catch": "Same honest math as most budget VoIP: the plan buys the platform, the meter buys the conversations: per-minute and per-SMS charges land on top of every seat, so the comparison that matters is call-rate-per-country at your volume.",
   "coupon": {
    "code": "KRISPBLK15OTD",
@@ -8240,13 +8240,6 @@
   "catch": "A free app from RoarTheme does the core job, so the $4.99 buys player controls, extra sources and AI-generated seasonal tracks, not the background music itself.",
   "best": "Shopify merchants who want seasonal or ambient audio on the storefront, want a say in how the player looks and behaves."
  },
- "Helm": {
-  "price": "$129",
-  "price_note": "from · a month or $1,299 a year via the Shopify App Store, 7-day free trial",
-  "verified": "2026-10-04",
-  "catch": "Four weeks old and still trading under more than one name.",
-  "best": "Nobody for now: we do not recommend Helm while its app opens an AI video editor and not the analytics dashboard its listing describes (checked 17 November 2026)."
- },
  "PhotoGenerator": {
   "flags": [
    [
@@ -8931,7 +8924,7 @@
  "Bold Upsell": {
   "price": "$4.99",
   "price_note": "Shopify Basic · per month, the price follows your Shopify plan: $24.99 on Grow…",
-  "verified": "2026-10-06",
+  "verified": "2026-11-29",
   "catch": "The price follows your Shopify plan, not your use: $4.99 on Basic but $74.99 on Advanced for the same features, and checkout offers only on Plus at $399.99 a month.",
   "best": "Shopify stores on the Basic or Grow plan that want upsells, cross-sells, free gifts and post-purchase offers across product page."
  },

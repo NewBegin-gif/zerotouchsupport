@@ -392,7 +392,7 @@
    "entry_price": "$239",
    "entry_price_terms": "a month at 1,000 MAU billed yearly ($298.75 monthly)",
    "pricing_status": "public",
-   "price_note": "(re-verified 2026-08-17 and 2026-10-07 against CometChat's own machine-readable pricing reference, which they publish for AI agents and last verified themselves on 2026-05-20, and on 2026-10-07 also against the live pricing page; USD) Build is free for development: all features, up to 100 users and 25 concurrent connections, no card. Paid Chat plans are priced by monthly active users. Billed yearly, shown as a monthly equivalent: at 1,000 MAU Basic is $239 and Advanced $359; at 10,000 MAU Basic $299, Advanced $399 and Enterprise $999; at 25,000 MAU $699 and $949; at 50,000 MAU $1,349 and $1,649. Paying monthly costs 25% more — $298.75 and $448.75 at 1,000 MAU; the 'Save 20%' on the toggle is the same gap measured from the monthly price. Above 50,000 MAU everything is quote-only. Concurrency is included at 5% of your MAU on Basic and Advanced and 10% on Enterprise. On overage CometChat charges $0.10 per extra MAU (falling at higher tiers) or $1 per extra concurrent connection — and where both are exceeded it bills the higher of the two, not both. Enterprise has no listed overage; usage above the plan is upgraded to the appropriate plan instead. Messages and storage are unlimited on every plan, and message retention is 6 months across the board, extendable at extra cost.",
+   "price_note": "(re-verified 2026-08-17, 2026-10-07 and 2026-11-29 against CometChat's own machine-readable pricing reference at cometchat.com/pricing.md, which on 29 November said CometChat last verified it on 2026-11-19, and against the live pricing page; USD) Build is free for development: all features, up to 100 users and 25 concurrent connections, no card. Paid Chat plans are priced by monthly active users. Billed yearly, shown as a monthly equivalent: at 1,000 MAU Basic is $239 and Advanced $359; at 10,000 MAU Basic $299, Advanced $399 and Enterprise $999; at 25,000 MAU $699 and $949; at 50,000 MAU $1,349 and $1,649. Paying monthly costs 25% more — $298.75 and $448.75 at 1,000 MAU; the 'Save 20%' on the toggle is the same gap measured from the monthly price. Above 50,000 MAU everything is quote-only. Concurrency is included at 5% of your MAU on Basic and Advanced and 10% on Enterprise. On overage CometChat charges $0.10 per extra MAU (falling at higher tiers) or $1 per extra concurrent connection — and where both are exceeded it bills the higher of the two, not both. Enterprise has no listed overage; usage above the plan is upgraded to the appropriate plan instead. Messages and storage are unlimited on every plan, and message retention is 6 months across the board, extendable at extra cost. On 29 November 2026 the reference also explains that peak concurrent connections are measured per app, aggregated by day, with the highest day of the month counting, and it lists four product families: Chat & Messaging, Voice & Video Calling, AI Agents and Bring Your Own Agent. The Chat amounts above were unchanged.",
    "flags": [
     {
      "flag": "usage_metered",
@@ -400,7 +400,7 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-07"
+     "verified_at": "2026-11-29"
     },
     {
      "flag": "addons_extra",
@@ -408,7 +408,7 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-07"
+     "verified_at": "2026-11-29"
     },
     {
      "flag": "free_tier",
@@ -416,11 +416,11 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-07"
+     "verified_at": "2026-11-29"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-07",
+   "price_verified_at": "2026-11-29",
    "first_observed_at": "2026-08-17"
   },
   {
@@ -944,15 +944,15 @@
    "entry_price": "$12",
    "entry_price_terms": "per user a month billed annually, or $15 monthly (up to 5 users)",
    "pricing_status": "public",
-   "price_note": "(re-verified 2026-08-17 and 2026-10-07 against the vendor's own pricing page) Since our August reading the plans have been renamed and a tier added: Starter $12 per user/mo billed annually or $15 monthly, for teams up to 5 users; Advance $32 or $40, up to 50 users; Max $48 or $60, with no member limit; Enterprise custom, quoted as volume pricing for 50+ seats. Annual saves 20%, which the page puts at $36, $96 and $144 per user a year; that checks out against the monthly rates. Each plan includes one free US, Canadian or UK number per user, $1 of testing credit, and a monthly allowance per user: Starter 200 outbound and 200 inbound call minutes and 100 SMS segments; Advance 1,000, 1,000 and 500; Max unlimited calling under a fair-usage policy and 1,000 segments. SMS allowances are pooled across the users on a plan, and the included calling covers local numbers in the US, Canada, UK and Australia. Additional calls, SMS and numbers are billed at usage rates from a separate credit balance. US business texting needs A2P 10DLC registration at the same price on every plan: $4.50 brand registration and $15 campaign vetting, one-off, plus $1.50 a month for a low-volume campaign or $2 a month for a sole-proprietor campaign. Subscriptions carry a 14-day unconditional refund; add-ons, numbers and credits are non-refundable.",
+   "price_note": "(re-verified 2026-08-17, 2026-10-07 and 2026-11-29 against the vendor's own pricing page) Since our August reading the plans have been renamed and a tier added: Starter $12 per user/mo billed annually or $15 monthly, for teams up to 5 users; Advance $32 or $40, up to 50 users; Max $48 or $60, with no member limit; Enterprise custom, quoted as volume pricing for 50+ seats. Annual saves 20%, which the page puts at $36, $96 and $144 per user a year; that checks out against the monthly rates. Each plan includes one free US, Canadian or UK number per user, $1 of testing credit, and a monthly allowance per user: Starter 200 outbound and 200 inbound call minutes and 100 SMS segments; Advance 1,000, 1,000 and 500; Max unlimited calling under a fair-usage policy and 1,000 segments. SMS allowances are pooled across the users on a plan, and the included calling covers local numbers in the US, Canada, UK and Australia. Additional calls, SMS and numbers are billed at usage rates from a separate credit balance. US business texting needs A2P 10DLC registration at the same price on every plan: $4.50 brand registration and $15 campaign vetting, one-off, plus $1.50 a month for a low-volume campaign or $2 a month for a sole-proprietor campaign. Subscriptions carry a 14-day unconditional refund; add-ons, numbers and credits are non-refundable. Read again on 29 November 2026, every amount is unchanged, including the A2P 10DLC fees. The cards now add that the included inbound minutes cover 'eligible inbound calling on routes priced at $0.025/minute or less', that Max includes unlimited inbound as well as outbound calling under the fair-usage policy, and that call and SMS functions are limited until KYC verification is done; numbers outside the US, Canada and the UK need a purchase fee and carrier document checks.",
    "flags": [
     {
      "flag": "per_seat",
-     "evidence": "(re-verified 2026-08-17 and 2026-10-07 against the vendor's own pricing page) Since our August reading the plans have been renamed and a tier added: Starter $12 per user/mo billed annually or $15 monthly, for teams up to 5 users; Advance $32 or $40, up to 50 users; Max $48 or $60, with no member limit; Enterprise custom, quoted as volume pricing for 50+ seats.",
-     "evidence_excerpt": "(re-verified 2026-08-17 and 2026-10-07 against the vendor's own pricing page) Since our August reading the plans have been renamed and a tier added: Starter $12 per user/mo billed annually or $15 mon…",
+     "evidence": "(re-verified 2026-08-17, 2026-10-07 and 2026-11-29 against the vendor's own pricing page) Since our August reading the plans have been renamed and a tier added: Starter $12 per user/mo billed annually or $15 monthly, for teams up to 5 users; Advance $32 or $40, up to 50 users; Max $48 or $60, with no member limit; Enterprise custom, quoted as volume pricing for 50+ seats.",
+     "evidence_excerpt": "(re-verified 2026-08-17, 2026-10-07 and 2026-11-29 against the vendor's own pricing page) Since our August reading the plans have been renamed and a tier added: Starter $12 per user/mo billed annuall…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-07"
+     "verified_at": "2026-11-29"
     },
     {
      "flag": "usage_metered",
@@ -960,7 +960,7 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-07"
+     "verified_at": "2026-11-29"
     },
     {
      "flag": "addons_extra",
@@ -968,11 +968,11 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-07"
+     "verified_at": "2026-11-29"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-07",
+   "price_verified_at": "2026-11-29",
    "first_observed_at": "2026-08-17"
   },
   {
