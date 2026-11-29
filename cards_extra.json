@@ -1907,7 +1907,7 @@
   ],
   "price": "$29",
   "price_note": "from · per month, 1 user, unlimited usage",
-  "verified": "2026-10-09",
+  "verified": "2026-11-29",
   "catch": "It's deliberately narrow (instant, no-download screen sharing for sales calls) so it's excellent at that one job and thin everywhere else: no full video-conferencing suite, no deep collaboration or webinar tooling.",
   "best": "Sales reps, insurance agents and consultants who need prospects to view a screen instantly with no download or install, on any device.",
   "pw": "price held",
@@ -1947,7 +1947,7 @@
   ],
   "price": "$49",
   "price_note": "from · a month for one user",
-  "verified": "2026-10-10",
+  "verified": "2026-11-29",
   "catch": "This is business-in-a-box software for starting a credit-repair company, not a tool that repairs your own credit: the price only makes sense if you're actually building a client business on it.",
   "best": "Entrepreneurs building or running a credit-repair business who need client management, dispute automation and done-for-you letter workflows."
  },
@@ -2122,7 +2122,7 @@
   ],
   "price": "$59",
   "price_note": "from · a month ($590/yr) per workspace",
-  "verified": "2026-10-09",
+  "verified": "2026-11-29",
   "catch": "'Free' self-hosting isn't free: you own the servers, updates and reliability, and model usage bills separately once the included message credits run out.",
   "best": "Technical teams that want to build and ship LLM apps and agents on a source-available platform they can self-host and control."
  },
@@ -3208,7 +3208,7 @@
     "addons_extra"
    ]
   ],
-  "verified": "2026-09-22",
+  "verified": "2026-11-29",
   "catch": "Pricing runs higher than leaner rivals, onboarding has a learning curve, and some users flag support: it earns its keep at scale, but it's heavy for a single listing.",
   "best": "Hosts with 1-3 listings starting on Guesty Lite (~$9/mo + ~1% per reservation) who may grow into the full property-management platform."
  },
@@ -3370,7 +3370,7 @@
   ],
   "price": "$2.99",
   "price_note": "from · a month (48-month prepaid term, $143.52 upfront), renews at $10.99/mo",
-  "verified": "2026-10-09",
+  "verified": "2026-11-29",
   "catch": "The headline price only holds if you prepay years up front: renewals run several times the intro rate, the number-one complaint.",
   "best": "Budget-conscious owners and side projects that want cheap, decent hosting and will prepay a multi-year term."
  },
@@ -4831,8 +4831,8 @@
   ],
   "price": "$699",
   "price_note": "from · per employee a month",
-  "verified": "2026-10-09",
-  "catch": "Oyster holds a refundable deposit per EOR employee and takes an FX fee when currencies differ, and neither has a published figure, so $699 is the floor.",
+  "verified": "2026-11-29",
+  "catch": "Oyster holds a refundable deposit per EOR employee (at least one month of fees under its terms) and takes an FX fee with no published rate when currencies differ, so $699 is the floor.",
   "best": "Companies hiring their first employees in countries where they have no legal entity."
  },
  "PagePulse": {
@@ -5071,7 +5071,7 @@
   "best": "Solo founders and small teams that want a steady stream of product-marketing videos and posters generated from a product link, without filming anything."
  },
  "Pixel Union": {
-  "verified": "2026-09-27",
+  "verified": "2026-11-29",
   "catch": "A $360 theme on a store with weak product pages or slow images still converts weakly, and heavily customized premium themes take more work to keep updated.",
   "coupon": {
    "code": "TURBOBFCM26 / FLEXBFCM26 / SUPERSTOREBFCM26 / VINOBFCM26",
@@ -5708,7 +5708,7 @@
     "free_tier"
    ]
   ],
-  "verified": "2026-09-26",
+  "verified": "2026-11-29",
   "catch": "A working portrait stack means four plugins at $145-$179 each, $648 in total, and the subscription's credits only roll over while you keep paying.",
   "coupon": {
    "code": "AIBuilder20",
@@ -6119,12 +6119,17 @@
     "usage_metered"
    ],
    [
+    "🧩",
+    "Add-ons extra",
+    "addons_extra"
+   ],
+   [
     "🆓",
     "Free tier",
     "free_tier"
    ]
   ],
-  "verified": "2026-09-19",
+  "verified": "2026-11-29",
   "catch": "Unlimited users on every paid tier is unusual in this category and worth saying first: put your whole crew in without the bill moving.",
   "best": "Trades and service businesses with a crew, where per-user pricing elsewhere punishes you for having enough people: this is one of the few tools in the category that does not."
  },
@@ -7114,7 +7119,7 @@
     "usage_metered"
    ]
   ],
-  "verified": "2026-09-23",
+  "verified": "2026-11-29",
   "catch": "Everything is a meter (per GB, per IP, per 1K responses) so the bill scales with usage.",
   "best": "Data teams scraping at scale (price intelligence, SERP tracking."
  },

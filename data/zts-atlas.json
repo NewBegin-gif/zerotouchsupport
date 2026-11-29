@@ -432,19 +432,19 @@
    "entry_price": "$29",
    "entry_price_terms": "per month, 1 user, unlimited usage",
    "pricing_status": "public",
-   "price_note": "(read on crankwheel.com/pricing, 2026-08-21, re-verified unchanged 2026-10-09) A free plan with no payment details required — unlimited usage for the first 15 days, then up to 15 sessions a month for life. Solo is $29/month for one user with unlimited usage, up to 30 viewers per share and up to 10 video-conferencing participants. Team starts at $99/month for unlimited users sharing 100 meetings a month, rising in steps: Team 200 $194, Team 500 $467, Team 1000 $882, Team 2000 $1,562. Busy User discount plans cost less for a capped number of users — Team 100 at $59 for three users, Team 500 at $287 for fifteen. Enterprise is quoted per year and the page prints no figure. A meeting counts at 40 seconds with a viewer, or when you create a share link or segment, or on an Instant Demo call.",
+   "price_note": "(read on crankwheel.com/pricing, 2026-08-21, re-verified unchanged 2026-10-09 and again for Solo and Team on 2026-11-29) A free plan with no payment details required — unlimited usage for the first 15 days, then up to 15 sessions a month for life. Solo is $29/month for one user with unlimited usage, up to 30 viewers per share and up to 10 video-conferencing participants. Team starts at $99/month for unlimited users sharing 100 meetings a month, rising in steps: Team 200 $194, Team 500 $467, Team 1000 $882, Team 2000 $1,562. Busy User discount plans cost less for a capped number of users — Team 100 at $59 for three users, Team 500 at $287 for fifteen. Enterprise is quoted per year and the page prints no figure. A meeting counts at 40 seconds with a viewer, or when you create a share link or segment, or on an Instant Demo call. On 29 November 2026 the served page still showed Solo at $29 a month and Team from $99 a month with 100 shared meetings, and the same free plan (1 user, 15 meetings a month, 3 viewers per meeting, one-week recording retention). The Team 200 to Team 2000 steps and the Busy User prices are no longer in the served page text, so the figures above for those steps are the ones read on 9 October 2026 and were not re-confirmed.",
    "flags": [
     {
      "flag": "free_tier",
-     "evidence": "(read on crankwheel.com/pricing, 2026-08-21, re-verified unchanged 2026-10-09) A free plan with no payment details required — unlimited usage for the first 15 days, then up to 15 sessions a month for life.",
-     "evidence_excerpt": "(read on crankwheel.com/pricing, 2026-08-21, re-verified unchanged 2026-10-09) A free plan with no payment details required — unlimited usage for the first 15 days, then up to 15 sessions a month for…",
+     "evidence": "(read on crankwheel.com/pricing, 2026-08-21, re-verified unchanged 2026-10-09 and again for Solo and Team on 2026-11-29) A free plan with no payment details required — unlimited usage for the first 15 days, then up to 15 sessions a month for life.",
+     "evidence_excerpt": "(read on crankwheel.com/pricing, 2026-08-21, re-verified unchanged 2026-10-09 and again for Solo and Team on 2026-11-29) A free plan with no payment details required — unlimited usage for the first 1…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-09"
+     "verified_at": "2026-11-29"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-09",
+   "price_verified_at": "2026-11-29",
    "first_observed_at": "2026-08-21"
   },
   {
