@@ -2898,10 +2898,10 @@
     "addons_extra"
    ]
   ],
-  "price": "$1",
-  "price_note": "from · per month for the first year on Lite, then $23/mo",
-  "verified": "2026-10-07",
-  "catch": "Two things multiply the number you first see. The promotional rates end: Lite is $1 a month for the first year and $23 after that, and Plus and Premium are 80% off for three months only.",
+  "price": "$23",
+  "price_note": "Lite · per month at the REGULAR rate",
+  "verified": "2026-11-29",
+  "catch": "Two things multiply the number you first see. The promotional rates end: on 29 November 2026 the page shows 90% off for four months (Lite $2.30, Plus $4.30, Premium $7 a month), after which you pay $23, $43 or $70.",
   "best": "Freelancers and small service firms who bill time and want invoicing that chases payment for them: the client cap is generous enough at Plus for most one-person businesses."
  },
  "Freshchat": {
@@ -3970,7 +3970,7 @@
   ],
   "price": "$18.75",
   "price_note": "from · a month billed yearly",
-  "verified": "2026-10-07",
+  "verified": "2026-11-29",
   "catch": "The Starter caps are where the price really lives: 30 posts per profile and 3 months of analytics run out fast for an active brand, pushing real users toward Growth, so compare at the tier you'll actually need, not the entry price.",
   "best": "Creators and visual-first brands (Instagram/TikTok-centric) that want drag-and-drop visual planning, link-in-bio and scheduling in one."
  },
@@ -4268,7 +4268,7 @@
   ],
   "price": "$20",
   "price_note": "from · per month billed annually ($25 monthly)",
-  "verified": "2026-10-07",
+  "verified": "2026-11-29",
   "catch": "The free plan suits low bill volume, but the value narrows as you scale into paid tiers, and the 2.9% card fee only makes sense when you deliberately float cash on a card.",
   "best": "Small businesses that want to pay bills by bank transfer or card and get paid, starting free with no subscription."
  },
@@ -4604,7 +4604,7 @@
   ],
   "price": "$29",
   "price_note": "from · per month, or $23.20/mo billed annually ($278.40/yr)",
-  "verified": "2026-10-07",
+  "verified": "2026-11-29",
   "catch": "The sticker price buys a credit allowance, not finished video, and the two are easy to confuse.",
   "coupon": {
    "code": "",
@@ -5590,7 +5590,7 @@
   ],
   "price": "$99",
   "price_note": "from · per month billed annually ($1,188/yr), up to $60K tracked ARR",
-  "verified": "2026-10-07",
+  "verified": "2026-11-29",
   "catch": "The advertised $99 is the annual-commitment rate: month-to-month is $149.",
   "best": "B2B SaaS teams with a product-led motion that want to launch an affiliate program and tap an affiliate-discovery network, and are comfortable committing annually."
  },
