@@ -1419,7 +1419,7 @@
   ],
   "price": "$19",
   "price_note": "Hobby · per month when billed annually at $239 a year, for 30 transcribed hours…",
-  "verified": "2026-10-05",
+  "verified": "2026-11-29",
   "catch": "The prices on the page are the annual prices.",
   "best": "Content teams, agencies and serious podcasters with a steady flow of recorded audio or video who want a transcript plus a stack of derived assets (show notes."
  },
@@ -4081,7 +4081,7 @@
   ],
   "price": "$69",
   "price_note": "from · per month ($55 billed yearly) for unlimited users",
-  "verified": "2026-10-05",
+  "verified": "2026-11-29",
   "catch": "The Multichannel plan is priced per user and contact data is a paid credit add-on, so total cost is hard to predict as you scale, and reviews flag support response times and the LinkedIn Chrome-extension's reliability.",
   "best": "Outbound teams that live in cold email and want multichannel sequences, warm-up and a big template community in one tool (unlimited users on the Email plan.",
   "pw": "plans rebuilt Oct 2026",
@@ -4294,6 +4294,11 @@
  "MindStudio": {
   "flags": [
    [
+    "🪑",
+    "Per-seat pricing",
+    "per_seat"
+   ],
+   [
     "🧮",
     "Usage-metered",
     "usage_metered"
@@ -4306,7 +4311,7 @@
   ],
   "price": "$20",
   "price_note": "from · a month plus usage ($16 billed yearly)",
-  "verified": "2026-10-05",
+  "verified": "2026-11-29",
   "catch": "Your real cost is subscription plus model spend, and an agent that loops or processes big documents burns provider credits invisibly until you set limits.",
   "best": "Operators and teams that want to build and deploy real AI agents and workflows visually, across many models, without engineering time."
  },
@@ -4921,7 +4926,7 @@
  "Parim": {
   "price": "£47",
   "price_note": "from · per month monthly starting price.",
-  "verified": "2026-10-05",
+  "verified": "2026-11-29",
   "catch": "Unlimited users sounds like the generous part, and it is, until you notice what replaces per-seat pricing: a bill that scales with shifts scheduled.",
   "best": "Staffing agencies, security firms and event operators with large rosters of shift workers.",
   "pw": "rates withdrawn Nov 2026",
@@ -5084,7 +5089,7 @@
   ],
   "price": "€2.99",
   "price_note": "Starter · per user per month with a 5-user minimum, so the real floor is EUR 14.95",
-  "verified": "2026-10-05",
+  "verified": "2026-11-29",
   "catch": "The €25 monthly platform fee on Plus is the line most comparisons miss.",
   "best": "Shift-based businesses in hospitality and retail with 10 or more staff who need leave management and payroll integration."
  },
