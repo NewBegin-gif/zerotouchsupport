@@ -1,6 +1,6 @@
 # ZeroTouch Support
 
-> Independent reviews of customer support, business phone and AI voice software. 54 full reviews live here as the canonical version, 26 of them tested hands-on by us (listed below with the date and what we measured); prices are read on the vendor's page and dated. Last updated 2026-11-29.
+> Independent reviews of customer support, business phone and AI voice software. 55 full reviews live here as the canonical version, 26 of them tested hands-on by us (listed below with the date and what we measured); prices are read on the vendor's page and dated. Last updated 2026-11-29.
 
 AIBuilder Marketplace and its sister sites are run by Daniel Haket, a former banker. Every price is read on the vendor's own page and dated; every review says who should skip the tool. Affiliate links never change a verdict. Six sites, one owner.
 
@@ -56,7 +56,7 @@ We signed up and ran these tools ourselves. The date is the test date; the line 
 - [Jotform AI Agents](https://zerotouchsupport.com/jotform-ai-agents-review.html): tested 2026-10-09
 - [Freshchat](https://zerotouchsupport.com/freshchat-review.html): tested 2026-10-08
 
-## Reviews (54) — canonical versions
+## Reviews (55) — canonical versions
 - [800.com Review (2026): From $19/mo, Checked Oct 2026](https://zerotouchsupport.com/800-com-review.html): 800.com: Startup $19/mo and Small Business $49/mo. The 250-minute cap on Startup (it was 1,000 in August) matters for any real call volume.
 - [Aircall Review (2026): From $30/mo, Checked Nov 2026](https://zerotouchsupport.com/aircall-review.html): Aircall: Essentials is $30 per license a month and Professional $50, both on annual billing. 'Unlimited calling' covers listed regions, check yours.
 - [Answering Service Care Review (2026): Price & Limits](https://zerotouchsupport.com/answering-service-care-review.html): Answering Service Care: Small Business $179 for 100 minutes, then $1.70. Do the arithmetic before you pick a tier, because their own page does not.
@@ -82,6 +82,7 @@ We signed up and ran these tools ourselves. The date is the test date; the line 
 - [Kixie Review (2026): No Seat Price, and Minutes Bill Apart](https://zerotouchsupport.com/kixie-review.html): Kixie: Texts from $0.011 each ($11 per 1,000) on a registered 10DLC number, inbound free. Read the contract term before you sign.
 - [KrispCall Review (2026): $12/mo Starter, Calls Billed Extra](https://zerotouchsupport.com/krispcall-review.html): KrispCall Starter is $12 per user a month billed yearly ($15 monthly) for up to 5 users, and calls and SMS are metered on top. Who it suits.
 - [Landbot Review (2026): No-Code Chatbots, Free Plan, Starter €32](https://zerotouchsupport.com/landbot-review.html) (tested hands-on): Landbot: Free is €0 for 100 chats a month, one seat, the full builder and templates. Starter keeps Landbot branding and has no own WhatsApp number.
+- [LiveChat Review (2026): Live Chat and AI Agent, Tested](https://zerotouchsupport.com/livechat-review.html): LiveChat, Essential: $19 a month billed yearly, or $25 billed monthly. We tested only a preview chat and the billing screens.
 - [Lucrovox Review (2026): $139 Buys 250 AI Calls a Month](https://zerotouchsupport.com/lucrovox-review.html): Lucrovox: Starter is $139 a month for up to 250 AI-handled calls. The meter is AI-handled calls: Starter’s 250 calls a month is about eight a day.
 - [MK Website Assistant Review (2026): AI Enquiry Bot From £39/mo](https://zerotouchsupport.com/mk-website-assistant-review.html): MK Website Assistant: AI Assistant Plus also costs from £290 and then £59 a month. Prices are "from" amounts, so the final set-up fee can be higher.
 - [NeuroAds Review (Tested Nov 2026): Free Tier, Then $19/mo](https://zerotouchsupport.com/neuroads-review.html) (tested hands-on): NeuroAds: Growth $49 a month or $468 a year (save 20%). Nothing about that is suspicious on its face; new apps have new reviews.

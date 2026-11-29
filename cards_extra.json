@@ -11860,5 +11860,62 @@
   "verified": "2026-11-29",
   "catch": "Email signature maker with a 14 day trial and no card; copying the signature out needs a paid plan or the Chrome extension.",
   "best": "Individuals and small teams who want a designed, consistent email signature without writing HTML."
+ },
+ "Mozello": {
+  "flags": [
+   [
+    "🧮",
+    "Usage-metered",
+    "usage_metered"
+   ],
+   [
+    "📅",
+    "Annual commit",
+    "annual_lock"
+   ],
+   [
+    "🆓",
+    "Free tier",
+    "free_tier"
+   ]
+  ],
+  "price": "€9",
+  "price_note": "Premium · Premium EUR 9 a month billed annually on mozello.com/pricing, read…",
+  "verified": "2026-11-29",
+  "catch": "Website builder with an AI assistant that drafts a home page from a short brief; free plan, paid plans from EUR 9 a month billed annually.",
+  "best": "Small business owners who want a simple website with an AI first draft and a free plan to start on."
+ },
+ "LiveChat": {
+  "flags": [
+   [
+    "🪑",
+    "Per-seat pricing",
+    "per_seat"
+   ]
+  ],
+  "price": "$19",
+  "price_note": "Essential · Essential $19 per user a month billed yearly on livechat.com/pricing…",
+  "verified": "2026-11-29",
+  "catch": "Live chat with an AI agent and human handover (now Text by LiveChat); 14 day trial with no card, from $19 per user a month billed yearly.",
+  "best": "Small online shops and support teams who want live chat on their site with an AI agent and a human handover."
+ },
+ "AIIPWorld": {
+  "flags": [
+   [
+    "🧮",
+    "Usage-metered",
+    "usage_metered"
+   ],
+   [
+    "🆓",
+    "Free tier",
+    "free_tier"
+   ]
+  ],
+  "price": "$19",
+  "price_note": "Starter · Starter $19 a month or $190 a year on aiipworld.com/pricing, read…",
+  "verified": "2026-11-29",
+  "catch": "HTML to PDF, screenshot and URL to PDF render service with a free plan of 100 credits a month; paid plans from $19 a month.",
+  "best": "Developers and small teams who want HTML turned into PDF or screenshots without hosting a headless browser."
  }
 }

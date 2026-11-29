@@ -185,6 +185,22 @@
   "snippet": "<a href=\"https://zerotouchsupport.com/landbot-review.html\"><img src=\"https://zerotouchsupport.com/badges/landbot.svg\" width=\"340\" height=\"115\" alt=\"Landbot hands-on test by ZeroTouch Support, 31 Oct 2026: Vendor claims checked 3; 2 confirmed · 1 not testable; Data export: route checked, file not opened\"></a>"
  },
  {
+  "slug": "livechat",
+  "name": "LiveChat",
+  "review_url": "https://zerotouchsupport.com/livechat-review.html",
+  "badge_svg": "https://zerotouchsupport.com/badges/livechat.svg",
+  "badge_page": "https://zerotouchsupport.com/badges/#livechat",
+  "tested_on": "2026-11-27",
+  "signup_blocked": false,
+  "lines": [
+   "Vendor claims checked: 2",
+   "2 confirmed",
+   "Data export: route checked, file not opened"
+  ],
+  "alt": "LiveChat hands-on test by ZeroTouch Support, 27 Nov 2026: Vendor claims checked 2; 2 confirmed; Data export: route checked, file not opened",
+  "snippet": "<a href=\"https://zerotouchsupport.com/livechat-review.html\"><img src=\"https://zerotouchsupport.com/badges/livechat.svg\" width=\"340\" height=\"115\" alt=\"LiveChat hands-on test by ZeroTouch Support, 27 Nov 2026: Vendor claims checked 2; 2 confirmed; Data export: route checked, file not opened\"></a>"
+ },
+ {
   "slug": "neuroads",
   "name": "NeuroAds",
   "review_url": "https://zerotouchsupport.com/neuroads-review.html",
