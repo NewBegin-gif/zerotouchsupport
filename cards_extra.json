@@ -7925,10 +7925,6 @@
   "price_note": "from · per year for one site",
   "verified": "2026-11-13",
   "catch": "It's a subscription, not a lifetime license: you keep your settings if you stop paying but lose updates and support, and a technically-minded user can get most of the way there with a free caching plugin.",
-  "coupon": {
-   "code": "",
-   "label": "via our link: wP Rocket's own Black Friday sale"
-  },
   "best": "WordPress owners who want near-instant page-speed gains out of the box without touching cache config."
  },
  "Wrike": {
