@@ -4972,7 +4972,7 @@
    ]
   ],
   "price_state": "quote-only",
-  "verified": "2026-09-25",
+  "verified": "2026-11-30",
   "catch": "This is genuine enterprise software with enterprise buying: opaque pricing, demo-first sales and implementation effort: appropriate for portfolio offices planning hundreds of resources, overkill below that.",
   "best": "Enterprise PMOs that plan portfolios around named-resource capacity and need feasibility answers before committing to projects."
  },
@@ -5096,14 +5096,21 @@
  "Plansom": {
   "flags": [
    [
-    "🧮",
-    "Usage-metered",
-    "usage_metered"
+    "🪑",
+    "Per-seat pricing",
+    "per_seat"
+   ],
+   [
+    "🆓",
+    "Free tier",
+    "free_tier"
    ]
   ],
-  "verified": "2026-11-18",
-  "catch": "The thing you cannot check is the price.",
-  "best": "Small teams that want AI-assisted planning and are willing to ask for a quote: the site publishes no price at all."
+  "price": "$28",
+  "price_note": "Pro · per user per month billed monthly",
+  "verified": "2026-11-30",
+  "catch": "The price is now public, but what it buys is not fully spelled out.",
+  "best": "Small teams that want AI to pull priorities out of their inbox and turn goals into plans, and can test the free plan or 14-day trial before paying $28 a user a month."
  },
  "Plesk": {
   "price": "$16.99",
@@ -7000,7 +7007,7 @@
    ]
   ],
   "price_state": "quote-only",
-  "verified": "2026-11-18",
+  "verified": "2026-11-30",
   "catch": "Tellent's modular shape is useful (you can buy just the ATS, or just the HRIS) but nothing is priced in public: every tier on tellent.com/pricing ends in 'Get a demo' (read in a browser on 9 September 2026), and recruitee.com/pricing carries no figures either.",
   "best": "European scale-ups hiring continuously that want a collaborative ATS they can extend with HRIS and performance modules, and can put a sales call in the buying process."
  },
@@ -7555,7 +7562,7 @@
    ]
   ],
   "price_state": "quote-only",
-  "verified": "2026-09-25",
+  "verified": "2026-11-30",
   "catch": "Velora is three acquired products (Keela, Aplos, Raisely) being unified into one platform, and that's the honest watch-out: integration between them is newer than the marketing suggests, so check how deeply the pieces actually connect for your workflow before committing.",
   "best": "Nonprofits that want donor CRM, fund accounting and online fundraising from one vendor, purpose-built for charities rather than adapted business tools."
  },
@@ -8487,7 +8494,7 @@
   ],
   "price": "$10",
   "price_note": "Personal · per user per month billed yearly, one user, no data rooms",
-  "verified": "2026-09-25",
+  "verified": "2026-11-30",
   "catch": "Personal at $10 a month has no data rooms at all: sharing several files behind one link starts on Standard at $45 per user a month, and data-room controls on Advanced at $150.",
   "best": "Founders sharing a pitch deck or running a fundraise, and small deal teams that want a data room with page-level analytics."
  },
@@ -11922,5 +11929,19 @@
   "verified": "2026-11-29",
   "catch": "HTML to PDF, screenshot and URL to PDF render service with a free plan of 100 credits a month; paid plans from $19 a month.",
   "best": "Developers and small teams who want HTML turned into PDF or screenshots without hosting a headless browser."
+ },
+ "Format": {
+  "flags": [
+   [
+    "🧩",
+    "Add-ons extra",
+    "addons_extra"
+   ]
+  ],
+  "price": "$10",
+  "price_note": "Basic · Basic $10 a month billed annually on format.com/pricing, read…",
+  "verified": "2026-11-30",
+  "catch": "Portfolio website builder for photographers and creatives; 14 day trial, paid plans from $10 a month billed annually.",
+  "best": "Photographers and creatives who want a portfolio site with gallery themes and a 14 day trial to start on."
  }
 }
