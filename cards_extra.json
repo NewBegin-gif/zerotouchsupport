@@ -1065,6 +1065,13 @@
   "best": "Email marketers and outbound teams that clean lists regularly and want accurate verification with fair credit mechanics (no expiry, no double-charging)."
  },
  "Brand24": {
+  "flags": [
+   [
+    "🧮",
+    "Usage-metered",
+    "usage_metered"
+   ]
+  ],
   "price": "$199",
   "price_note": "Individual · per month, billed annually",
   "verified": "2026-10-18",
@@ -2598,9 +2605,9 @@
     "usage_metered"
    ],
    [
-    "🆓",
-    "Free tier",
-    "free_tier"
+    "📈",
+    "Renewal jump",
+    "renewal_jump"
    ]
   ],
   "price": "$7",
