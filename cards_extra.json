@@ -11950,5 +11950,19 @@
   "verified": "2026-11-30",
   "catch": "Portfolio website builder for photographers and creatives; 14 day trial, paid plans from $10 a month billed annually.",
   "best": "Photographers and creatives who want a portfolio site with gallery themes and a 14 day trial to start on."
+ },
+ "Revive Social": {
+  "flags": [
+   [
+    "🆓",
+    "Free tier",
+    "free_tier"
+   ]
+  ],
+  "price": "$99",
+  "price_note": "Starter · per year, introductory first-year price for 1 website",
+  "verified": "2026-11-30",
+  "catch": "Re-shares old WordPress posts; $99 the first year, $129 to renew.",
+  "best": "WordPress site owners with a backlog of older posts who want them re-shared to Facebook or X on a schedule, and agencies that need one licence across many client sites."
  }
 }
