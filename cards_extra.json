@@ -1661,7 +1661,7 @@
   ],
   "price": "$19",
   "price_note": "Solo, per user · per month, billed month to month",
-  "verified": "2026-11-23",
+  "verified": "2026-11-30",
   "catch": "The built-in calling is the draw, but call and SMS credits stack on top of the seat price: a '$99' plan can effectively cost ~$160/user once a rep dials 50+ times a day.",
   "coupon": {
    "code": "STACK20",
@@ -1851,6 +1851,11 @@
     "per_seat"
    ],
    [
+    "🧮",
+    "Usage-metered",
+    "usage_metered"
+   ],
+   [
     "🆓",
     "Free tier",
     "free_tier"
@@ -1858,7 +1863,7 @@
   ],
   "price": "$12",
   "price_note": "from · a month, billed annually ($20 billed monthly)",
-  "verified": "2026-09-28",
+  "verified": "2026-11-30",
   "catch": "It searches peer-reviewed literature, which is its strength and its boundary: it can tell you what published studies found, not whether those studies are good.",
   "best": "Researchers, clinicians, students and writers who want evidence-backed answers drawn from peer-reviewed papers instead of the open web."
  },
@@ -5237,7 +5242,7 @@
    ]
   ],
   "price_state": "quote-only",
-  "verified": "2026-10-06",
+  "verified": "2026-11-30",
   "catch": "Pricing is opaque and jumps steeply from Startup to Pro, with seat minimums that push the real cost above the headline per-member rate: you'll need a sales call to price it.",
   "best": "Operations-driven teams that run recurring, checklist-based processes and want them tracked and auditable.",
   "pw": "price held",
@@ -5910,7 +5915,7 @@
    ]
   ],
   "price_state": "quote-only",
-  "verified": "2026-09-30",
+  "verified": "2026-11-30",
   "catch": "Data accuracy is the recurring complaint: independent tests put email deliverability around 74% (20–30% bounce) versus ZoomInfo's ~2–3%, so real cost per usable contact climbs.",
   "best": "Teams that want a huge real-time contact database and AI list-building for less than ZoomInfo, and can tolerate cleaning the data."
  },
@@ -8662,7 +8667,7 @@
   ],
   "price": "$6.99",
   "price_note": "Starter · per month for up to 20,000 bar views, or $67.08 a year",
-  "verified": "2026-10-21",
+  "verified": "2026-11-30",
   "catch": "The bar the listing leads with is not on the free plan.",
   "best": "Shopify merchants who want a free, no-code top bar or rotating bar for shipping terms, offers and store notices."
  },
