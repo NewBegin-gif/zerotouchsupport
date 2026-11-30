@@ -3941,6 +3941,10 @@
   "price_note": "from · per month, billed annually",
   "verified": "2026-11-28",
   "catch": "You trade away the high-end optimisation: no AI traffic routing like Unbounce's Smart Traffic, no real-time collaboration, and thinner technical control (script containers).",
+  "coupon": {
+   "code": "",
+   "label": "via our link: a 60-day free trial through our Landingi link"
+  },
   "best": "Budget-conscious teams, international businesses and anyone needing bulk or programmatic page generation across 29 languages."
  },
  "LangShop": {
@@ -11531,6 +11535,10 @@
   "price_note": "Basic · Per seat per month billed yearly ($12 monthly)",
   "verified": "2026-11-20",
   "catch": "CRM with pipelines, helpdesk, invoicing and projects in one subscription; free plan, paid from $9 per seat a month.",
+  "coupon": {
+   "code": "",
+   "label": "via our link: a longer trial or a discount"
+  },
   "best": "Small sales teams and growing businesses that want a CRM with pipelines, plus helpdesk and invoicing, at a per seat price and a free plan to start."
  },
  "TrueMargin": {
