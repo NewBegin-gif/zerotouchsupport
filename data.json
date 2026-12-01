@@ -700,7 +700,8 @@
   "category": "Marketing",
   "domain": "cloro.dev",
   "link": "https://aibuildermarketplace.com/b2b/cloro-review/",
-  "desc": "API that reads AI search engines (ChatGPT, Gemini, Google AI Mode, Bing AI Mode, AI Overview and Google Search) and returns the sources and citations behind every query as structured JSON."
+  "desc": "API that reads AI search engines (ChatGPT, Gemini, Google AI Mode, Bing AI Mode, AI Overview and Google Search) and returns the sources and citations behind every query as structured JSON.",
+  "brand": "cloro"
  },
  {
   "name": "Close",
