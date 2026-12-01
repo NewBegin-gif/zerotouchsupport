@@ -5255,5 +5255,36 @@
   "domain": "revive.social",
   "desc": "WordPress plugin that automatically shares new and older posts to social networks, with scheduling, message variations and a free version.",
   "link": "https://aibuildermarketplace.com/b2b/revive-social-review/"
+ },
+ {
+  "name": "Tracking Bridge",
+  "category": "E-commerce",
+  "domain": "apps.shopify.com",
+  "desc": "Shopify app that sends conversions to Meta from the browser pixel and the server through the Conversions API, and merges duplicate events.",
+  "link": "https://aibuildermarketplace.com/b2b/tracking-bridge-review/",
+  "platform": "shopify"
+ },
+ {
+  "name": "Proveway PayPal Tracking Sync",
+  "category": "E-commerce",
+  "domain": "apps.shopify.com",
+  "desc": "Shopify app that sends tracking numbers of orders to PayPal and Stripe, with a customer tracking page and a one click sync of past orders.",
+  "link": "https://aibuildermarketplace.com/b2b/proveway-paypal-tracking-sync-review/",
+  "platform": "shopify"
+ },
+ {
+  "name": "EComposer",
+  "category": "E-commerce",
+  "domain": "apps.shopify.com",
+  "desc": "Shopify page builder with a drag and drop editor, 400+ templates, AI page tools and a free plan, for landing, product, home and blog pages.",
+  "link": "https://aibuildermarketplace.com/b2b/ecomposer-review/",
+  "platform": "shopify"
+ },
+ {
+  "name": "AI Studios",
+  "category": "Content & Media",
+  "domain": "aistudios.com",
+  "desc": "AI avatar video tool that turns a script or one sentence into a presenter video and dubs clips into other languages with lip sync.",
+  "link": "https://aibuildermarketplace.com/b2b/ai-studios-review/"
  }
 ]
