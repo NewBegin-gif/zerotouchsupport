@@ -14,7 +14,7 @@
   ],
   "price": "$3.99",
   "price_note": "Individual · per month, regular rate billed annually",
-  "verified": "2026-11-24",
+  "verified": "2026-11-30",
   "catch": "It's the polished, category-leading pick, and it's priced like it: free and cheaper managers exist, so you're paying for the UX, integrations and business controls, not raw functionality.",
   "best": "Teams that want the most polished, secure password manager with solid admin controls and integrations."
  },
@@ -197,7 +197,7 @@
   ],
   "price": "$30",
   "price_note": "Essentials, per licence · per licence per month on annual billing, minimum 3 licences",
-  "verified": "2026-11-24",
+  "verified": "2026-11-30",
   "catch": "Two structural catches: the 3-seat minimum makes the real starting price triple the sticker, and the annual-vs-monthly gap is steep (Professional: $50 vs $70).",
   "best": "Sales and support teams (3+ seats) that want a polished cloud phone system embedded in their CRM/helpdesk, with call routing, analytics and 250+ integrations."
  },
@@ -774,7 +774,7 @@
   ],
   "price": "$14.50",
   "price_note": "Pro · per month billed annually",
-  "verified": "2026-11-24",
+  "verified": "2026-11-30",
   "catch": "The smart-template engine is the feature and the fence: decks look polished with zero design skill precisely because the system constrains you, so pixel-perfect custom layouts and heavy brand exceptions fight the tool.",
   "best": "Founders, sales and small teams that want consistently good-looking decks fast, where design consistency matters more than pixel-level control.",
   "pw": "price up Sep 2026",
@@ -1298,10 +1298,6 @@
   "price_note": "from · per user a month billed annually ($15 monthly)",
   "verified": "2026-10-10",
   "catch": "The subscription is the platform, not the talking: numbers, minutes and SMS meter separately from a credit balance, so an active calling team's real bill sits meaningfully above the per-seat sticker: model a month of your actual call volume before comparing vendors.",
-  "coupon": {
-   "code": "",
-   "label": "via our link: black Friday on Calilio's own pricing page"
-  },
   "best": "Startups and small teams that want a modern, affordable cloud phone system with international numbers and clean dashboards.",
   "pw": "plans rebuilt Aug 2026",
   "pw_soort": "restructure"
@@ -4263,10 +4259,6 @@
   "price_note": "from · per user per month billed yearly ($15.99 monthly), extra hours $0.50",
   "verified": "2026-11-18",
   "catch": "The meter is transcription hours and Pro gives you twenty a month, which is about an hour a working day.",
-  "coupon": {
-   "code": "BLACKFRIDAY2026",
-   "label": "30% off MeetGeek Pro and Business for the first 12 months with…"
-  },
   "best": "People who run many external meetings and need a searchable record: the summaries earn their keep when you cannot remember which of four calls a detail came from."
  },
  "Melio": {
@@ -5089,10 +5081,6 @@
  "Pixel Union": {
   "verified": "2026-11-29",
   "catch": "A $360 theme on a store with weak product pages or slow images still converts weakly, and heavily customized premium themes take more work to keep updated.",
-  "coupon": {
-   "code": "TURBOBFCM26 / FLEXBFCM26 / SUPERSTOREBFCM26 / VINOBFCM26",
-   "label": "20% off one of four Out of the Sandbox themes with the matching…"
-  },
   "best": "Online retailers and larger-catalog stores that want a professionally designed, conversion-focused Shopify storefront without paying for custom development."
  },
  "Planday": {
@@ -5562,10 +5550,6 @@
   "price_note": "from · per month billed yearly ($39 monthly)",
   "verified": "2026-11-03",
   "catch": "The meter is on exporting, not on looking, and that is the number to size before you pick a tier.",
-  "coupon": {
-   "code": "RS50OFF",
-   "label": "50% off new purchases of eligible ReachStream plans and credit…"
-  },
   "best": "Small sales and marketing teams that want a B2B contact database with a published price rather than a quote."
  },
  "Readymode": {
@@ -6388,7 +6372,7 @@
   ],
   "price": "$15",
   "price_note": "Team, per seat · per seat per month billed annually, with a minimum of 3 billable users",
-  "verified": "2026-11-23",
+  "verified": "2026-11-30",
   "catch": "It's a broad, do-everything work-management platform, so the power comes with a learning curve and a per-seat cost that adds up for bigger teams: a single source of truth if you commit, overkill if you just need a task list.",
   "best": "Teams consolidating projects, CRM and operations into one flexible, database-driven work-management platform."
  },
@@ -6712,7 +6696,7 @@
   ],
   "price": "$17",
   "price_note": "from · per month billed yearly ($204)",
-  "verified": "2026-11-23",
+  "verified": "2026-11-30",
   "catch": "There is no free plan after the 14-day trial and no cheaper tier: Pro at $22 a month billed monthly, or $17 billed yearly, per person, is the only self-serve option.",
   "best": "People whose problem is deciding what to do today rather than tracking what exists: it pulls from your existing tools and forces a daily plan, which is the whole product."
  },
@@ -8917,10 +8901,6 @@
   "price_note": "Amethyst… · billed monthly, excluding VAT",
   "verified": "2026-10-20",
   "catch": "Prices on Krystal's site are shown before VAT, so a UK buyer pays 20% more than the plan cards say, and 'unlimited' storage from Emerald up stops at 2,500,000 inodes.",
-  "coupon": {
-   "code": "HIGHFIVER",
-   "label": "£5 a month for the first 12 months"
-  },
   "best": "UK small businesses, freelancers and agencies that want cPanel or managed WordPress hosting with UK-based phone and chat support."
  },
  "Bold Subscriptions": {
@@ -9093,10 +9073,6 @@
   "price_note": "Starter · per month billed yearly",
   "verified": "2026-10-08",
   "catch": "The 14-day trial needs a card and converts automatically; paid charges are non-refundable.",
-  "coupon": {
-   "code": "BFAW40",
-   "label": "40% off Vendoo with the code BFAW40"
-  },
   "best": "Resellers listing on several marketplaces such as eBay, Poshmark, Mercari and Depop who want one inventory with automatic delisting when an item sells."
  },
  "Weblium": {
@@ -9300,10 +9276,6 @@
   "price_note": "Earth Bundle · per year, first year with the 50% introductory price, 1 active site",
   "verified": "2026-11-22",
   "catch": "Checkout add-ons need a paid bundle, and renewals cost double the first year.",
-  "coupon": {
-   "code": "BLACKFRIDAY26",
-   "label": "60% off the first year of any new LifterLMS order with the code…"
-  },
   "best": "Course creators and training businesses already on WordPress who want to own their course site and pay a yearly licence instead of a monthly platform fee."
  },
  "Samsara": {
@@ -9551,10 +9523,6 @@
   "price_note": "from · per month (250 message credits)",
   "verified": "2026-11-16",
   "catch": "You pay in message credits, roughly five per conversation by the page's own estimate, and the terms make fees non-refundable.",
-  "coupon": {
-   "code": "BLACKFRIDAY2026",
-   "label": "20% off one annual term of any Chatwith plan with the code…"
-  },
   "best": "Small and mid-sized businesses, SaaS teams and agencies that want an AI agent trained on their website, docs and connected apps to answer customer questions."
  },
  "PulseMonitor": {
