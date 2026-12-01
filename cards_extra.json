@@ -5276,8 +5276,8 @@
    ]
   ],
   "price": "$3.99",
-  "price_note": "Mail Plus · per month, billed yearly at the standard rate",
-  "verified": "2026-11-24",
+  "price_note": "Mail Plus · per month, billed yearly",
+  "verified": "2026-12-01",
   "catch": "Storage is the axis, and the jump from Drive Plus to Unlimited is not really about storage at all: you go from 200 GB to 500 GB, but you also start paying for Mail, Calendar, Pass and VPN whether or not you wanted them.",
   "best": "Teams and individuals for whom encryption is an actual requirement rather than a preference: handling client material, legal or medical files."
  },
@@ -5663,7 +5663,7 @@
   ],
   "price": "$49",
   "price_note": "Email Volume… · per user per month billed annually, by active contacts",
-  "verified": "2026-11-24",
+  "verified": "2026-12-01",
   "catch": "The $89 is the Multichannel track on annual billing, and it does include LinkedIn, calls, SMS and WhatsApp: $99 month to month.",
   "best": "Sales teams running structured multichannel outbound (email + LinkedIn + calls) who want sequences, warmup and a B2B database in one platform."
  },
@@ -5846,11 +5846,6 @@
     "📅",
     "Annual commit",
     "annual_lock"
-   ],
-   [
-    "🆓",
-    "Free tier",
-    "free_tier"
    ]
   ],
   "price": "$33",
@@ -5864,7 +5859,7 @@
  "SaneBox": {
   "price": "$5.42",
   "price_note": "Snack… · per month billed annually ($65 a year)",
-  "verified": "2026-11-24",
+  "verified": "2026-12-01",
   "catch": "You pay monthly to filter mail that modern clients increasingly sort for free, and the headline rate is billed yearly: month to month the Snack plan is $9.49, not $5.42.",
   "best": "Heavy-email professionals drowning in a cluttered inbox who want AI triage that works across any mail client."
  },
@@ -6013,7 +6008,7 @@
   ],
   "price": "$29",
   "price_note": "Starter, up to $10k… · billed monthly",
-  "verified": "2026-11-24",
+  "verified": "2026-12-01",
   "catch": "The honest mechanic is the revenue ladder: plans cap by your ANNUAL SALES, so success moves you up.",
   "best": "Creators selling digital products, subscriptions and print-on-demand who want a simple store with zero platform commission.",
   "pw": "price down Sep 2026",
@@ -6663,7 +6658,7 @@
   ],
   "price": "$49",
   "price_note": "Pro, per user · per user per month billed annually ($59 billed monthly)",
-  "verified": "2026-11-24",
+  "verified": "2026-12-01",
   "catch": "The pitch, CRM living inside Gmail, is also the ceiling: everything happens in the inbox, which power users love and growing teams outgrow (reporting, permissions, cross-team process).",
   "best": "Solo founders and small Gmail-native teams whose pipeline lives in email threads and who want zero context-switching."
  },
