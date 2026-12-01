@@ -11945,5 +11945,31 @@
   "verified": "2026-11-30",
   "catch": "Re-shares old WordPress posts; $99 the first year, $129 to renew.",
   "best": "WordPress site owners with a backlog of older posts who want them re-shared to Facebook or X on a schedule, and agencies that need one licence across many client sites."
+ },
+ "Tracking Bridge": {
+  "price": "$49",
+  "price_note": "Pro Conversion · per month, Pro Conversion $49 / month with a 14 day free trial on the Shopify App…",
+  "verified": "2026-11-24",
+  "catch": "Shopify app that sends conversions to Meta from the browser and the server and merges duplicates; $49 a month after a 14 day trial.",
+  "best": "Shopify stores that advertise on Meta and want one app to run the browser pixel and server side events with duplicates merged."
+ },
+ "Proveway PayPal Tracking Sync": {
+  "flags": [
+   [
+    "🧮",
+    "Usage-metered",
+    "usage_metered"
+   ],
+   [
+    "🆓",
+    "Free tier",
+    "free_tier"
+   ]
+  ],
+  "price": "$9.99",
+  "price_note": "Unlimited · per month, Unlimited $9.99 / month with a 7 day free trial on the Shopify App…",
+  "verified": "2026-11-24",
+  "catch": "Shopify app that sends tracking numbers to PayPal and Stripe and adds a tracking page; paid plans from $9.99 a month.",
+  "best": "Shopify stores that take PayPal or Stripe payments and want tracking numbers pushed to the payment account without copy pasting."
  }
 }
