@@ -1574,7 +1574,7 @@
   ],
   "price": "$167",
   "price_note": "Launch: smallest action… · per year, billed annually ($54 actions + $113 data credits a month)",
-  "verified": "2026-11-25",
+  "verified": "2026-12-01",
   "catch": "Two honest catches: a steep learning curve (expect 2–4 weeks, many teams need a dedicated Clay expert), and credits that are hard to forecast at scale.",
   "best": "Modern GTM and ops teams who want waterfall enrichment and custom research workflows, and have someone to own it."
  },
@@ -2388,7 +2388,7 @@
   ],
   "price": "$45",
   "price_note": "Essential, per agent · per agent per month billed annually ($55 billed monthly)",
-  "verified": "2026-11-25",
+  "verified": "2026-12-01",
   "catch": "The per-agent price is the entry ticket, but the AI Agent charges $0.99 for every automated resolution on top, a variable line that scales with your ticket volume.",
   "best": "E-commerce and marketplace sellers who want one unified inbox across Amazon, eBay.",
   "pw": "price up Nov 2026",
@@ -3249,7 +3249,7 @@
   ],
   "price": "$49.99",
   "price_note": "Essentials · billed monthly; $45 is the yearly rate",
-  "verified": "2026-11-25",
+  "verified": "2026-12-01",
   "catch": "Two honest limits: it's pricier than alternatives with thin mid-tier options, and several users report slow customer service (sometimes a week or more to reply).",
   "coupon": {
    "code": "READYTOGROW",
@@ -7811,9 +7811,9 @@
     "annual_lock"
    ]
   ],
-  "price": "€69",
-  "price_note": "from · per month",
-  "verified": "2026-11-24",
+  "price": "€99",
+  "price_note": "Premium (75 viewers) · billed monthly",
+  "verified": "2026-12-01",
   "catch": "The friendly €59 headline is the annual rate for 75 viewers, and the real cost lives in add-ons: localisation, the AI assistant, CRM integrations, RTMP and branding profiles are each €20-59 a month on top, and only a Premium subscription can buy them.",
   "best": "Marketing and sales teams running live and automated webinars in Europe who want a polished, GDPR-friendly platform with viewer-tier pricing."
  },
@@ -7876,7 +7876,7 @@
  "Wing Assistant": {
   "price": "$699",
   "price_note": "General Virtual… · per month as published",
-  "verified": "2026-11-24",
+  "verified": "2026-12-01",
   "catch": "You're renting a person, not automating a task: a good VA is real leverage, but only if you already have documented, delegatable work.",
   "best": "Founders drowning in delegatable admin who have processes to hand off and want a managed VA without recruiting one themselves."
  },
