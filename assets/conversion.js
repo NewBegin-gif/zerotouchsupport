@@ -125,7 +125,7 @@ var __AIBM_GROEN = (location.pathname.indexOf('/marketplace/') === 0) ? '#10b981
           var ts = document.createElement('div');
           ts.id = 'trust-strip';
           ts.style.cssText = 'display:flex;gap:8px 16px;flex-wrap:wrap;margin:14px 0 22px;padding:9px 14px;background:rgba(59,130,246,.08);border:1px solid rgba(59,130,246,.25);border-radius:8px;font-size:12.5px;color:#60a5fa;font-family:system-ui,-apple-system,sans-serif';
-          ts.innerHTML = '<span>✓ Independent &amp; founder-written</span><span>✓ Honest pros &amp; cons</span><span>✓ Affiliate-disclosed</span><span>✓ Updated 2026</span>';
+          ts.innerHTML = '<span>✓ Independent research</span><span>✓ Honest pros &amp; cons</span><span>✓ Affiliate-disclosed</span><span>✓ Updated 2026</span>';
           h1.parentNode.insertBefore(ts, h1.nextSibling);
         }
       } catch (_) {}
