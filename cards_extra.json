@@ -2956,7 +2956,7 @@
   ],
   "price": "$19",
   "price_note": "from · per agent a month, billed annually ($29 billed monthly)",
-  "verified": "2026-11-24",
+  "verified": "2026-12-01",
   "catch": "The ITSM features most IT teams buy for (change/problem management, deeper analytics) live at Pro, and so does Freddy AI Copilot, a $29-an-agent add-on.",
   "best": "IT teams that want proper ITSM (incidents, assets, changes, service catalog) running in weeks, without enterprise-suite implementation pain."
  },
@@ -3449,7 +3449,7 @@
   ],
   "price": "€9",
   "price_note": "Starter… · per month billed yearly for 3 profiles, 1 user and 30 posts a month",
-  "verified": "2026-11-24",
+  "verified": "2026-12-01",
   "catch": "Its depth is strongest on Instagram and the core networks; if your priority platform sits outside its best-supported set, coverage thins.",
   "best": "Agencies and brands that want deep social analytics, reporting and competitor benchmarking alongside scheduling, especially Instagram-first teams."
  },
@@ -3710,6 +3710,11 @@
  "Keap": {
   "flags": [
    [
+    "🪑",
+    "Per-seat pricing",
+    "per_seat"
+   ],
+   [
     "🧮",
     "Usage-metered",
     "usage_metered"
@@ -3722,7 +3727,7 @@
   ],
   "price": "$320",
   "price_note": "the whole platform · billed monthly for 2 users and 1,500 contacts",
-  "verified": "2026-11-24",
+  "verified": "2026-12-01",
   "catch": "Cost is the big one (56% of reviewers flag it), the interface feels dated, and there's a real 2–4 week learning curve on the automation builder.",
   "best": "Service-based small businesses, coaches and solopreneurs who want CRM, email, payments and automation in one tool, and will invest the time to learn it."
  },
@@ -4001,7 +4006,7 @@
   ],
   "price": "$79",
   "price_note": "Discover · per month billed annually",
-  "verified": "2026-11-24",
+  "verified": "2026-12-01",
   "catch": "The price is set by how many companies Leadfeeder identifies a month: €79 covers up to 50 on Discover billed annually, and 501-1,000 companies cost €309 (€441 month to month).",
   "best": "B2B teams with real website traffic and a sales team that will actually work the list: the free tier is enough to find out whether your traffic contains anyone worth calling.",
   "pw": "price up Aug 2026",
@@ -5055,7 +5060,7 @@
   ],
   "price": "€14",
   "price_note": "Lite, per seat · per seat a month billed annually, one payment of EUR 168 per seat…",
-  "verified": "2026-11-24",
+  "verified": "2026-12-01",
   "catch": "Pipedrive manages what happens after a lead enters your pipeline: it doesn't do outbound prospecting or marketing, so you'll pair it with a separate tool for that.",
   "best": "Sales teams that want a simple, visual pipeline they can use on day one, with a separate marketing tool already in place."
  },
@@ -11990,5 +11995,29 @@
   "verified": "2026-12-01",
   "catch": "Shopify page builder with a free plan and 400+ templates; paid plans from $25 a month after a 7 day trial.",
   "best": "Shopify stores that want to build a landing page or two without a developer and are happy to start on a free plan."
+ },
+ "AI Studios": {
+  "flags": [
+   [
+    "🪑",
+    "Per-seat pricing",
+    "per_seat"
+   ],
+   [
+    "🧮",
+    "Usage-metered",
+    "usage_metered"
+   ],
+   [
+    "🆓",
+    "Free tier",
+    "free_tier"
+   ]
+  ],
+  "price": "$24",
+  "price_note": "Personal · Personal $24 a month billed yearly on aistudios.com/pricing, read…",
+  "verified": "2026-12-01",
+  "catch": "AI avatar video tool with a script-to-video editor, a Video Agent and lip-sync dubbing; free plan with 12 credits, paid plans from $24 a month billed yearly.",
+  "best": "Trainers and small teams who want short avatar videos and dubbed versions without filming, with a free plan to try first."
  }
 }
