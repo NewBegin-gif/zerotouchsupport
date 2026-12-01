@@ -804,7 +804,7 @@
   ],
   "price": "$59",
   "price_note": "Lite… · billed monthly",
-  "verified": "2026-11-24",
+  "verified": "2026-12-01",
   "catch": "Next to Substack it's more to learn.",
   "best": "Newsletter operators who want growth tools, automation, SEO control and ad/referral monetisation, and to keep 100% of subscription revenue."
  },
@@ -957,7 +957,7 @@
   ],
   "price": "$9.99",
   "price_note": "Premium, for individuals · billed monthly",
-  "verified": "2026-11-24",
+  "verified": "2026-12-01",
   "catch": "The core product is honestly cheap: the cost that grows sits in events, at $500 per Campaign on pay as you go, or $2,999 a year for five events, on top of the Business seats (read 24 November 2026; the leads themselves are not charged per lead), which is where teams that live on trade shows actually get value.",
   "best": "Teams and field-sales orgs that want consistent, branded digital cards with contacts syncing straight into the CRM, and events teams via the capture add-on."
  },
@@ -1502,7 +1502,7 @@
   ],
   "price": "$89",
   "price_note": "Professional · per month billed annually",
-  "verified": "2026-11-24",
+  "verified": "2026-12-01",
   "catch": "The sticker is only the entry: Circle keeps a commission on every sale on top of Stripe's processing fees, and email marketing is a separate add-on, so a monetized community's real bill runs meaningfully past the plan price.",
   "best": "Creators and brands running a paid community: courses, memberships, events and discussions in one branded home."
  },
@@ -1598,7 +1598,7 @@
   ],
   "price": "$9",
   "price_note": "Core, per user · per month, billed yearly",
-  "verified": "2026-11-24",
+  "verified": "2026-12-01",
   "catch": "The everything-app breadth is also the downside: it's feature-dense with a real learning curve, and teams can drown in options.",
   "best": "Teams that want one highly customizable app for tasks, docs, goals and reporting and will invest in setting it up.",
   "pw": "plans rebuilt Nov 2026",
@@ -11971,5 +11971,24 @@
   "verified": "2026-11-24",
   "catch": "Shopify app that sends tracking numbers to PayPal and Stripe and adds a tracking page; paid plans from $9.99 a month.",
   "best": "Shopify stores that take PayPal or Stripe payments and want tracking numbers pushed to the payment account without copy pasting."
+ },
+ "EComposer": {
+  "flags": [
+   [
+    "🧮",
+    "Usage-metered",
+    "usage_metered"
+   ],
+   [
+    "🆓",
+    "Free tier",
+    "free_tier"
+   ]
+  ],
+  "price": "$25",
+  "price_note": "Standard · per month, Standard $25 / month (or $228 a year) with a 7 day free trial…",
+  "verified": "2026-12-01",
+  "catch": "Shopify page builder with a free plan and 400+ templates; paid plans from $25 a month after a 7 day trial.",
+  "best": "Shopify stores that want to build a landing page or two without a developer and are happy to start on a free plan."
  }
 }
