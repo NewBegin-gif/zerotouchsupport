@@ -3267,7 +3267,7 @@
   ],
   "price": "$139",
   "price_note": "from · a month, billed annually ($159 billed monthly)",
-  "verified": "2026-11-25",
+  "verified": "2026-12-01",
   "catch": "Mind the fine print between tiers: the entry plan does not include your annual tax filing (a $750 add-on on Lite), month-to-month billing costs $20 to $50 a month more than the annual rate, and messy back-months cost extra as catch-up fees.",
   "best": "Therapists and health-and-wellness practice owners (SLPs, dieticians, chiropractors, audiologists, coaches, massage and physical therapists) who want books."
  },
@@ -5621,7 +5621,7 @@
   ],
   "price": "$499",
   "price_note": "from · per employee per month (EOR Select from $199 in selected countries and salary ranges)",
-  "verified": "2026-11-25",
+  "verified": "2026-12-01",
   "catch": "Every rate is a 'from' price with no country-level figure, and recruitment fees charged as a share of salary can dwarf the subscription.",
   "best": "Small and mid-size teams hiring a handful of people abroad, above all in the countries and salary ranges that EOR Select covers. Read on 12 November 2026.",
   "pw": "plans rebuilt Nov 2026",
@@ -6440,10 +6440,6 @@
   "price_note": "from · per month, 5 profiles, 1 workspace, 1 user",
   "verified": "2026-11-27",
   "catch": "You are billed per social profile, not per person, and a profile is one brand account on one network.",
-  "coupon": {
-   "code": "SOCIALBEEBF26",
-   "label": "50% off SocialBee yearly plans with the code SOCIALBEEBF26"
-  },
   "best": "Solo marketers and small agencies who post to several networks on a schedule and want evergreen recycling rather than a queue that empties."
  },
  "Softr": {
@@ -6804,7 +6800,7 @@
   ],
   "price": "$56",
   "price_note": "Growth (100 responses) · per month, billed annually",
-  "verified": "2026-11-25",
+  "verified": "2026-12-01",
   "catch": "The plan is metered by response volume, not by surveys: a viral NPS month can push you a tier up, and the free plan's 30-day retention quietly deletes your history.",
   "best": "Product and CX teams running always-on feedback (NPS, CSAT and in-app surveys) piped into the CRM and analytics stack they already use."
  },
@@ -6844,7 +6840,7 @@
   ],
   "price": "$19",
   "price_note": "Starter · billed monthly",
-  "verified": "2026-11-25",
+  "verified": "2026-12-01",
   "catch": "The minute caps are tight: Starter's 1,250 credits a month is roughly 10 to 12 minutes of finished video, and the meter counts seconds.",
   "best": "Teams making talking-head training, explainer and onboarding videos without cameras, actors or editing.",
   "pw": "price down Nov 2026",
@@ -7333,7 +7329,7 @@
   ],
   "price": "€36",
   "price_note": "Professional, 1 user · billed monthly",
-  "verified": "2026-11-26",
+  "verified": "2026-12-01",
   "catch": "You pay the Swiss-E2EE premium (noticeably above mainstream clouds and above Proton Drive per GB) and the encryption trade-offs are inherent: no server-side content search, more deliberate sharing flows, and credential/recovery discipline is on you.",
   "best": "Businesses and professionals with confidentiality obligations (legal, health, finance) that need end-to-end-encrypted storage."
  },
@@ -9439,10 +9435,6 @@
   ],
   "verified": "2026-10-20",
   "catch": "Free covers 2,500 subscribers, but the paid prices on the cards are for 500; slide to your list size, and the 30% annual discount is for the first year only.",
-  "coupon": {
-   "code": "",
-   "label": "via our link: black Friday pricing on Sender's own pricing page"
-  },
   "best": "Small businesses, shops and creators with lists up to a few thousand subscribers who want newsletters, automation, forms and SMS at a low price."
  },
  "xTiles": {
