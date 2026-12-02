@@ -117,8 +117,8 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Help Scout
 - Review: https://zerotouchsupport.com/help-scout-review.html
 - Hands-on: tested by us on 2026-10-20. Measured 2026-10-20: Signing up did not start on Free. The account landed on a Plus trial ('Trial Period Oct 20 - Nov 03', 1 user, $54/user, 'First monthly payment on Nov 4, 2026') plus a 92-day AI Answers trial, without…
-- Verdict: Help Scout: Standard is $25 per user a month billed annually or $30 monthly, for up to 25 users. The Free plan caps you at 100 contacts a month and one Inbox.
-- Price: (read 2026-10-10 on helpscout.com/pricing with the monthly and annual toggles, USD) Free covers up to 5 users, 1 Inbox, 1 Docs site and 100 contacts a month, with 10 saved replies and 10 tags (in our test on 20 October 2026 the saved-reply limit held, but an eleventh tag was accepted). A contact is someone who got a reply from your team or the AI assistant; several conversations with the same person count once.
+- Verdict: Help Scout, Two changes since our 10 October read: the Free plan now lists 25 contacts a month, not 100. Standard stops at 25 users and Plus at 50.
+- Price: (price re-verified 2026-12-02 on helpscout.com/pricing, monthly and annual cards, comparison table and FAQ: Standard $25 annual or $30 monthly, Plus $45 or $54, Pro $75 or $90, Inbox and Docs-site add-ons and $0.75 per resolution unchanged. Two changes since our 10 October read: the Free plan now lists 25 contacts a month, not 100, and the AI add-on is now named Envoy; the page says a new account gets 3 months of…
 
 ## HelpCenter
 - Review: https://zerotouchsupport.com/helpcenter-review.html
@@ -297,8 +297,8 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Vanity Number
 - Review: https://zerotouchsupport.com/vanity-number-review.html
 - Hands-on: tested by us on 2026-11-18. Measured 2026-11-18: Text we checked: "(603) DENTIST, Hinsdale, New Hampshire, $3,000.00". What we saw: A local search for DENTIST gave one number, (603) DENTIST in Hinsdale, New Hampshire, at $3,000.00, a one-time price. Our…
-- Verdict: Vanity Number: The catalogue is browsable by price band, from under $250 through $251 to $500, $501 to $1,000. You are buying the number only.
-- Price: (read 2026-10-11 on vanitynumber.com and its FAQ page, USD) VanityNumber.com sells memorable North American local and toll-free phone numbers as a one-time purchase, not phone service. The FAQ says the price is a single search and acquisition fee to source the number, secure it and transfer it to the carrier you choose; there is no monthly subscription, renewal or fee for keeping the number, and your carrier…
+- Verdict: Vanity Number: Double-repeater VIP numbers were listed at $2,000 to $3,000. Refunds are not possible, and not every carrier accepts every number.
+- Price: (price re-verified 2026-12-02 on the vanitynumber.com home page: numbers from $99.99, the price bands, on-sale listings at $199.99 and $200, VIP listings at $2,000 to $3,000 and the 30% off banner unchanged; the FAQ page was not re-opened) (read 2026-10-11 on vanitynumber.com and its FAQ page, USD) VanityNumber.com sells memorable North American local and toll-free phone numbers as a one-time purchase, not phone…
 
 ## Vida AI
 - Review: https://zerotouchsupport.com/vida-ai-review.html

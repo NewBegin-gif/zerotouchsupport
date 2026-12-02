@@ -768,7 +768,7 @@
    "entry_price": "$25",
    "entry_price_terms": "Standard · per user per month billed yearly",
    "pricing_status": "public",
-   "price_note": "(read 2026-10-10 on helpscout.com/pricing with the monthly and annual toggles, USD) Free covers up to 5 users, 1 Inbox, 1 Docs site and 100 contacts a month, with 10 saved replies and 10 tags (in our test on 20 October 2026 the saved-reply limit held, but an eleventh tag was accepted). A contact is someone who got a reply from your team or the AI assistant; several conversations with the same person count once. Standard is $25 per user a month billed annually or $30 monthly, for up to 25 users: 2 Inboxes, live chat, WhatsApp, Instagram and Messenger, multiple knowledge bases, one basic SLA policy, basic workflows, unlimited tags and saved replies and the AI Inbox assistant. Plus, marked popular, is $45 annually or $54 monthly, for up to 50 users: 5 Inboxes, advanced workflows, two advanced SLA policies, a secure customer portal, unlimited AI drafts, round-robin routing, Salesforce, Jira and HubSpot integrations and 25 light users. Pro is $75 annually or $90 monthly with unlimited users and a minimum of 10, sold through a demo: 10 Inboxes, unlimited workflows and SLAs, SSO/SAML, HIPAA compliance, 50 light users and a dedicated onboarding specialist. Extra Inboxes cost $10 a month and extra Docs sites $20 a month. AI Answers, the autonomous assistant, is an add-on at $0.75 per resolution billed monthly, with a 3-month free trial. Annual billing is labelled 16% off; SMS and phone calls run through integrations.",
+   "price_note": "(price re-verified 2026-12-02 on helpscout.com/pricing, monthly and annual cards, comparison table and FAQ: Standard $25 annual or $30 monthly, Plus $45 or $54, Pro $75 or $90, Inbox and Docs-site add-ons and $0.75 per resolution unchanged. Two changes since our 10 October read: the Free plan now lists 25 contacts a month, not 100, and the AI add-on is now named Envoy; the page says a new account gets 3 months of free, unlimited Envoy resolutions) (read 2026-10-10 on helpscout.com/pricing with the monthly and annual toggles, USD) Free covers up to 5 users, 1 Inbox, 1 Docs site and 25 contacts a month (100 when we read it on 10 October), with 10 saved replies and 10 tags (in our test on 20 October 2026 the saved-reply limit held, but an eleventh tag was accepted). A contact is someone who got a reply from your team or the AI assistant; several conversations with the same person count once. Standard is $25 per user a month billed annually or $30 monthly, for up to 25 users: 2 Inboxes, live chat, WhatsApp, Instagram and Messenger, multiple knowledge bases, one basic SLA policy, basic workflows, unlimited tags and saved replies and the AI Inbox assistant. Plus, marked popular, is $45 annually or $54 monthly, for up to 50 users: 5 Inboxes, advanced workflows, two advanced SLA policies, a secure customer portal, unlimited AI drafts, round-robin routing, Salesforce, Jira and HubSpot integrations and 25 light users. Pro is $75 annually or $90 monthly with unlimited users and a minimum of 10, sold through a demo: 10 Inboxes, unlimited workflows and SLAs, SSO/SAML, HIPAA compliance, 50 light users and a dedicated onboarding specialist. Extra Inboxes cost $10 a month and extra Docs sites $20 a month. Envoy (called AI Answers on our 10 October read), the autonomous assistant, is an add-on at $0.75 per resolution billed monthly, with a 3-month free trial. Annual billing is labelled 16% off; SMS and phone calls run through integrations.",
    "flags": [
     {
      "flag": "per_seat",
@@ -776,15 +776,15 @@
      "evidence_excerpt": "Standard is $25 per user a month billed annually or $30 monthly, for up to 25 users: 2 Inboxes, live chat, WhatsApp, Instagram and Messenger, multiple knowledge bases, one basic SLA policy, basic wor…",
      "source_url": "https://www.helpscout.com/pricing/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-10"
+     "verified_at": "2026-12-02"
     },
     {
      "flag": "addons_extra",
-     "evidence": "AI Answers, the autonomous assistant, is an add-on at $0.75 per resolution billed monthly, with a 3-month free trial.",
-     "evidence_excerpt": null,
+     "evidence": "(price re-verified 2026-12-02 on helpscout.com/pricing, monthly and annual cards, comparison table and FAQ: Standard $25 annual or $30 monthly, Plus $45 or $54, Pro $75 or $90, Inbox and Docs-site add-ons and $0.75 per resolution unchanged.",
+     "evidence_excerpt": "(price re-verified 2026-12-02 on helpscout.com/pricing, monthly and annual cards, comparison table and FAQ: Standard $25 annual or $30 monthly, Plus $45 or $54, Pro $75 or $90, Inbox and Docs-site ad…",
      "source_url": "https://www.helpscout.com/pricing/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-10"
+     "verified_at": "2026-12-02"
     },
     {
      "flag": "annual_lock",
@@ -792,20 +792,20 @@
      "evidence_excerpt": null,
      "source_url": "https://www.helpscout.com/pricing/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-10"
+     "verified_at": "2026-12-02"
     },
     {
      "flag": "free_tier",
-     "evidence": "(read 2026-10-10 on helpscout.com/pricing with the monthly and annual toggles, USD) Free covers up to 5 users, 1 Inbox, 1 Docs site and 100 contacts a month, with 10 saved replies and 10 tags (in our test on 20 October 2026 the saved-reply limit held, but an eleventh tag was accepted).",
-     "evidence_excerpt": "(read 2026-10-10 on helpscout.com/pricing with the monthly and annual toggles, USD) Free covers up to 5 users, 1 Inbox, 1 Docs site and 100 contacts a month, with 10 saved replies and 10 tags (in our…",
+     "evidence": "Two changes since our 10 October read: the Free plan now lists 25 contacts a month, not 100, and the AI add-on is now named Envoy; the page says a new account gets 3 months of free, unlimited Envoy resolutions) (read 2026-10-10 on helpscout.com/pricing with the monthly and annual toggles, USD) Free covers up to 5 users, 1 Inbox, 1 Docs site and 25 contacts a month (100 when we read it on 10 October), with 10 saved replies and 10 tags (in our test on 20 October 2026 the saved-reply limit held, but an eleventh tag was accepted).",
+     "evidence_excerpt": "Two changes since our 10 October read: the Free plan now lists 25 contacts a month, not 100, and the AI add-on is now named Envoy; the page says a new account gets 3 months of free, unlimited Envoy r…",
      "source_url": "https://www.helpscout.com/pricing/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-10"
+     "verified_at": "2026-12-02"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-10",
-   "first_observed_at": "2026-10-10"
+   "price_verified_at": "2026-12-02",
+   "first_observed_at": "2026-12-02"
   },
   {
    "name": "HelpCenter",
@@ -1709,11 +1709,11 @@
    "entry_price": "$99.99",
    "entry_price_terms": "cheapest number · one-time search and acquisition fee per number, rising with how…",
    "pricing_status": "public",
-   "price_note": "(read 2026-10-11 on vanitynumber.com and its FAQ page, USD) VanityNumber.com sells memorable North American local and toll-free phone numbers as a one-time purchase, not phone service. The FAQ says the price is a single search and acquisition fee to source the number, secure it and transfer it to the carrier you choose; there is no monthly subscription, renewal or fee for keeping the number, and your carrier keeps billing you for lines and calls as before. Prices start at $99.99 and rise with how memorable the number is. The catalogue is browsable by price band, from under $250 through $251 to $500, $501 to $1,000, $1,001 to $2,500 and $2,501 to $10,000 to over $10,000, and the rarest numbers are quoted on request. On the home page that day, numbers on sale were listed at $199.99 and $299.99 against $359.99, and at $200 against $290; double-repeater VIP numbers were listed at $2,000 to $3,000, and a banner offered 30% off specially marked numbers. The FAQ says refunds are not possible.",
+   "price_note": "(price re-verified 2026-12-02 on the vanitynumber.com home page: numbers from $99.99, the price bands, on-sale listings at $199.99 and $200, VIP listings at $2,000 to $3,000 and the 30% off banner unchanged; the FAQ page was not re-opened) (read 2026-10-11 on vanitynumber.com and its FAQ page, USD) VanityNumber.com sells memorable North American local and toll-free phone numbers as a one-time purchase, not phone service. The FAQ says the price is a single search and acquisition fee to source the number, secure it and transfer it to the carrier you choose; there is no monthly subscription, renewal or fee for keeping the number, and your carrier keeps billing you for lines and calls as before. Prices start at $99.99 and rise with how memorable the number is. The catalogue is browsable by price band, from under $250 through $251 to $500, $501 to $1,000, $1,001 to $2,500 and $2,501 to $10,000 to over $10,000, and the rarest numbers are quoted on request. On the home page that day, numbers on sale were listed at $199.99 and $299.99 against $359.99, and at $200 against $290; double-repeater VIP numbers were listed at $2,000 to $3,000, and a banner offered 30% off specially marked numbers. The FAQ says refunds are not possible.",
    "flags": [],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-11",
-   "first_observed_at": "2026-10-11"
+   "price_verified_at": "2026-12-02",
+   "first_observed_at": "2026-12-02"
   },
   {
    "name": "Vida AI",

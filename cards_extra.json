@@ -1158,7 +1158,7 @@
     "free_tier"
    ]
   ],
-  "verified": "2026-10-02",
+  "verified": "2026-12-02",
   "catch": "The per-GB meter looks small until you multiply by real scraping volume, and the committed tiers only pay off if your usage is steady.",
   "best": "Data teams and enterprises with real, ongoing web-data needs (pricing intelligence, market research) that justify committed volume and pass use-case vetting."
  },
@@ -2736,7 +2736,7 @@
    ]
   ],
   "price_state": "quote-only",
-  "verified": "2026-10-06",
+  "verified": "2026-12-02",
   "catch": "Nothing is priced, so everything is negotiable, which cuts both ways.",
   "best": "Law firms past the point where a general project tool works, with enough matters that case-specific workflows and intake tracking pay back a negotiated annual contract."
  },
@@ -2807,7 +2807,7 @@
     "usage_metered"
    ]
   ],
-  "verified": "2026-09-29",
+  "verified": "2026-12-02",
   "catch": "The real cost is the success fee, and it's a flat bracket rate on the whole sale price, not marginal: a mid-five-figure sale can hand over a four- to five-figure commission.",
   "best": "Buyers and sellers of small-to-mid online businesses, SaaS, apps and domains who want the largest marketplace and are comfortable doing their own due diligence.",
   "pw": "price up Sep 2026",
@@ -4491,7 +4491,7 @@
    ]
   ],
   "price_state": "quote-only",
-  "verified": "2026-10-04",
+  "verified": "2026-12-02",
   "catch": "A pricing page with a form where the prices should be.",
   "best": "Fleets large enough that ELD compliance and dash-cam evidence are already costing you money, and who will negotiate a quote rather than accept the first one."
  },
@@ -5263,7 +5263,7 @@
     "usage_metered"
    ]
   ],
-  "verified": "2026-10-05",
+  "verified": "2026-12-02",
   "catch": "Start with what is no longer there. Read on 18 September, on 5 October and again in our own test session on 17 November 2026, the Shopify App Store listing for this app is gone: the page says it is not currently available and sends support questions to the vendor.",
   "best": "Nobody for now: we do not recommend ProtectMyOrder while it is no longer listed in the Shopify App Store (checked 17 November 2026)."
  },
@@ -8959,7 +8959,7 @@
   ],
   "price": "$2.99",
   "price_note": "Express Linux VPS · per month, 2 CPU cores, 4GB RAM, 60GB SSD",
-  "verified": "2026-10-06",
+  "verified": "2026-12-02",
   "catch": "Older Xeon E3/E5 processors sit under most GPU servers, many with a 100Mbps port, and every server is in Dallas, Texas.",
   "best": "Developers, trading desks and small AI teams that want a cheap US-hosted VPS, a Windows VPS with the licence included, or a GPU server that runs all month at a flat price."
  },
@@ -9237,7 +9237,7 @@
   ],
   "price": "$37.45",
   "price_note": "Starter · per month billed yearly, 4,800 credits a year granted upfront, 1 seat",
-  "verified": "2026-10-10",
+  "verified": "2026-12-02",
   "catch": "A phone number costs 5 credits; Starter's 400 monthly credits buy 80 phones.",
   "best": "Sales reps and small B2B teams who want verified emails and direct dials from a Chrome extension on LinkedIn and company sites, paid by the credit."
  },
@@ -9261,8 +9261,8 @@
   ],
   "price": "$25",
   "price_note": "Standard · per user per month billed yearly",
-  "verified": "2026-10-10",
-  "catch": "Free stops at 100 contacts a month; Pro needs at least 10 users.",
+  "verified": "2026-12-02",
+  "catch": "Free stops at 25 contacts a month; Pro needs at least 10 users.",
   "best": "Small and mid-sized support teams that want an email-first shared inbox with live chat and a help centre, priced per user without a minimum below Pro."
  },
  "LifterLMS": {
@@ -9319,10 +9319,10 @@
     "free_tier"
    ]
   ],
-  "price": "$10.99",
-  "price_note": "Starter · per month, or $109 a year",
-  "verified": "2026-10-11",
-  "catch": "Free covers only the 50 latest orders; automatic invoice emails and unlimited orders start at $10.99 a month.",
+  "price": "$8.99",
+  "price_note": "Starter · per month, or $89 a year",
+  "verified": "2026-12-02",
+  "catch": "Free covers only the 50 latest orders; automatic invoice emails and unlimited orders start at $8.99 a month.",
   "best": "Shopify stores that want branded PDF invoices, packing slips and refunds emailed automatically with each order, including B2B and multi-language invoices."
  },
  "Shopmonkey": {
@@ -9360,7 +9360,7 @@
  "Vanity Number": {
   "price": "$99.99",
   "price_note": "cheapest number · one-time search and acquisition fee per number, rising with how…",
-  "verified": "2026-10-11",
+  "verified": "2026-12-02",
   "catch": "A one-time fee buys the number only; your carrier still bills the line, and refunds are not possible.",
   "best": "US and Canadian businesses that want a memorable local or toll-free number for advertising, vehicles or signage and keep it on the carrier they already use."
  },
