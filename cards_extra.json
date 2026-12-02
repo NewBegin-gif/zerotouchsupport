@@ -307,11 +307,16 @@
     "🧩",
     "Add-ons extra",
     "addons_extra"
+   ],
+   [
+    "📅",
+    "Annual commit",
+    "annual_lock"
    ]
   ],
   "price": "$299",
   "price_note": "from · per month (5 sites, 5 users, 500 keywords)",
-  "verified": "2026-09-19",
+  "verified": "2026-12-02",
   "catch": "The entry is $299 a month paid monthly, agency-grade automation priced accordingly, and every tier meters on FOUR axes at once (sites, seats, keywords, pages).",
   "best": "Consultants and agencies managing SEO across a portfolio of client sites who want bulk on-page changes, optimization rules and keyword tracking from one dashboard."
  },
@@ -577,7 +582,7 @@
   ],
   "price": "$129",
   "price_note": "from · a month, billed annually (a stated $360/yr saving), 5 seats",
-  "verified": "2026-11-29",
+  "verified": "2026-12-02",
   "catch": "Two honest notes. It's credit-metered: AI credits and brand-tracking slots cap what you can generate and monitor, so a heavy user burns through Core's allowance and steps up to Plus.",
   "best": "Performance marketers and creative teams that want competitor ad research and AI ad-creative generation for Meta and TikTok in one platform."
  },
@@ -4176,6 +4181,11 @@
  "ManyChat": {
   "flags": [
    [
+    "🧮",
+    "Usage-metered",
+    "usage_metered"
+   ],
+   [
     "🧩",
     "Add-ons extra",
     "addons_extra"
@@ -4188,7 +4198,7 @@
   ],
   "price": "$17",
   "price_note": "from · per month, or $14/mo billed annually, at 250 contacts",
-  "verified": "2026-09-25",
+  "verified": "2026-12-02",
   "catch": "Without the paid AI add-on, flows are button-and-script based: type something unexpected and the bot falls back.",
   "best": "Creators and brands running comment-to-DM and multi-channel (Instagram, Messenger, WhatsApp) marketing funnels: its killer feature works reliably."
  },
@@ -5475,7 +5485,7 @@
   ],
   "price": "$19.95",
   "price_note": "from · a month, or $8.33 a month billed annually ($99.95 a year)",
-  "verified": "2026-09-26",
+  "verified": "2026-12-02",
   "catch": "The free tier is deliberately narrow: 125 words per paraphrase and two of the modes.",
   "best": "Students, non-native writers and anyone who wants quick paraphrasing, grammar and summarizing help."
  },
