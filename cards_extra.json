@@ -12073,5 +12073,38 @@
   "verified": "2026-12-03",
   "catch": "Large SEO and AI-visibility suite with keyword research, tracking and audits; free account with limited reports, paid plans from EUR 112.52 a month billed yearly.",
   "best": "Agencies and in-house SEO teams who want keyword research, rank tracking and site audits in one suite, with a free account to look around first."
+ },
+ "Backlog": {
+  "flags": [
+   [
+    "🧮",
+    "Usage-metered",
+    "usage_metered"
+   ],
+   [
+    "🆓",
+    "Free tier",
+    "free_tier"
+   ]
+  ],
+  "price": "$35",
+  "price_note": "Starter · Starter $35 a month billed monthly on nulab.com/pricing/backlog, read…",
+  "verified": "2026-12-03",
+  "catch": "Project management tool with tasks, a board, Git and Subversion hosting and a Gantt chart on paid plans; free for up to 10 users and 1 project, paid plans priced per plan from $35 a month.",
+  "best": "Small teams and developer-heavy teams that want tasks, a board and Git or Subversion in one tool, with a free plan to try first."
+ },
+ "Jobber": {
+  "flags": [
+   [
+    "🧩",
+    "Add-ons extra",
+    "addons_extra"
+   ]
+  ],
+  "price": "$29",
+  "price_note": "Core · Core $29 a month billed yearly ($49 billed monthly) for 1 user…",
+  "verified": "2026-12-02",
+  "catch": "Field service software with quotes, invoices, online booking and payments; 14-day free trial, paid plans from $29 a month billed yearly for 1 user.",
+  "best": "Solo and small home-service businesses, such as lawn care, cleaning and repairs, that want quotes, invoices and booking in one tool, with a card-free trial to try first."
  }
 }
