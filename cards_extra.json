@@ -11645,10 +11645,10 @@
     "usage_metered"
    ]
   ],
-  "price": "$50",
-  "price_note": "Minimum daily ad spend · per usage, no subscription",
-  "verified": "2026-11-22",
-  "catch": "Self-serve streaming and connected TV ads, no subscription; CPM from $15 to $40 with a $50 a day minimum.",
+  "price": "$15",
+  "price_note": "CPM, low end… · per usage, no subscription",
+  "verified": "2026-12-03",
+  "catch": "Self-serve streaming and connected TV ads, no subscription; CPM from $15 to $35 and no stated minimum spend.",
   "best": "Small and mid-size brands that want to run streaming TV ads themselves, with a generated video ad and no contract."
  },
  "Shutterstock": {
@@ -11755,8 +11755,8 @@
    ]
   ],
   "price": "$29.99",
-  "price_note": "Pro · Pro $29.99 a month on the Shopify App Store listing, read 26 November…",
-  "verified": "2026-11-26",
+  "price_note": "Pro · Pro $29.99 a month on the Shopify App Store listing, read 3 December…",
+  "verified": "2026-12-03",
   "catch": "Shopify app for AI search, product filters and offers; free on development stores, Pro is $29.99 a month.",
   "best": "Shopify stores whose shoppers struggle to find products and that want search, filters and offers in one app."
  },
