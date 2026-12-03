@@ -35,6 +35,11 @@
  "ActiveCampaign": {
   "flags": [
    [
+    "🧮",
+    "Usage-metered",
+    "usage_metered"
+   ],
+   [
     "🧩",
     "Add-ons extra",
     "addons_extra"
@@ -47,7 +52,7 @@
   ],
   "price": "$15",
   "price_note": "from · per month billed annually (1 user)",
-  "verified": "2026-10-09",
+  "verified": "2026-12-03",
   "catch": "Pricing climbs with contact count and the add-ons (CRM, SMS, extra seats) stack up fast: the sticker Starter price is not what a serious automation setup actually costs.",
   "best": "Businesses that want deep marketing automation and lifecycle email tied to a light CRM, and will actually use the automation depth.",
   "pw": "price held",
@@ -356,7 +361,7 @@
   ],
   "price": "$5",
   "price_note": "from · per month (100 credits/mo)",
-  "verified": "2026-10-10",
+  "verified": "2026-12-03",
   "catch": "The headline ‘5¢ per image’ only holds for a plain JPG in one language.",
   "best": "Image-heavy sites that need alt text written back into the CMS automatically: e-commerce catalogues, publishers and long-running blogs on WordPress, Shopify."
  },
@@ -1301,7 +1306,7 @@
   ],
   "price": "$12",
   "price_note": "from · per user a month billed annually ($15 monthly)",
-  "verified": "2026-10-10",
+  "verified": "2026-12-03",
   "catch": "The subscription is the platform, not the talking: numbers, minutes and SMS meter separately from a credit balance, so an active calling team's real bill sits meaningfully above the per-seat sticker: model a month of your actual call volume before comparing vendors.",
   "best": "Startups and small teams that want a modern, affordable cloud phone system with international numbers and clean dashboards.",
   "pw": "plans rebuilt Aug 2026",
@@ -3086,7 +3091,7 @@
   ],
   "price": "€13.12",
   "price_note": "from · per month billed annually (€16 monthly), quoted at 1,000 contacts",
-  "verified": "2026-10-09",
+  "verified": "2026-12-03",
   "catch": "Priced by contact count, so the entry number climbs as your list grows, and the best value only shows on long (annual/24-month) commitments.",
   "best": "Small businesses that want email plus landing pages, automation and webinars in one affordable suite."
  },
@@ -7991,7 +7996,7 @@
   ],
   "price": "$27",
   "price_note": "Early · standard monthly price after the promotion",
-  "verified": "2026-10-09",
+  "verified": "2026-12-03",
   "catch": "The price on the button is a three-month promo at 80% off; from month four Early, Growing and Established cost $27, $59 and $97 a month.",
   "best": "Small businesses whose bookkeeper or accountant already works in Xero: the connected apps and the bank feeds are the real product.",
   "pw": "price up Nov 2026",

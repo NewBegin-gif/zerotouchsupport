@@ -39,8 +39,8 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Calilio
 - Review: https://zerotouchsupport.com/calilio-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
-- Verdict: Calilio: Standard $15 per user/mo, or $12 billed annually ($144 a year). The subscription is the platform, not the talking.
-- Price: (re-verified 2026-08-17; plan prices unchanged on 2026-10-06, included allowance changed) Standard $15 per user/mo, or $12 billed annually ($144 a year); Premium $35 per user/mo, or $28 annually ($336 a year); Enterprise custom. Annual billing saves 20%.
+- Verdict: Calilio: Premium $35 per user/mo, or $28 annually ($336 a year). The subscription is the platform, not the talking.
+- Price: (re-verified 2026-12-03 on calilio.com/calilio-pricing and the refund policy, see the note at the end for what changed; earlier reading: re-verified 2026-08-17; plan prices unchanged on 2026-10-06, included allowance changed) Standard $15 per user/mo, or $12 billed annually ($144 a year); Premium $35 per user/mo, or $28 annually ($336 a year); Enterprise custom. Annual billing saves 20%.
 
 ## CallHippo
 - Review: https://zerotouchsupport.com/callhippo-review.html
