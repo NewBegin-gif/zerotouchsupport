@@ -12117,5 +12117,17 @@
   "verified": "2026-12-02",
   "catch": "Field service software with quotes, invoices, online booking and payments; 14-day free trial, paid plans from $29 a month billed yearly for 1 user.",
   "best": "Solo and small home-service businesses, such as lawn care, cleaning and repairs, that want quotes, invoices and booking in one tool, with a card-free trial to try first."
+ },
+ "Explee": {
+  "flags": [
+   [
+    "🧮",
+    "Usage-metered",
+    "usage_metered"
+   ]
+  ],
+  "verified": "2026-11-28",
+  "catch": "AI outbound tool that turns a website into campaigns, a company list, decision makers and draft cold emails; $30 trial credits, then $0.04 per email.",
+  "best": "Founders and small sales teams that want lead research and first-draft cold emails from a website in minutes, and will read each draft before sending."
  }
 }
