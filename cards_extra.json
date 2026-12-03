@@ -12016,5 +12016,38 @@
   "verified": "2026-12-01",
   "catch": "AI avatar video tool with a script-to-video editor, a Video Agent and lip-sync dubbing; free plan with 12 credits, paid plans from $24 a month billed yearly.",
   "best": "Trainers and small teams who want short avatar videos and dubbed versions without filming, with a free plan to try first."
+ },
+ "Playout": {
+  "flags": [
+   [
+    "🧩",
+    "Add-ons extra",
+    "addons_extra"
+   ],
+   [
+    "🆓",
+    "Free tier",
+    "free_tier"
+   ]
+  ],
+  "price": "$19",
+  "price_note": "Creator · Creator $19 a month billed yearly on playout.video/pricing, read…",
+  "verified": "2026-12-02",
+  "catch": "24/7 livestream tool that plays your uploaded videos to YouTube, Twitch and other platforms; free plan with a watermark, paid plans from $19 a month billed yearly.",
+  "best": "Channel owners and small shows who want a 24/7 stream from videos they already have, with a free plan to set it up first."
+ },
+ "Mangools": {
+  "flags": [
+   [
+    "🆓",
+    "Free tier",
+    "free_tier"
+   ]
+  ],
+  "price": "€37.70",
+  "price_note": "Basic · Basic EUR 37.70 a month billed yearly…",
+  "verified": "2026-12-02",
+  "catch": "Keyword research suite with KWFinder, rank tracking and backlinks; free plan with 5 lookups a day, paid plans from EUR 37.70 a month billed yearly.",
+  "best": "Freelancers and small teams who want keyword research, SERP checks and rank tracking in one subscription, with a free plan to try the keyword tool first."
  }
 }
