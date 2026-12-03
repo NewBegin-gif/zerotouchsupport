@@ -816,7 +816,7 @@
    "entry_price": "$40",
    "entry_price_terms": "Standard · per month, or $400 a year",
    "pricing_status": "public",
-   "price_note": "(re-verified 2026-11-01 and again, unchanged, on 2026-11-12 on apps.shopify.com/helpcenter) Free to install, and the meter is tickets rather than agents. The plan ladder changed since our earlier reading: the small Basic tier is gone, so the first paid step is now Standard. Free covers 10 tickets a month and charges $0.25 for each one after that. Standard is $40 a month or $400 a year (the listing says this saves 17%) for 500 tickets, then $0.15 each, with unlimited seats. Advanced is $70 or $700 a year for 1,000 tickets, then $0.12. Enterprise is $120 or $1,200 a year for 2,000 tickets, then $0.10 per ticket (the listing prints it as “0.1 per ticket”), and adds a dedicated account manager. Every paid tier carries a 14-day free trial and all charges are billed in USD. Which means the jump from free to paid is now $0 to $40: on Free, 170 tickets a month cost $40 in overage, so below that volume staying on Free is cheaper than Standard. The App Store lists it as “SB: Helpdesk, Live Chat & FAQs” from Shark Byte, Inc — the product calls itself HelpCenter, so you will see both names. Rating 4.6 from 318 reviews on 1 November and again on 12 November 2026. Not on the listing: HelpCenter's own pricing page (helpcenterapp.com/pricing, read 12 November 2026) also sells an Unlimited plan at $200 a month, or $1,999.92 billed annually, with unlimited tickets.",
+   "price_note": "(re-verified 2026-11-01 and again, unchanged, on 2026-11-12 on apps.shopify.com/helpcenter) Free to install, and the meter is tickets rather than agents. The plan ladder changed since our earlier reading: the small Basic tier is gone, so the first paid step is now Standard. Free covers 10 tickets a month. The App Store listing (read 3 Dec 2026) says $0.25 for each ticket after the first 10; in our own test on 17 Nov 2026 the Helpdesk tab on Free said top-ups are only available on paid plans, and we did not test billing past ten tickets, so we cannot confirm that overage works on Free. Standard is $40 a month or $400 a year (the listing says this saves 17%) for 500 tickets, then $0.15 each, with unlimited seats. Advanced is $70 or $700 a year for 1,000 tickets, then $0.12. Enterprise is $120 or $1,200 a year for 2,000 tickets, then $0.10 per ticket (the listing prints it as “0.1 per ticket”), and adds a dedicated account manager. Every paid tier carries a 14-day free trial and all charges are billed in USD. Which means the jump from free to paid is now $0 to $40: on Free, 170 tickets a month cost $40 in overage, so below that volume staying on Free is cheaper than Standard. The App Store lists it as “SB: Helpdesk, Live Chat & FAQs” from Shark Byte, Inc — the product calls itself HelpCenter, so you will see both names. Rating 4.6 from 318 reviews on 1 November and again on 12 November 2026. Not on the listing: HelpCenter's own pricing page (helpcenterapp.com/pricing, read 12 November 2026) also sells an Unlimited plan at $200 a month, or $1,999.92 billed annually, with unlimited tickets.",
    "flags": [
     {
      "flag": "usage_metered",
@@ -828,7 +828,7 @@
     },
     {
      "flag": "free_tier",
-     "evidence": "Free covers 10 tickets a month and charges $0.25 for each one after that.",
+     "evidence": "Free covers 10 tickets a month.",
      "evidence_excerpt": null,
      "source_url": "https://apps.shopify.com/helpcenter",
      "evidence_field": "dossier pricing notes and honest knock",
@@ -1095,7 +1095,7 @@
    "entry_price": "$19",
    "entry_price_terms": "Starter · per month for 800 conversations, live human takeover and discount codes…",
    "pricing_status": "public",
-   "price_note": "(read 2026-08-19 and re-verified unchanged 2026-10-09 on apps.shopify.com/neuroads-chatbot) Four tiers, priced by conversations per month. Free: 200 conversations, AI answers about products, collections and orders, rich product cards with add-to-cart, order status and tracking in chat, replies in the shopper's language. Starter $19 a month: 800 conversations, plus live human takeover and discount codes offered in chat, 7-day free trial. Growth $49 a month or $468 a year (save 20%): 3,000 conversations, plus a revenue and ROAS dashboard, A/B testing on the chat greeting, answer insights and Klaviyo, 7-day free trial. Unlimited $119 a month or $1,142 a year (save 20%): unlimited conversations, WhatsApp and Klaviyo, advanced reporting with CSV export, chat-only discount codes, removal of the 'Powered by NeuroAds' label, a year of conversation history and dedicated onboarding, 7-day free trial. All charges are billed in USD and recur every 30 days. Two things the pricing table does not settle. What counts as one conversation — a shopper session, a thread, a single message — is defined nowhere, and it is the only unit the whole ladder is built on. On 19 August 2026 the listing summary also advertised a 30-day trial against the table's seven days; on 9 October 2026 the summary says only 'Free trial available' and every paid plan shows a 7-day free trial. Developer NEUROAD VENTURES LLC of Newport Beach, California; the app launched 5 June 2026 and had six App Store reviews on 19 August 2026 and twelve, all five stars, on 9 October 2026.",
+   "price_note": "(re-verified 2026-12-03 on apps.shopify.com/neuroads-chatbot, every amount unchanged; earlier reading: read 2026-08-19 and re-verified unchanged 2026-10-09 on apps.shopify.com/neuroads-chatbot) Four tiers, priced by conversations per month. Free: 200 conversations, AI answers about products, collections and orders, rich product cards with add-to-cart, order status and tracking in chat, replies in the shopper's language. Starter $19 a month: 800 conversations, plus live human takeover and discount codes offered in chat, 7-day free trial. Growth $49 a month or $468 a year (save 20%): 3,000 conversations, plus a revenue and ROAS dashboard, A/B testing on the chat greeting, answer insights and Klaviyo, 7-day free trial. Unlimited $119 a month or $1,142 a year (save 20%): unlimited conversations, WhatsApp and Klaviyo, advanced reporting with CSV export, chat-only discount codes, removal of the 'Powered by NeuroAds' label, a year of conversation history and dedicated onboarding, 7-day free trial. All charges are billed in USD and recur every 30 days. Two things the pricing table does not settle. What counts as one conversation — a shopper session, a thread, a single message — is defined nowhere, and it is the only unit the whole ladder is built on. On 19 August 2026 the listing summary also advertised a 30-day trial against the table's seven days; on 9 October 2026 the summary says only 'Free trial available' and every paid plan shows a 7-day free trial. Developer NEUROAD VENTURES LLC of Newport Beach, California; the app launched 5 June 2026 and had six App Store reviews on 19 August 2026 and twelve, all five stars, on 9 October 2026. Re-read on 3 December 2026: the four tiers, the 7-day trials and the yearly Growth and Unlimited prices are unchanged, and the listing still shows twelve reviews, all five stars, the newest dated 1 September 2026.",
    "flags": [
     {
      "flag": "usage_metered",
@@ -1103,7 +1103,7 @@
      "evidence_excerpt": null,
      "source_url": "https://apps.shopify.com/neuroads-chatbot",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-09"
+     "verified_at": "2026-12-03"
     },
     {
      "flag": "free_tier",
@@ -1111,12 +1111,12 @@
      "evidence_excerpt": null,
      "source_url": "https://apps.shopify.com/neuroads-chatbot",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-09"
+     "verified_at": "2026-12-03"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-09",
-   "first_observed_at": "2026-08-19"
+   "price_verified_at": "2026-12-03",
+   "first_observed_at": "2026-12-03"
   },
   {
    "name": "Orateur",
