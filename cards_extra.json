@@ -12049,5 +12049,29 @@
   "verified": "2026-12-02",
   "catch": "Keyword research suite with KWFinder, rank tracking and backlinks; free plan with 5 lookups a day, paid plans from EUR 37.70 a month billed yearly.",
   "best": "Freelancers and small teams who want keyword research, SERP checks and rank tracking in one subscription, with a free plan to try the keyword tool first."
+ },
+ "Semrush": {
+  "flags": [
+   [
+    "🪑",
+    "Per-seat pricing",
+    "per_seat"
+   ],
+   [
+    "🧩",
+    "Add-ons extra",
+    "addons_extra"
+   ],
+   [
+    "🆓",
+    "Free tier",
+    "free_tier"
+   ]
+  ],
+  "price": "€112.52",
+  "price_note": "SEO · SEO EUR 112.52 a month billed yearly on semrush.com/pricing, read…",
+  "verified": "2026-12-03",
+  "catch": "Large SEO and AI-visibility suite with keyword research, tracking and audits; free account with limited reports, paid plans from EUR 112.52 a month billed yearly.",
+  "best": "Agencies and in-house SEO teams who want keyword research, rank tracking and site audits in one suite, with a free account to look around first."
  }
 }
