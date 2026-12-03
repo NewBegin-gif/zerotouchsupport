@@ -1697,8 +1697,15 @@
   "pw_soort": "restructure"
  },
  "CloudTask": {
-  "verified": "2026-10-08",
-  "catch": "The $299 is the honest part and also the small part: their FAQ calls it a one-time deposit to start a search, denies any monthly platform fee, and says it goes toward your first placement.",
+  "flags": [
+   [
+    "🧮",
+    "Usage-metered",
+    "usage_metered"
+   ]
+  ],
+  "verified": "2026-12-03",
+  "catch": "The $299 is the honest part and also the small part: their FAQ calls it a deposit per hire, denies any monthly platform fee, and credits it toward that hire's placement fee or first monthly payment.",
   "best": "Companies hiring GTM roles (SDRs, BDRs and similar) who want LATAM talent without setting up their own payroll and compliance in another country."
  },
  "Cloudways": {
@@ -7627,7 +7634,7 @@
   ],
   "price": "$12",
   "price_note": "from · per month billed annually ($144/yr), or $19 month to month",
-  "verified": "2026-10-07",
+  "verified": "2026-12-03",
   "catch": "Credits don't carry over month to month, and a few users report slow support/account responses, so run the free plan through a full create-and-publish loop before you pay.",
   "coupon": {
    "code": "AIBUILDERMARKETPLACE",
@@ -9098,7 +9105,7 @@
  "24-7PressRelease": {
   "price": "$29",
   "price_note": "Simple Post · one-off, per release, posted on their own site only",
-  "verified": "2026-10-08",
+  "verified": "2026-12-03",
   "catch": "Priced per release; the $29 plan only posts on their own site, without distribution.",
   "best": "Small businesses, authors and local firms that send an occasional announcement and want a fixed per-release price instead of a PR subscription."
  },
