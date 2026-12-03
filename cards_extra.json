@@ -12034,6 +12034,10 @@
   "price_note": "Creator · Creator $19 a month billed yearly on playout.video/pricing, read…",
   "verified": "2026-12-02",
   "catch": "24/7 livestream tool that plays your uploaded videos to YouTube, Twitch and other platforms; free plan with a watermark, paid plans from $19 a month billed yearly.",
+  "coupon": {
+   "code": "AIBUILDER20",
+   "label": "20% off the first payment with the code AIBUILDER20"
+  },
   "best": "Channel owners and small shows who want a 24/7 stream from videos they already have, with a free plan to set it up first."
  },
  "Mangools": {
