@@ -248,7 +248,7 @@
   ],
   "price": "$1.50",
   "price_note": "from · per person contacted (charged daily, no subscription)",
-  "verified": "2026-10-15",
+  "verified": "2026-12-03",
   "catch": "Judge it on cost per meeting, not the sticker.",
   "best": "Sales teams with a clear ICP and offer that want autonomous AI to qualify leads, personalize outreach and book meetings around the clock.",
   "pw": "plans rebuilt Nov 2026",
@@ -1536,7 +1536,7 @@
   ],
   "price": "$32",
   "price_note": "from · per month",
-  "verified": "2026-10-17",
+  "verified": "2026-12-03",
   "catch": "The four tiers sell two different products, and only one of them is self-serve.",
   "best": "Revenue teams that want every call captured: by default with no notetaker bot in the meeting, though a customisable bot is there for teams that prefer one."
  },
@@ -2925,8 +2925,8 @@
   ],
   "price": "$23",
   "price_note": "Lite · per month at the REGULAR rate",
-  "verified": "2026-11-29",
-  "catch": "Two things multiply the number you first see. The promotional rates end: on 29 November 2026 the page shows 90% off for four months (Lite $2.30, Plus $4.30, Premium $7 a month), after which you pay $23, $43 or $70.",
+  "verified": "2026-12-04",
+  "catch": "Two things multiply the number you first see. The promotional rates end: on 4 December 2026 the page shows 80% off for three months (Lite $4.60, Plus $8.60, Premium $14 a month), after which you pay $23, $43 or $70.",
   "best": "Freelancers and small service firms who bill time and want invoicing that chases payment for them: the client cap is generous enough at Plus for most one-person businesses."
  },
  "Freshchat": {
@@ -6218,7 +6218,7 @@
   ],
   "price": "$97",
   "price_note": "from · per year, or $9/mo (50 digital scans/mo)",
-  "verified": "2026-10-11",
+  "verified": "2026-12-04",
   "catch": "Its unique trick is the Magic Envelope, where you literally mail a stuffed envelope of paper receipts and humans digitize them.",
   "best": "Businesses drowning in PAPER receipts (trades, field crews, owners with shoeboxes of history) who want them humanly digitized, verified and IRS-ready.",
   "pw": "price down Nov 2026",
@@ -6629,7 +6629,7 @@
   ],
   "price": "$15",
   "price_note": "Starter · per month, removing Storista's branding and adding Instagram/TikTok…",
-  "verified": "2026-10-10",
+  "verified": "2026-12-03",
   "catch": "The first thing to know is how much this ladder has moved.",
   "best": "Shopify stores that already produce TikTok or Reels content and want it on the storefront as shoppable video."
  },
@@ -8076,7 +8076,7 @@
   ],
   "price": "$19",
   "price_note": "from · per agent a month, annual billing (US storefront)",
-  "verified": "2026-10-07",
+  "verified": "2026-12-04",
   "catch": "Three separate multipliers sit on top of the number you first see. The prices shown are annual-billed: month-to-month costs more: €25, €69 and €149 per agent against €19, €55 and €115, read from the Netherlands on 7 October 2026.",
   "best": "Support teams past the point where a shared inbox works, who need routing, a help centre and reporting in one place and have the volume to justify per-agent pricing."
  },
@@ -8361,7 +8361,7 @@
   ],
   "price": "$20",
   "price_note": "from · per month billed annually ($25 monthly), 10,000 visitors",
-  "verified": "2026-10-10",
+  "verified": "2026-12-04",
   "catch": "Poptin sells two products behind one toggle, and the catch depends on which one you buy.",
   "best": "Sites that want popups, forms and coupons with a usable free tier and a cheap first paid rung ($20 a month billed annually for 10,000 visitors."
  },
@@ -9301,7 +9301,7 @@
    ]
   ],
   "price_state": "quote-only",
-  "verified": "2026-10-10",
+  "verified": "2026-12-04",
   "catch": "No public prices; the licence auto-renews unless you cancel in writing 30 days before it ends.",
   "best": "Fleets that want safety cameras, telematics and equipment tracking from one vendor and are prepared to negotiate a multi-package quote."
  },
@@ -9853,7 +9853,7 @@
   ],
   "price": "$29.99",
   "price_note": "Limited · billed monthly",
-  "verified": "2026-10-22",
+  "verified": "2026-12-03",
   "catch": "Product, shipping and transaction costs on top; refund terms contradict each other.",
   "best": "Online sellers on Shopify, eBay, Amazon, TikTok Shop and similar channels who want to dropship from one wholesale catalogue and push listings into several stores."
  },
@@ -9867,7 +9867,7 @@
   ],
   "price": "$49",
   "price_note": "Starter · billed monthly",
-  "verified": "2026-10-15",
+  "verified": "2026-12-03",
   "catch": "Payments non-refundable; card required for the trial; requests expire monthly.",
   "best": "Local businesses that want to send review requests by SMS and email, watch their Google reviews and answer them from one dashboard."
  },

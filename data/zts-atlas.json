@@ -848,20 +848,20 @@
    "entry_price": "$29",
    "entry_price_terms": "Essential · per seat per month",
    "pricing_status": "public",
-   "price_note": "(read 2026-11-17 on intercom.com/pricing, US dollars per seat per month, billed annually) Essential $29 (new customers $19, 35% off), Advanced $85, Expert $132; billed monthly $39, $99 and $139 per seat, per Intercom's help article 'Fin and Intercom plans explained' read the same day; every plan includes the Fin AI Agent, charged at $0.99 per outcome. Fin alone for an existing helpdesk: $0.99 per outcome, no seats, minimum monthly commitment. Early Stage programme: 96% off for startups under $10M raised with 15 employees or fewer. Free trial of 14 days, no credit card required, with Fin and the Pro, Proactive Support Plus and Copilot add-ons included during the trial. We have not paid for a plan.",
+   "price_note": "(re-read 2026-12-03 on intercom.com/pricing, US dollars per seat per month, billed annually) Essential $29 (new customers $19, 35% off), Advanced $85, Expert $132; billed monthly $39, $99 and $139 per seat, per Intercom's help article 'Fin and Intercom plans explained' read the same day; every plan includes the Fin AI Agent, charged at $0.99 per outcome. Fin alone for an existing helpdesk: $0.99 per outcome, no seats, minimum monthly commitment. Early Stage programme: 96% off for startups under $10M raised with 15 employees or fewer. Free trial of 14 days, no credit card required, with Fin and the Pro, Proactive Support Plus and Copilot add-ons included during the trial. We have not paid for a plan.",
    "flags": [
     {
      "flag": "per_seat",
-     "evidence": "(read 2026-11-17 on intercom.com/pricing, US dollars per seat per month, billed annually) Essential $29 (new customers $19, 35% off), Advanced $85, Expert $132; billed monthly $39, $99 and $139 per seat, per Intercom's help article 'Fin and Intercom plans explained' read the same day; every plan includes the Fin AI Agent, charged at $0.99 per outcome.",
-     "evidence_excerpt": "(read 2026-11-17 on intercom.com/pricing, US dollars per seat per month, billed annually) Essential $29 (new customers $19, 35% off), Advanced $85, Expert $132; billed monthly $39, $99 and $139 per s…",
+     "evidence": "(re-read 2026-12-03 on intercom.com/pricing, US dollars per seat per month, billed annually) Essential $29 (new customers $19, 35% off), Advanced $85, Expert $132; billed monthly $39, $99 and $139 per seat, per Intercom's help article 'Fin and Intercom plans explained' read the same day; every plan includes the Fin AI Agent, charged at $0.99 per outcome.",
+     "evidence_excerpt": "(re-read 2026-12-03 on intercom.com/pricing, US dollars per seat per month, billed annually) Essential $29 (new customers $19, 35% off), Advanced $85, Expert $132; billed monthly $39, $99 and $139 pe…",
      "source_url": "https://www.intercom.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-17"
+     "verified_at": "2026-12-03"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-17",
-   "first_observed_at": "2026-11-17"
+   "price_verified_at": "2026-12-03",
+   "first_observed_at": "2026-12-03"
   },
   {
    "name": "Jotform AI Agents",
@@ -1834,7 +1834,7 @@
    "entry_price": "$19",
    "entry_price_terms": "per agent a month, annual billing (US storefront)",
    "pricing_status": "public",
-   "price_note": "(re-verified 2026-08-12, read on their own pricing page from two countries) Per agent per month on annual billing, US storefront: Support Team $19, Suite Team $55, Suite Professional $115. Suite Enterprise + Copilot is quote-only. The page geo-prices — read from Europe the same three tiers show €19, €55 and €115 — so check which storefront your quote came from. Annual billing carries a stated 20% discount. Read again from the Netherlands on 7 October 2026: the euro tiers are unchanged, and the page now also prints monthly rates of €25, €69 and €149 per agent (a saving of 24%, 20% and 23% on annual), includes 5 automated resolutions per agent a month on the Team tiers and 10 on Professional, and charges €1.50 per extra resolution committed or €2.00 pay-as-you-go. Paid add-ons on top of the seat price: Copilot $50 per agent/month (€50), Workforce Engagement bundle $50 (€50), Contact Center $83 (€82). Copilot can be attached to Professional and higher only. AI agents are included in Suite and Support plans but metered by 'automated resolutions' beyond the plan allowance, and App Builder, Action Builder and Voice are billed on consumption above their own allowances.",
+   "price_note": "(re-verified 2026-12-04 on zendesk.com/pricing, served from our server in the euro storefront, every amount we could read unchanged; earlier reading: re-verified 2026-08-12, read on their own pricing page from two countries) Per agent per month on annual billing, US storefront: Support Team $19, Suite Team $55, Suite Professional $115. Suite Enterprise + Copilot is quote-only. The page geo-prices — read from Europe the same three tiers show €19, €55 and €115 — so check which storefront your quote came from. Annual billing carries a stated 20% discount. Read again from the Netherlands on 7 October 2026: the euro tiers are unchanged, and the page now also prints monthly rates of €25, €69 and €149 per agent (a saving of 24%, 20% and 23% on annual), includes 5 automated resolutions per agent a month on the Team tiers and 10 on Professional, and charges €1.50 per extra resolution committed or €2.00 pay-as-you-go. Paid add-ons on top of the seat price: Copilot $50 per agent/month (€50), Workforce Engagement bundle $50 (€50), Contact Center $83 (€82). Copilot can be attached to Professional and higher only. AI agents are included in Suite and Support plans but metered by 'automated resolutions' beyond the plan allowance, and App Builder, Action Builder and Voice are billed on consumption above their own allowances. Re-read on 4 December 2026 in the euro storefront (the page served in German): Support Team €19, Suite Team €55 and Suite Professional €115 per agent a month billed annually, and €25, €69 and €149 billed monthly, are unchanged, as are 5 automated resolutions per agent a month on the Team tiers and 10 on Professional, €1.50 per extra resolution committed or €2.00 pay-as-you-go, and the add-ons Copilot €50, Workforce Engagement €50 and Contact Center €82 per agent a month billed annually. The included-resolutions row now adds \"up to 10,000 per year\". The US dollar storefront was not re-read on that date.",
    "flags": [
     {
      "flag": "per_seat",
@@ -1842,7 +1842,7 @@
      "evidence_excerpt": "Read again from the Netherlands on 7 October 2026: the euro tiers are unchanged, and the page now also prints monthly rates of €25, €69 and €149 per agent (a saving of 24%, 20% and 23% on annual), in…",
      "source_url": "https://www.zendesk.com/pricing/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-07"
+     "verified_at": "2026-12-04"
     },
     {
      "flag": "usage_metered",
@@ -1850,7 +1850,7 @@
      "evidence_excerpt": "AI agents are included in Suite and Support plans but metered by 'automated resolutions' beyond the plan allowance, and App Builder, Action Builder and Voice are billed on consumption above their own…",
      "source_url": "https://www.zendesk.com/pricing/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-07"
+     "verified_at": "2026-12-04"
     },
     {
      "flag": "addons_extra",
@@ -1858,20 +1858,20 @@
      "evidence_excerpt": null,
      "source_url": "https://www.zendesk.com/pricing/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-07"
+     "verified_at": "2026-12-04"
     },
     {
      "flag": "annual_lock",
-     "evidence": "(re-verified 2026-08-12, read on their own pricing page from two countries) Per agent per month on annual billing, US storefront: Support Team $19, Suite Team $55, Suite Professional $115.",
-     "evidence_excerpt": null,
+     "evidence": "(re-verified 2026-12-04 on zendesk.com/pricing, served from our server in the euro storefront, every amount we could read unchanged; earlier reading: re-verified 2026-08-12, read on their own pricing page from two countries) Per agent per month on annual billing, US storefront: Support Team $19, Suite Team $55, Suite Professional $115.",
+     "evidence_excerpt": "(re-verified 2026-12-04 on zendesk.com/pricing, served from our server in the euro storefront, every amount we could read unchanged; earlier reading: re-verified 2026-08-12, read on their own pricing…",
      "source_url": "https://www.zendesk.com/pricing/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-07"
+     "verified_at": "2026-12-04"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-07",
-   "first_observed_at": "2026-08-12"
+   "price_verified_at": "2026-12-04",
+   "first_observed_at": "2026-12-04"
   },
   {
    "name": "ZenZap",
