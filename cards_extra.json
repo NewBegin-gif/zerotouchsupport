@@ -290,6 +290,10 @@
   "price_note": "from · a month for 2,000 credits up to $4,300 for 200,000",
   "verified": "2026-11-16",
   "catch": "The credit model is clear on paper with one opaque step: whether a conversation was 'useful', and so billed at five credits, is decided by a language model after it closes.",
+  "coupon": {
+   "code": "",
+   "label": "via our link: 20% off the Business plan for the first 3 months"
+  },
   "best": "Teams that want one AI agent on their own website for support and inbound sales, priced by the work it does rather than by seat."
  },
  "Alidrop": {
@@ -1146,7 +1150,7 @@
   ],
   "price": "€7",
   "price_note": "from · a month or €6.33 billed yearly",
-  "verified": "2026-11-26",
+  "verified": "2026-12-03",
   "catch": "Charging by sends looks cheaper for a big list you email rarely, but the send tiers cap stored contacts too: 5,000 sends a month stores only 500 contacts, and a 20,000-contact list needs the 20,000-send tier whatever you send.",
   "best": "Businesses with large contact lists who email selectively and want to pay by send volume, not list size."
  },
@@ -2793,7 +2797,7 @@
   "pw_soort": "held"
  },
  "Flatpay": {
-  "verified": "2026-10-14",
+  "verified": "2026-12-05",
   "catch": "There is no subscription, but miss £1,100 of card turnover in a month and you are charged £39, which for a quiet month is a monthly fee wearing a different hat.",
   "best": "A physical shop, café or bar with steady card turnover above £1,100 a month that wants one predictable rate on every card type instead of a pricing table full of card categories."
  },
@@ -8161,19 +8165,19 @@
     "usage_metered"
    ],
    [
+    "🧩",
+    "Add-ons extra",
+    "addons_extra"
+   ],
+   [
     "📅",
     "Annual commit",
     "annual_lock"
-   ],
-   [
-    "🆓",
-    "Free tier",
-    "free_tier"
    ]
   ],
   "price": "$20",
   "price_note": "from · per month or $216/yr (1,000 products, 100 keywords)",
-  "verified": "2026-10-14",
+  "verified": "2026-12-05",
   "catch": "The rank tracker checks monthly on Free and weekly on Pro and above, so it is a trend line, not a daily rank check, and more than 100 tracked keywords is a priced step on the vendor's own site.",
   "best": "Shopify or BigCommerce merchants with a few hundred to a few thousand products who want on-page SEO cleaned up in bulk: meta tags, image alt text and file names, URLs."
  },
@@ -8401,14 +8405,14 @@
  "Warn": {
   "price": "$6.99",
   "price_note": "from · per month for unlimited (non-Plus stores), $12.99/mo Plus Plan",
-  "verified": "2026-10-14",
+  "verified": "2026-12-05",
   "catch": "The app is called Warn: Warnings Checkout Blocks, and blocking checkout is the one thing most readers of this listing cannot buy at the advertised price.",
   "best": "Shopify merchants who know exactly which notice they need: a Prop 65 label, a shipping-delay alert, an age-verification disclaimer, a we-no-longer-ship-here message."
  },
  "Gushwork": {
   "price": "$900",
   "price_note": "from · a month, billed monthly",
-  "verified": "2026-10-14",
+  "verified": "2026-12-05",
   "catch": "One published number, and it is the floor. $900 a month is where Gushwork starts and the pricing page never says where it stops: the FAQ puts the final figure down to page volume, growth speed and paid support, confirmed on a call.",
   "best": "Sales-led B2B businesses with no marketer and no agency, that win work through quote requests and consultation calls, and want the research, writing."
  },
@@ -8432,7 +8436,7 @@
   ],
   "price": "$29",
   "price_note": "from · a month or $290 a year (up to 500 orders)",
-  "verified": "2026-10-14",
+  "verified": "2026-12-05",
   "catch": "Reach your plan's order limit and the program does not cost more, it stops.",
   "best": "Shopify stores whose loyalty orders sit comfortably below a plan ceiling and who want the whole program - points, VIP tiers, referrals, the widget."
  },
@@ -10631,7 +10635,7 @@
   ],
   "price": "$97",
   "price_note": "Starter · Starter billed monthly, for one business or a few clients",
-  "verified": "2026-11-07",
+  "verified": "2026-12-03",
   "catch": "Usage and add-on fees come on top of the plan.",
   "coupon": {
    "code": "",
