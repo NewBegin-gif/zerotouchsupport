@@ -232,7 +232,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://zerotouchsupport.com/signal-house-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Signal House: $0.0050 from 500k segments a month, $0.0045 from 1m, $0.0040 from 2m, $0.0035 from 5m and $0.0030 from 10m. Take the entry rate with no minimum.
-- Price: (2026-09-11, re-read on their own pricing page and again on 13 October 2026) Usage-based, no platform subscription. SMS on a 10DLC local number costs $0.0065 per segment with no minimum, falling on volume: $0.0050 from 500k segments a month, $0.0045 from 1m, $0.0040 from 2m, $0.0035 from 5m and $0.0030 from 10m.
+- Price: (2026-09-11, re-read on their own pricing page and again on 13 October and 5 December 2026) Usage-based, no platform subscription. SMS on a 10DLC local number costs $0.0065 per segment with no minimum, falling on volume: $0.0050 from 500k segments a month, $0.0045 from 1m, $0.0040 from 2m, $0.0035 from 5m and $0.0030 from 10m.
 
 ## SimpleTexting
 - Review: https://zerotouchsupport.com/simpletexting-review.html
@@ -310,7 +310,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://zerotouchsupport.com/voye-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Voye: $9.99 for 5 GB, $19.99 for 12 GB, $39.99 for 30 GB, $69.99 for 55 GB, $119.99 for 100 GB. ESIM data pooling beats classic roaming for traveling teams.
-- Price: Published plans (read 13 October 2026 on voyedatapool.com/plans, which now has two switches). Monthly data allowance, billed monthly, 30-day validity: $9.99 for 5 GB, $19.99 for 12 GB, $39.99 for 30 GB, $69.99 for 55 GB, $119.99 for 100 GB — $2.00 down to $1.20 per gigabyte, with 2, 8, 12, 25 and 50 eSIMs included.
+- Price: Published plans (read 13 October 2026 and re-read 5 December 2026 with every figure unchanged, on voyedatapool.com/plans, which has two switches). Monthly data allowance, billed monthly, 30-day validity: $9.99 for 5 GB, $19.99 for 12 GB, $39.99 for 30 GB, $69.99 for 55 GB, $119.99 for 100 GB — $2.00 down to $1.20 per gigabyte, with 2, 8, 12, 25 and 50 eSIMs included.
 
 ## Wati
 - Review: https://zerotouchsupport.com/wati-review.html
@@ -322,7 +322,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://zerotouchsupport.com/weave-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Weave's plans page (getweave.com/plans, read 13 October 2026) is now a configurator: the base plan starts at $199 a month.
-- Price: Weave's plans page (getweave.com/plans, read 13 October 2026) is now a configurator: the base plan starts at $199 a month, and two pre-built bundles cost $149 a month each — Coordinate (online scheduling, digital forms, reminders and follow-ups, appointment confirmations, recall and reactivation) and Attract (reviews, Text Connect, email marketing with 10,000 emails, bulk texting with 5,000 texts). The AI…
+- Price: Weave's plans page (getweave.com/plans, read 13 October 2026 and re-read 5 December 2026 with every figure unchanged) is now a configurator: the base plan starts at $199 a month, and two pre-built bundles cost $149 a month each — Coordinate (online scheduling, digital forms, reminders and follow-ups, appointment confirmations, recall and reactivation) and Attract (reviews, Text Connect, email marketing with…
 
 ## Zendesk
 - Review: https://zerotouchsupport.com/zendesk-review.html

@@ -1349,19 +1349,19 @@
    "entry_price": null,
    "entry_price_terms": null,
    "pricing_status": "see_details",
-   "price_note": "(2026-09-11, re-read on their own pricing page and again on 13 October 2026) Usage-based, no platform subscription. SMS on a 10DLC local number costs $0.0065 per segment with no minimum, falling on volume: $0.0050 from 500k segments a month, $0.0045 from 1m, $0.0040 from 2m, $0.0035 from 5m and $0.0030 from 10m. Numbers are $1.00 a month, dropping to $0.50 between 500 and 1,000 numbers and $0.25 above 1,000. MMS is $0.0200 per segment, $0.0170 above 500k. Toll-free numbers are $1.00 a month with SMS from $0.0079 down to $0.0050. Number lookup is $0.005. A2P 10DLC registration is billed separately: $4.50 for the brand, $15 one-time per campaign, then $1.50 a month for a low-volume campaign or $10 a month for a standard one. Carrier fees are passed through on top and are published per carrier for both directions: outbound SMS is AT&T $0.0035, Verizon $0.0045, T-Mobile $0.0045 and US Cellular $0.0025, while outbound MMS costs two to three times as much — AT&T $0.009, Verizon $0.007, T-Mobile $0.01, US Cellular $0.005. Inbound SMS is AT&T $0.0035, T-Mobile $0.0025, US Cellular $0.0025 and free on Verizon. A2P approval is quoted at 72 hours or less, dropping to 48 hours above 500k segments a month. Every rate table carries the note that all rates are negotiable on volume and agreement terms. Short code is now priced on the same page (13 October 2026): $1,000 one-time setup and $500 for MMS enablement, then $1,000 a month ($11,000 a year paid upfront) for a random code, $1,500 ($16,500) for a vanity code or $500 ($5,500) for a customer self-leased code, with short code SMS on the same ladder as 10DLC from $0.0065 down to $0.0030 and MMS at $0.0200, $0.015 above 500k. Voice is now presented on the home page as a live product (programmable calling, WebRTC softphones, SIP trunking and call analytics) but still has no published rate, and the site's Coming Soon list now names WhatsApp, Salesforce, Medusa, RCS, Alphanumeric and Apple Business.",
+   "price_note": "(2026-09-11, re-read on their own pricing page and again on 13 October and 5 December 2026) Usage-based, no platform subscription. SMS on a 10DLC local number costs $0.0065 per segment with no minimum, falling on volume: $0.0050 from 500k segments a month, $0.0045 from 1m, $0.0040 from 2m, $0.0035 from 5m and $0.0030 from 10m. Numbers are $1.00 a month, dropping to $0.50 between 500 and 1,000 numbers and $0.25 above 1,000. MMS is $0.0200 per segment, $0.0170 above 500k. Toll-free numbers are $1.00 a month with SMS from $0.0079 down to $0.0050. Number lookup is $0.005. A2P 10DLC registration is billed separately: $4.50 for the brand, $15 one-time per campaign, then $1.50 a month for a low-volume campaign or $10 a month for a standard one. Carrier fees are passed through on top and are published per carrier for both directions: outbound SMS is AT&T $0.0035, Verizon $0.005 (it was $0.0045 up to our 13 October reading) and T-Mobile $0.0045, while outbound MMS costs two to three times as much: AT&T $0.009, Verizon $0.007, T-Mobile $0.01. Inbound SMS is AT&T $0.0035, T-Mobile $0.0025 and free on Verizon. On 5 December 2026 the 10DLC carrier tables list those three carriers; US Cellular ($0.0025 for outbound SMS, $0.005 for MMS) now appears only in the toll-free tables. A2P approval is quoted at 72 hours or less, dropping to 48 hours above 500k segments a month. Every rate table carries the note that all rates are negotiable on volume and agreement terms. Short code is now priced on the same page (13 October 2026): $1,000 one-time setup and $500 for MMS enablement, then $1,000 a month ($11,000 a year paid upfront) for a random code, $1,500 ($16,500) for a vanity code or $500 ($5,500) for a customer self-leased code, with short code SMS on the same ladder as 10DLC from $0.0065 down to $0.0030 and MMS at $0.0200, $0.015 above 500k. Voice has been priced on the same page since at least 5 December 2026 (on 13 October it had no published rate): outbound US calls cost $0.012 a minute for the first 100k minutes a month, $0.009 from 100k to 1m and $0.007 from 1m to 10m, with each rate applying only to the minutes inside its band (above 10m: contact sales), and inbound US calls cost $0.005 a minute at every volume. Only answered calls are billed, with a 1-minute minimum and rounding up to the next minute after that; voicemail and answering machines count as answered, and taxes and regulatory surcharges such as USF and E911 are passed through at cost. Voice-enabled local numbers show 'Contact us' instead of a price, though the page says voice can be enabled on an existing Signal House 10DLC number. On 13 October 2026 the site's Coming Soon list named WhatsApp, Salesforce, Medusa, RCS, Alphanumeric and Apple Business.",
    "flags": [
     {
      "flag": "usage_metered",
-     "evidence": "(2026-09-11, re-read on their own pricing page and again on 13 October 2026) Usage-based, no platform subscription.",
+     "evidence": "(2026-09-11, re-read on their own pricing page and again on 13 October and 5 December 2026) Usage-based, no platform subscription.",
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-13"
+     "verified_at": "2026-12-05"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-13",
+   "price_verified_at": "2026-12-05",
    "first_observed_at": "2026-09-11"
   },
   {
@@ -1764,10 +1764,10 @@
    "entry_price": null,
    "entry_price_terms": null,
    "pricing_status": "see_details",
-   "price_note": "Published plans (read 13 October 2026 on voyedatapool.com/plans, which now has two switches). Monthly data allowance, billed monthly, 30-day validity: $9.99 for 5 GB, $19.99 for 12 GB, $39.99 for 30 GB, $69.99 for 55 GB, $119.99 for 100 GB — $2.00 down to $1.20 per gigabyte, with 2, 8, 12, 25 and 50 eSIMs included. The same monthly allowances billed yearly: $100, $200, $400, $700 and $1,150 a year ('Save up to 20%'; against twelve monthly payments the saving is 16.6% to 20.1%), shown as $1.67 down to $0.96 per gigabyte. Yearly data allowance, a single payment with 365-day validity: $500 for 200 GB, $1,000 for 450 GB, $2,000 for 950 GB, $3,500 for 1,800 GB — $2.50 down to $1.94 per gigabyte, with 10, 25, 50 and 75 eSIMs included. Enterprise — unlimited eSIMs, priority support and onboarding — is quoted by their sales team.",
+   "price_note": "Published plans (read 13 October 2026 and re-read 5 December 2026 with every figure unchanged, on voyedatapool.com/plans, which has two switches). Monthly data allowance, billed monthly, 30-day validity: $9.99 for 5 GB, $19.99 for 12 GB, $39.99 for 30 GB, $69.99 for 55 GB, $119.99 for 100 GB — $2.00 down to $1.20 per gigabyte, with 2, 8, 12, 25 and 50 eSIMs included. The same monthly allowances billed yearly: $100, $200, $400, $700 and $1,150 a year ('Save up to 20%'; against twelve monthly payments the saving is 16.6% to 20.1%), shown as $1.67 down to $0.96 per gigabyte. Yearly data allowance, a single payment with 365-day validity: $500 for 200 GB, $1,000 for 450 GB, $2,000 for 950 GB, $3,500 for 1,800 GB — $2.50 down to $1.94 per gigabyte, with 10, 25, 50 and 75 eSIMs included. Enterprise — unlimited eSIMs, priority support and onboarding — is quoted by their sales team.",
    "flags": [],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-13",
+   "price_verified_at": "2026-12-05",
    "first_observed_at": null
   },
   {
@@ -1819,10 +1819,10 @@
    "entry_price": "$199",
    "entry_price_terms": "a month",
    "pricing_status": "public",
-   "price_note": "Weave's plans page (getweave.com/plans, read 13 October 2026) is now a configurator: the base plan starts at $199 a month, and two pre-built bundles cost $149 a month each — Coordinate (online scheduling, digital forms, reminders and follow-ups, appointment confirmations, recall and reactivation) and Attract (reviews, Text Connect, email marketing with 10,000 emails, bulk texting with 5,000 texts). The AI Receptionist (messaging, or voice plus messaging) is in early access and, like the final configured price, is shown only after you submit an email. No long-term contract is required; year-long contracts are discounted. No free trial of the full platform. The page does not print a setup fee or say whether the price is per location; practice owners' reports of a one-time setup fee of about $750 and all-in costs of $400 to $700 a location are third-party, not Weave's figures.",
+   "price_note": "Weave's plans page (getweave.com/plans, read 13 October 2026 and re-read 5 December 2026 with every figure unchanged) is now a configurator: the base plan starts at $199 a month, and two pre-built bundles cost $149 a month each — Coordinate (online scheduling, digital forms, reminders and follow-ups, appointment confirmations, recall and reactivation) and Attract (reviews, Text Connect, email marketing with 10,000 emails, bulk texting with 5,000 texts). The AI Receptionist (messaging, or voice plus messaging) is in early access and, like the final configured price, is shown only after you submit an email. No long-term contract is required; year-long contracts are discounted. No free trial of the full platform. The page does not print a setup fee or say whether the price is per location; practice owners' reports of a one-time setup fee of about $750 and all-in costs of $400 to $700 a location are third-party, not Weave's figures.",
    "flags": [],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-13",
+   "price_verified_at": "2026-12-05",
    "first_observed_at": null
   },
   {
