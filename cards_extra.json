@@ -464,7 +464,7 @@
   ],
   "price": "$79",
   "price_note": "Lite · billed monthly, as published for all three tiers",
-  "verified": "2026-10-13",
+  "verified": "2026-12-04",
   "catch": "The $39.50 headline is a three-month rate against a $79 list price, so the bill doubles in month four; users beyond the two included cost $20 a month each.",
   "best": "Small nonprofits and faith-based organisations that need true fund accounting rather than general small-business bookkeeping: tracking restricted and unrestricted funds separately is the thing generic tools cannot do."
  },
@@ -800,7 +800,7 @@
   ],
   "price": "$25",
   "price_note": "from · per month billed yearly ($30 monthly)",
-  "verified": "2026-10-13",
+  "verified": "2026-12-04",
   "catch": "Read the seat row before the price row. Professional and Business both cap at two full editing seats, so a \"mid-sized team\" plan at $134/mo annual still buys two people who can actually build.",
   "best": "Agencies and in-house teams shipping email at volume across brands or ESPs: a dedicated builder with approvals."
  },
@@ -888,7 +888,7 @@
   ],
   "price": "$49",
   "price_note": "from · a month, up to $10K monthly ad spend (price then scales with spend)",
-  "verified": "2026-10-13",
+  "verified": "2026-12-04",
   "catch": "The honest catch is that pricing tracks your ad spend, so a scaling advertiser's bill rises with their budget: Pro alone ladders from $99 to $1,799 a month between a $10,000 and a $500,000 ceiling, and past $500,000 only Enterprise is left.",
   "best": "Performance marketers and agencies running real ad budgets who want rule-based automation, scaling and creative insights across Meta, Google, TikTok and Snapchat."
  },
@@ -1066,7 +1066,7 @@
     "usage_metered"
    ]
   ],
-  "verified": "2026-10-13",
+  "verified": "2026-12-04",
   "catch": "It removes invalid addresses, which protects deliverability, but it can't make a cold list warm or a purchased list legitimate, and 'accept-all' results are a gamble, not verified.",
   "coupon": {
    "code": "",
@@ -1256,7 +1256,7 @@
   ],
   "price": "$42",
   "price_note": "from · per month (5 members)",
-  "verified": "2026-10-13",
+  "verified": "2026-12-04",
   "catch": "The per-team-member tiers are the thing to size honestly: your clients report for free as guests, but everyone on your side who works the feedback needs a seat, so a growing agency steps up tiers.",
   "best": "Web agencies and site teams that want clients to point-and-click feedback directly on the page, and, new in 2026, want AI agents (Claude Code."
  },
@@ -3201,8 +3201,8 @@
  },
  "Grapevine": {
   "price": "$25",
-  "price_note": "from · a month",
-  "verified": "2026-10-13",
+  "price_note": "from · per month (up to 5 Shopify POS locations, unlimited responses, no free tier)",
+  "verified": "2026-12-04",
   "catch": "There is no free tier and no small plan, so from day fifteen the app costs $25 a month whether it collects four responses or forty thousand.",
   "best": "Shopify stores running more than one marketing channel that want attribution from customers rather than from cookies: post-purchase 'how did you hear about us'."
  },
@@ -3886,7 +3886,7 @@
    ]
   ],
   "price_state": "quote-only",
-  "verified": "2026-10-13",
+  "verified": "2026-12-04",
   "catch": "There is no sticker to compare: no seat price is published, and minutes, AI human-voice detection (a premium add-on, on Multi-Line only), ConnectionBoost, Conversation Intelligence and DNC compliance are each priced apart, so ask for the whole basket in one written quote.",
   "best": "Outbound sales teams living in their CRM that want a serious power dialer with local presence, SMS and automation."
  },
@@ -6506,7 +6506,7 @@
   ],
   "price": "$15",
   "price_note": "from · per user a month billed annually, or $18 monthly",
-  "verified": "2026-10-13",
+  "verified": "2026-12-04",
   "catch": "Plus and Pro both stop at 30 meetings per user per month, so a rep taking two calls a day is pushed to Premium at $40, nearly triple the entry price.",
   "best": "Sales and customer-facing teams that already run most conversations on video and want the coaching layer (talk-time."
  },
@@ -6937,11 +6937,16 @@
     "🧩",
     "Add-ons extra",
     "addons_extra"
+   ],
+   [
+    "🆓",
+    "Free tier",
+    "free_tier"
    ]
   ],
   "price": "$249",
   "price_note": "from · a year (multi-user access, 250 free TIN matches)",
-  "verified": "2026-10-12",
+  "verified": "2026-12-04",
   "catch": "Per-form pricing is cheap for a handful of 1099s, but it's metered: TIN matching, W-9 requests, state filing and corrections can each carry their own charge.",
   "best": "Businesses and accountants who need to e-file 1099s, W-2s and related forms accurately and cheaply, especially seasonal or higher-volume filers."
  },
@@ -9343,7 +9348,7 @@
   ],
   "price": "$215",
   "price_note": "Basic · per month billed annually, 3 user licences",
-  "verified": "2026-10-11",
+  "verified": "2026-12-04",
   "catch": "Payment processing rates are not published, and inventory and purchase orders start on the $359 Clever plan.",
   "best": "Independent auto repair, tire and fleet service shops with roughly 3 to 6 staff who want estimates, inspections, customer texting."
  },

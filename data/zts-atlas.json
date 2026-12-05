@@ -912,7 +912,7 @@
    "entry_price": null,
    "entry_price_terms": null,
    "pricing_status": "quote_only",
-   "price_note": "(2026-10-13, read on their own pricing page) No seat price is published. Three plans are listed — Professional, Single-Line PowerDialer and Multi-Line PowerDialer — and no amount is rendered anywhere on the page; the billing toggle that used to sit above the cards has gone too, so there is now no path from this page to a number. The core phone system is identical on all three; what separates them is dialling. There is no PowerDialer on Professional, one line on Single-Line, and up to four simultaneous lines on Multi-Line — also the only tier offering AI human voice detection, as a premium add-on. ConnectionBoost, Conversation Intelligence and DNC compliance are add-ons at every tier. The plan cards claim unlimited US/Canada minutes while the FAQ published in the page's own structured data prices unlimited US and Canada minutes at $30 a month per user, so which of the two applies belongs in writing in your quote. First US/Canada number free, extra local numbers $5.00 a month, porting in free. Texts from $0.011 each ($11 per 1,000) on a registered 10DLC number, inbound free. 7-day trial, no credit card. When we tried on 18 November 2026, the sign-up at kixie.com/sign-up/ required a US phone number, so we could not register from the Netherlands.",
+   "price_note": "(re-verified 2026-12-04 on kixie.com/pricing, unchanged; earlier reading 2026-10-13 on their own pricing page) No seat price is published. Three plans are listed — Professional, Single-Line PowerDialer and Multi-Line PowerDialer — and no amount is rendered anywhere on the page; the billing toggle that used to sit above the cards has gone too, so there is now no path from this page to a number. The core phone system is identical on all three; what separates them is dialling. There is no PowerDialer on Professional, one line on Single-Line, and up to four simultaneous lines on Multi-Line — also the only tier offering AI human voice detection, as a premium add-on. ConnectionBoost, Conversation Intelligence and DNC compliance are add-ons at every tier. The plan cards claim unlimited US/Canada minutes while the FAQ published in the page's own structured data prices unlimited US and Canada minutes at $30 a month per user, so which of the two applies belongs in writing in your quote. First US/Canada number free, extra local numbers $5.00 a month, porting in free. Texts from $0.011 each ($11 per 1,000) on a registered 10DLC number, inbound free. 7-day trial, no credit card. When we tried on 18 November 2026, the sign-up at kixie.com/sign-up/ required a US phone number, so we could not register from the Netherlands. Re-read on 4 December 2026: still no seat price on the page, the same three plans with the same dialling split, the 7-day trial without a credit card, and in the structured-data FAQ the $30 a month per user for unlimited US and Canada minutes, $5.00 a month for extra local numbers and texts from $0.011 each.",
    "flags": [
     {
      "flag": "quote_only",
@@ -920,7 +920,7 @@
      "evidence_excerpt": null,
      "source_url": "https://www.kixie.com/pricing/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-13"
+     "verified_at": "2026-12-04"
     },
     {
      "flag": "per_seat",
@@ -928,7 +928,7 @@
      "evidence_excerpt": "The plan cards claim unlimited US/Canada minutes while the FAQ published in the page's own structured data prices unlimited US and Canada minutes at $30 a month per user, so which of the two applies …",
      "source_url": "https://www.kixie.com/pricing/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-13"
+     "verified_at": "2026-12-04"
     },
     {
      "flag": "addons_extra",
@@ -936,12 +936,12 @@
      "evidence_excerpt": null,
      "source_url": "https://www.kixie.com/pricing/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-13"
+     "verified_at": "2026-12-04"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-13",
-   "first_observed_at": "2026-10-13"
+   "price_verified_at": "2026-12-04",
+   "first_observed_at": "2026-12-04"
   },
   {
    "name": "KrispCall",
