@@ -231,7 +231,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Signal House
 - Review: https://zerotouchsupport.com/signal-house-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
-- Verdict: Signal House: $0.0050 from 500k segments a month, $0.0045 from 1m, $0.0040 from 2m, $0.0035 from 5m and $0.0030 from 10m. Take the entry rate with no minimum.
+- Verdict: Signal House: Usage-based, no platform subscription. The first is voice, which was unpriced for months: on 13 October 2026 the page printed no voice rate.
 - Price: (2026-09-11, re-read on their own pricing page and again on 13 October and 5 December 2026) Usage-based, no platform subscription. SMS on a 10DLC local number costs $0.0065 per segment with no minimum, falling on volume: $0.0050 from 500k segments a month, $0.0045 from 1m, $0.0040 from 2m, $0.0035 from 5m and $0.0030 from 10m.
 
 ## SimpleTexting
@@ -321,7 +321,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Weave
 - Review: https://zerotouchsupport.com/weave-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
-- Verdict: Weave's plans page (getweave.com/plans, read 13 October 2026) is now a configurator: the base plan starts at $199 a month.
+- Verdict: Weave's plans page (getweave.com/plans, read 13 October 2026 and re-read 5 December 2026 with every figure unchanged) is now a configurator.
 - Price: Weave's plans page (getweave.com/plans, read 13 October 2026 and re-read 5 December 2026 with every figure unchanged) is now a configurator: the base plan starts at $199 a month, and two pre-built bundles cost $149 a month each — Coordinate (online scheduling, digital forms, reminders and follow-ups, appointment confirmations, recall and reactivation) and Attract (reviews, Text Connect, email marketing with…
 
 ## Zendesk
