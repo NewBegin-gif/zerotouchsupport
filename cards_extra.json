@@ -655,7 +655,7 @@
   ],
   "price": "$129.99",
   "price_note": "Pro · billed yearly",
-  "verified": "2026-10-15",
+  "verified": "2026-12-05",
   "catch": "Free voice notes stop at 1 minute; paid plans are non-refundable.",
   "best": "Individual professionals, students and journalers who want voice memos, recordings, files and YouTube videos turned into transcripts."
  },
@@ -9663,10 +9663,10 @@
     "per_seat"
    ]
   ],
-  "price": "$18",
-  "price_note": "Starter · per user per month billed annually, $20 billed monthly",
-  "verified": "2026-10-15",
-  "catch": "The 7-day trial needs a card and converts to paid; a second mailbox per user needs the $28 Plus plan.",
+  "price": "$20",
+  "price_note": "Starter · per user per month billed annually, $25 billed monthly",
+  "verified": "2026-12-05",
+  "catch": "The 7-day trial needs a card and converts to paid; a third mailbox per user costs extra on every plan.",
   "best": "Busy founders, executives and small teams on Gmail or Outlook who want their inbox sorted, replies drafted and newsletters cleared by AI."
  },
  "Pdfdodo": {
@@ -9800,7 +9800,7 @@
  "EliteCart": {
   "price": "$29.99",
   "price_note": "Essentials · per month, billed every 30 days through Shopify in USD",
-  "verified": "2026-10-15",
+  "verified": "2026-12-05",
   "catch": "No free plan; the volume ladder above 200 orders is unpublished.",
   "best": "Shopify stores that want a designed cart drawer with one-click add-ons, a reward bar and in-cart upsells."
  },
@@ -9843,7 +9843,7 @@
   ],
   "price": "$25",
   "price_note": "Creator · billed monthly",
-  "verified": "2026-10-15",
+  "verified": "2026-12-05",
   "catch": "Usage billed per input character; unused credits forfeit on cancel.",
   "best": "Developers and product teams building consumer apps with realtime voice, who want text-to-speech."
  },
@@ -9895,9 +9895,16 @@
   "best": "Windows users and organisations that already work with WordPerfect documents or Reveal Codes."
  },
  "EasyBrise": {
+  "flags": [
+   [
+    "🧩",
+    "Add-ons extra",
+    "addons_extra"
+   ]
+  ],
   "price": "$295",
   "price_note": "Global Launch · one-time setup fee, plus the state filing fee",
-  "verified": "2026-10-15",
+  "verified": "2026-12-05",
   "catch": "State fee on top; agent and address renew after year one.",
   "best": "Founders outside the United States who want a Wyoming or Delaware LLC or C-Corp with an EIN, registered agent and US address handled in one first-year package."
  },
