@@ -100,7 +100,7 @@
   ],
   "price": "$49",
   "price_note": "from · per month minimum on Self-Serve",
-  "verified": "2026-11-17",
+  "verified": "2026-12-03",
   "catch": "The honest math is 10% of the ad spend Adwisely manages, with the monthly minimum as a floor rather than a fee on top: on Self-Serve you pay $49 below about $490 of spend, $500 at $5,000, and never more than $3,250 a month.",
   "best": "E-commerce stores (Shopify, WooCommerce, BigCommerce) that want automated, largely hands-off retargeting and prospecting ads on Meta and Google."
  },
@@ -435,7 +435,7 @@
   ],
   "price": "$94",
   "price_note": "Plus (3 million events) · per month, from the bill estimator on the pricing page",
-  "verified": "2026-10-21",
+  "verified": "2026-12-03",
   "catch": "The cost lands on events instead of seats, and events are the thing you control least: an instrumentation change or a growth spurt moves your bill without anyone choosing to upgrade.",
   "best": "Product teams who want everyone looking at the same behavioural data: the free 2 million events a month is a real working tier, not a demo."
  },
@@ -591,7 +591,7 @@
   ],
   "price": "$129",
   "price_note": "from · a month, billed annually (a stated $360/yr saving), 5 seats",
-  "verified": "2026-12-02",
+  "verified": "2026-12-03",
   "catch": "Two honest notes. It's credit-metered: AI credits and brand-tracking slots cap what you can generate and monitor, so a heavy user burns through Core's allowance and steps up to Plus.",
   "best": "Performance marketers and creative teams that want competitor ad research and AI ad-creative generation for Meta and TikTok in one platform."
  },
@@ -1088,7 +1088,7 @@
   ],
   "price": "$199",
   "price_note": "Individual · per month, billed annually",
-  "verified": "2026-10-18",
+  "verified": "2026-12-06",
   "catch": "No free plan; Individual covers 3 keywords and 1 user.",
   "best": "Marketing and PR teams, agencies and growing businesses that want to track mentions of their brand, competitors and campaigns across social media, news."
  },
@@ -3109,7 +3109,7 @@
   ],
   "price": "$4.17",
   "price_note": "from · a month per technician plus $0.08 per device, billed annually",
-  "verified": "2026-09-23",
+  "verified": "2026-12-03",
   "catch": "AnyDesk tends to feel faster and lower-latency, and TeamViewer carries the heavier security/compliance certifications (HIPAA, SOC 2).",
   "best": "IT and support people who want to connect from a browser and can ask the other person to run a small file: at a fair price or a one-time fee."
  },
@@ -3225,7 +3225,7 @@
   ],
   "price": "$59",
   "price_note": "from · a year (1 site, standard support)",
-  "verified": "2026-11-27",
+  "verified": "2026-12-03",
   "catch": "Two honest notes. It's a WordPress-only plugin (no WordPress, no Gravity Forms) and its real power often lives in paid add-ons and third-party extensions, so a advanced setup can cost more than the base license suggests.",
   "best": "WordPress site owners and developers who want powerful, self-hosted forms with conditional logic, payments and deep integrations they fully control."
  },
@@ -3679,7 +3679,7 @@
   ],
   "price": "$34",
   "price_note": "from · a month billed annually (25 agents, 1,000 conversations/mo)",
-  "verified": "2026-09-24",
+  "verified": "2026-12-03",
   "catch": "The gating detail is conversations, not features: Starter's 100 a month is a few days on a live site, and an agent that actually gets used will push you up a tier.",
   "best": "Teams already using Jotform (or wanting no-code) that need AI chatbots and service agents to handle leads, support and bookings tied to their forms."
  },
@@ -6250,7 +6250,7 @@
     "usage_metered"
    ]
   ],
-  "verified": "2026-10-20",
+  "verified": "2026-12-06",
   "catch": "Unused envelopes expire; the overage fee is not published.",
   "best": "UK and European small and mid-sized businesses that send contracts, agreements and forms for signature and want to pay by the document rather than by the user."
  },
@@ -8908,7 +8908,7 @@
   ],
   "price": "$4.95",
   "price_note": "Lite · per month for 100 pre-orders and 1,000 back-in-stock notifications…",
-  "verified": "2026-11-22",
+  "verified": "2026-12-03",
   "catch": "Each paid plan charges per pre-order past its allowance, so a launch that sells 300 on the $4.95 plan adds $50 in overage.",
   "best": "Shopify stores running pre-orders, presales or made-to-order drops that also want a Notify me waitlist with restock emails in the same app."
  },
@@ -8922,7 +8922,7 @@
   ],
   "price": "£7",
   "price_note": "Amethyst… · billed monthly, excluding VAT",
-  "verified": "2026-10-20",
+  "verified": "2026-12-06",
   "catch": "Prices on Krystal's site are shown before VAT, so a UK buyer pays 20% more than the plan cards say, and 'unlimited' storage from Emerald up stops at 2,500,000 inodes.",
   "best": "UK small businesses, freelancers and agencies that want cPanel or managed WordPress hosting with UK-based phone and chat support."
  },
@@ -9684,7 +9684,7 @@
   ],
   "price": "$25",
   "price_note": "Solo · billed monthly, 300 pages a month, 15 MB per PDF",
-  "verified": "2026-10-16",
+  "verified": "2026-12-06",
   "catch": "Free has every feature for 25 pages; FAQ and terms disagree on refunds.",
   "best": "Bookkeepers, accountants and small businesses that turn bank statements, invoices and receipts in PDF or scan form into spreadsheets a few hundred pages a month."
  },
@@ -9779,7 +9779,7 @@
   ],
   "price": "$4.99",
   "price_note": "Growth · per month, billed yearly, excluding tax",
-  "verified": "2026-10-17",
+  "verified": "2026-12-06",
   "catch": "Free tier is 20MB a month; Growth charges $5 per extra GB; no refund on yearly plans.",
   "best": "WordPress site owners with image-heavy pages, such as blogs, stores and portfolios."
  },
@@ -10266,7 +10266,7 @@
   ],
   "price": "€49.99",
   "price_note": "Essentials · per year, one-year subscription for 1 computer, local backup only",
-  "verified": "2026-11-14",
+  "verified": "2026-12-03",
   "catch": "No cloud on Essentials; 250 GB pre-selected on Advanced; renewal price not shown.",
   "best": "Home users and small home offices who want full-system image backup and disk cloning, with an optional cloud copy, on one to five computers."
  },
@@ -10604,7 +10604,7 @@
   ],
   "price": "$24",
   "price_note": "Website · Website plan $24 / month billed monthly, $20 / month billed yearly…",
-  "verified": "2026-11-14",
+  "verified": "2026-12-03",
   "catch": "AI credits are capped; domain free for year one only.",
   "best": "Freelancers, consultants and small businesses that want an AI-generated site they can edit by chat, with optional intake forms."
  },
@@ -11699,7 +11699,7 @@
   ],
   "price": "$29",
   "price_note": "Build · Build $29/mo on gempages.net/pricing, read 28 November 2026",
-  "verified": "2026-11-19",
+  "verified": "2026-12-03",
   "catch": "Shopify page and funnel builder with a free plan (1 published page); paid plans from $29 a month.",
   "best": "Shopify merchants who want a drag-and-drop page and funnel builder with upsells and A/B offer testing."
  },
