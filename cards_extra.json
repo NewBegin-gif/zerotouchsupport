@@ -12180,5 +12180,24 @@
   "verified": "2026-12-07",
   "catch": "Amazon keyword and product research from $24 a month billed yearly, with a 7-day trial and no card.",
   "best": "New and growing Amazon FBA sellers who want keyword and product research, with PPC tools on the higher plans, and are willing to check the numbers themselves."
+ },
+ "Replo": {
+  "flags": [
+   [
+    "🧮",
+    "Usage-metered",
+    "usage_metered"
+   ],
+   [
+    "🆓",
+    "Free tier",
+    "free_tier"
+   ]
+  ],
+  "price": "$99",
+  "price_note": "Starter… · billed annually, $119 billed monthly",
+  "verified": "2026-12-07",
+  "catch": "AI landing page builder with a free plan; your own domain from $99 a month billed annually.",
+  "best": "Store owners and small brands that want an AI agent to build and publish landing pages, with analytics on every site and their own domain on a paid plan."
  }
 }
