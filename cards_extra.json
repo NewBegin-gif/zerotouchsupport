@@ -19,9 +19,16 @@
   "best": "Teams that want the most polished, secure password manager with solid admin controls and integrations."
  },
  "800.com": {
+  "flags": [
+   [
+    "🧮",
+    "Usage-metered",
+    "usage_metered"
+   ]
+  ],
   "price": "$19",
   "price_note": "from · per month on yearly billing ($23 month to month)",
-  "verified": "2026-10-06",
+  "verified": "2026-12-07",
   "catch": "It's a phone-number layer, not a full business-comms platform, so you won't get team chat, video or a contact center here.",
   "best": "Businesses that want a professional toll-free or vanity number with call tracking, routing and analytics to look bigger and measure inbound calls."
  },
@@ -4816,8 +4823,8 @@
    ]
   ],
   "price": "$9.99",
-  "price_note": "Starter · per month, plus $2 per extra AI video credit beyond the 2 included",
-  "verified": "2026-10-05",
+  "price_note": "Starter · listed Shopify price per month, with 2 AI credits included and extra…",
+  "verified": "2026-12-07",
   "catch": "We do not recommend Optizen right now.",
   "best": "Nobody for now: we do not recommend Optizen while its app does not open (checked 17 November 2026 and 18 November 2026)."
  },
@@ -6010,7 +6017,7 @@
   ],
   "price": "$100",
   "price_note": "from · per month",
-  "verified": "2026-10-15",
+  "verified": "2026-12-07",
   "catch": "The revenue caps ($15,000 on Starter, $30,000 on Accelerator) are per month, as the vendor confirmed in writing, so a seller clearing $500 a day is already above Starter.",
   "coupon": {
    "code": "",
@@ -8876,8 +8883,8 @@
    ]
   ],
   "price": "$4",
-  "price_note": "Basic Droplet · per month, billed per second",
-  "verified": "2026-10-03",
+  "price_note": "Basic Droplet · monthly cap for the smallest bundled Basic Droplet, billed per second…",
+  "verified": "2026-12-07",
   "catch": "The $4 Droplet is only the smallest server; backups (20–30% of the Droplet price), a managed database (from $15) and a load balancer (from $12) are separate line items.",
   "best": "Developers and small teams who want to run an app, API or database on plain cloud infrastructure with published per-second prices."
  },
@@ -8928,8 +8935,8 @@
  },
  "Bold Subscriptions": {
   "price": "$24.99",
-  "price_note": "Launch · per month, plus a 2% transaction fee",
-  "verified": "2026-11-18",
+  "price_note": "Launch · per month, plus 2% of the full order when it includes a recurring item",
+  "verified": "2026-12-07",
   "catch": "Every plan adds a transaction fee on top of the monthly price (2% on Launch, 1% on Grow, 0.9% on Scale), and the higher plans add nothing on the listing except that lower fee.",
   "best": "Shopify stores starting or running subscribe-and-save, replenishment, prepaid or subscription-box offers that want unlimited subscribers."
  },
@@ -12199,5 +12206,22 @@
   "verified": "2026-12-07",
   "catch": "AI landing page builder with a free plan; your own domain from $99 a month billed annually.",
   "best": "Store owners and small brands that want an AI agent to build and publish landing pages, with analytics on every site and their own domain on a paid plan."
+ },
+ "Proton Pass": {
+  "flags": [
+   [
+    "🆓",
+    "Free tier",
+    "free_tier"
+   ]
+  ],
+  "verified": "2026-12-07",
+  "catch": "Password manager with a free plan that needs no card; Pass Plus is 2.99 EUR a month billed yearly.",
+  "best": "Individuals who want a password manager with a free plan that needs no card, with hide-my-email aliases, and who can live with 10 aliases and no sharing on Free."
+ },
+ "Firstbase": {
+  "verified": "2026-12-07",
+  "catch": "US company formation from $99 one-time plus state fees; we read the pricing but did not create a company.",
+  "best": "Founders who want a US company formed in Delaware or Wyoming and a published list of prices for the add-ons, and who accept that we did not test the service."
  }
 }

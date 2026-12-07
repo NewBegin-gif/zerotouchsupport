@@ -10,7 +10,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://zerotouchsupport.com/800-com-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: 800.com: Startup $19/mo and Small Business $49/mo. The 250-minute cap on Startup (it was 1,000 in August) matters for any real call volume.
-- Price: (re-verified 2026-10-06, read on their own plans page with the full comparison open) No free tier, and the line-up is down to two self-serve plans plus Enterprise. On yearly billing: Startup $19/mo and Small Business $49/mo; month to month the same two are $23 and $59.
+- Price: (re-verified 2026-12-07, read on their own plans page with the full comparison open) No free tier, and the line-up is down to two self-serve plans plus Enterprise. On yearly billing: Startup $19/mo and Small Business $49/mo; month to month the same two are $23 and $59.
 
 ## Aircall
 - Review: https://zerotouchsupport.com/aircall-review.html
