@@ -10644,10 +10644,6 @@
   "price_note": "Starter · Starter billed monthly, for one business or a few clients",
   "verified": "2026-12-03",
   "catch": "Usage and add-on fees come on top of the plan.",
-  "coupon": {
-   "code": "",
-   "label": "via our link: highLevel's Black Friday offer"
-  },
   "best": "Marketing agencies and consultants who manage several clients and want CRM, funnels, texting, email and automation in one white-label platform."
  },
  "Upwork": {
@@ -11582,7 +11578,7 @@
   "price": "$16.99",
   "price_note": "Growth · Growth for up to 100 orders a month, as the in-app pricing table…",
   "verified": "2026-11-21",
-  "catch": "Slide cart drawer app for Shopify with upsells under the cart; free for the first 20 orders, then from $16.99 a month by order volume.",
+  "catch": "Shopify cart drawer with upsells. The Shopify listing showed “Free” under Pricing on 3 December 2026.",
   "best": "Shopify stores that want a slide cart with an upsell under it and are fine with a fee that steps up with order volume."
  },
  "BSS B2B Solution": {
