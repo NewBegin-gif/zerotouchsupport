@@ -474,4 +474,14 @@ In our own test on 21 October 2026 Lyro answered ten of ten questions correctly 
     <video:publication_date>2026-09-11T00:00:00+00:00</video:publication_date>
     </video:video>
   </url>
+  <url>
+    <loc>https://zerotouchsupport.com/eazychat-review.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/k-UNxxaQU30/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>EazyChat Review (2026) — honest pricing &amp; who should skip it</video:title>
+      <video:description>Pricing is per user, so a team of five pays five times the plan price. Launch includes only 100 AI conversations a month. The pricing page does not define in its plan text whether the AI quota is per user or per workspace. When we signed up on 18 November 2026 there was no way into the app without first starting a Stripe subscription to a plan called Basic (14 days free, then about $29.99 or €28.45 a month), and that trial ran 14 days, not the 15 the pricing page states. The free trial ends after 15 days or 500 AI interactions, whichever comes first, according to EazyChat&#x27;s team (email, 6 November 2026). EazyChat is a young product from Smartsoft Solutions LLC with little public track record yet.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/k-UNxxaQU30</video:player_loc>
+    <video:publication_date>2026-12-07T00:00:00+00:00</video:publication_date>
+    </video:video>
+  </url>
 </urlset>
