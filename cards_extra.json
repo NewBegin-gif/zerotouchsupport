@@ -3523,7 +3523,7 @@
    ]
   ],
   "price_state": "quote-only",
-  "verified": "2026-10-02",
+  "verified": "2026-12-07",
   "catch": "This is enterprise omnichannel supply-chain software, and the opaque, quote-based pricing signals the target customer: retail brands with real scale, not small stores.",
   "best": "Retail brands and omnichannel sellers at real scale needing warehouse management plus algorithm-driven merchandising and inventory optimization."
  },
@@ -4370,7 +4370,7 @@
   ],
   "price": "$8",
   "price_note": "from · per member a month, billed annually ($10 billed monthly)",
-  "verified": "2026-11-17",
+  "verified": "2026-12-07",
   "catch": "Per-member pricing charges for every member added to the workspace, so an org-wide rollout multiplies at full headcount, and the free plan's cap of 3 editable boards is workspace-wide, not per person.",
   "best": "Teams that think visually: brainstorms, flowcharts, retros, workshops and planning on an infinite shared canvas with strong templates and facilitation tools."
  },
@@ -6784,7 +6784,7 @@
   ],
   "price": "$30",
   "price_note": "from · per user a month, billed annually",
-  "verified": "2026-11-12",
+  "verified": "2026-12-07",
   "catch": "Response caps on the self-serve plans trigger $0.15-per-response overages (US rate), and much of the good analytics and logic sits behind higher tiers.",
   "best": "Teams that need research-grade survey logic (skip logic, randomisation, quotas) with compliance (HIPAA, GDPR, SOC 2) and 200+ integrations."
  },
@@ -7672,7 +7672,7 @@
   ],
   "price": "$80",
   "price_note": "from · per month billed yearly ($99 monthly), 15 profiles, 2 users",
-  "verified": "2026-11-27",
+  "verified": "2026-12-07",
   "catch": "Platform APIs change constantly, so verify the networks and features your clients need inside the trial, and white-labeling sits on the Scale tier above Professional.",
   "best": "Agencies and multi-brand teams that want scheduling, listening, reviews and reporting across many profiles at a notably lower price than legacy suites.",
   "pw": "price up Oct 2026",
@@ -11435,15 +11435,20 @@
     "usage_metered"
    ],
    [
+    "📅",
+    "Annual commit",
+    "annual_lock"
+   ],
+   [
     "🆓",
     "Free tier",
     "free_tier"
    ]
   ],
-  "price": "$15",
-  "price_note": "Core · per month at 10,000 credits",
-  "verified": "2026-11-18",
-  "catch": "Visual automation for connecting apps; free plan, paid from $15 a month.",
+  "price": "$10.59",
+  "price_note": "Core · monthly billing at 10,000 credits",
+  "verified": "2026-12-07",
+  "catch": "Visual automation for connecting apps. The Free plan includes 1,000 credits a month.",
   "best": "Small and mid-sized teams that want to connect several apps and AI steps in a visual builder, with branching logic, and are happy to watch a credit meter."
  },
  "HOL Guard": {
