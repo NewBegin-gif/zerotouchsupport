@@ -12219,5 +12219,19 @@
   "verified": "2026-12-07",
   "catch": "US company formation from $99 one-time plus state fees; we read the pricing but did not create a company.",
   "best": "Founders who want a US company formed in Delaware or Wyoming and a published list of prices for the add-ons, and who accept that we did not test the service."
+ },
+ "Postplanify": {
+  "flags": [
+   [
+    "🧮",
+    "Usage-metered",
+    "usage_metered"
+   ]
+  ],
+  "price": "$99",
+  "price_note": "Growth · per month billed monthly for 3 client workspaces and 15 social profiles…",
+  "verified": "2026-12-08",
+  "catch": "Scheduler priced per client workspace with unlimited users; the 14-day trial needs a card and renews itself.",
+  "best": "Freelancers and agencies that schedule posts for several client brands and want unlimited team members."
  }
 }
