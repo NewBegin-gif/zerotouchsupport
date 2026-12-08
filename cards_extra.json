@@ -1497,10 +1497,6 @@
   "price_note": "from · per month (Black Friday sale, until 7 December 2026)",
   "verified": "2026-11-02",
   "catch": "The honest catch is the one every budget host shares: the headline price is an introductory rate, and renewals land roughly three times higher, so judge it on the renewal cost, not the sign-up teaser.",
-  "coupon": {
-   "code": "",
-   "label": "via our link: black Friday pricing on ChemiCloud's own pages"
-  },
   "best": "Small businesses, freelancers and growing sites that want fast, well-supported managed shared or WordPress hosting at a low starting price."
  },
  "Circle": {
@@ -11871,8 +11867,8 @@
    ]
   ],
   "price": "$40",
-  "price_note": "Solo · Solo $40 a month on guideflow.com/pricing, read 29 November…",
-  "verified": "2026-11-29",
+  "price_note": "Solo · Solo $40 a month on guideflow.com/pricing, read 7 December…",
+  "verified": "2026-12-07",
   "catch": "Interactive product demo builder: upload screenshots, video or slides and share a clickable demo link in minutes; click capture needs the extension.",
   "best": "Product marketers and sales teams who want a clickable demo from screenshots or video without a developer."
  },
@@ -11915,7 +11911,7 @@
   ],
   "price": "€9",
   "price_note": "Premium · Premium EUR 9 a month billed annually on mozello.com/pricing, read…",
-  "verified": "2026-11-29",
+  "verified": "2026-12-07",
   "catch": "Website builder with an AI assistant that drafts a home page from a short brief; free plan, paid plans from EUR 9 a month billed annually.",
   "best": "Small business owners who want a simple website with an AI first draft and a free plan to start on."
  },
@@ -11976,7 +11972,7 @@
   ],
   "price": "$99",
   "price_note": "Starter · per year, introductory first-year price for 1 website",
-  "verified": "2026-11-30",
+  "verified": "2026-12-07",
   "catch": "Re-shares old WordPress posts; $99 the first year, $129 to renew.",
   "best": "WordPress site owners with a backlog of older posts who want them re-shared to Facebook or X on a schedule, and agencies that need one licence across many client sites."
  },
