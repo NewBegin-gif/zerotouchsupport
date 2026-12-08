@@ -942,7 +942,7 @@
   "best": "Sales and RevOps teams that already run enrichment across several vendors and want the waterfall, the signals and the CRM sync in one place."
  },
  "Bitvavo": {
-  "verified": "2026-11-24",
+  "verified": "2026-12-08",
   "catch": "The honest caveats are crypto-wide, not Bitvavo-specific: fees are only part of the cost (spread matters on small orders), and no exchange removes market risk: the platform being cheap and MiCA-regulated doesn't make the assets safe.",
   "best": "EU-based traders and builders who want a MiCA-regulated, euro-native exchange with low tiered fees, deep EUR pairs and a solid API for automation."
  },
@@ -4931,7 +4931,7 @@
   ],
   "price": "$499",
   "price_note": "Employer of Record · per employee per month, and a published 'starting from' floor under…",
-  "verified": "2026-10-01",
+  "verified": "2026-12-08",
   "catch": "Every headline price is a 'starting from' that dead-ends at 'book a demo'.",
   "best": "Finance-led mid-market and enterprises already running legal entities in several countries."
  },
@@ -9060,11 +9060,16 @@
     "📈",
     "Renewal jump",
     "renewal_jump"
+   ],
+   [
+    "🧩",
+    "Add-ons extra",
+    "addons_extra"
    ]
   ],
-  "price": "€4.42",
-  "price_note": "VPS Edge · per month on a 24-month term, New York location",
-  "verified": "2026-10-07",
+  "price": "$4.95",
+  "price_note": "VPS entry plan · per month, introductory price on a 24-month term, $118.80 upfront",
+  "verified": "2026-12-08",
   "catch": "Prices are 24-month introductory rates that renew at about two to four times as much.",
   "best": "Developers and small businesses that want a cheap Linux or Windows VPS, or a dedicated server in a specific region, and will compare hosts on the renewal price."
  },
@@ -9076,7 +9081,7 @@
     "free_tier"
    ]
   ],
-  "verified": "2026-10-07",
+  "verified": "2026-12-08",
   "catch": "The $0 package excludes the state fee, the $99-a-year registered agent and the operating agreement.",
   "best": "Founders, including non-US founders, who want to form a US LLC or corporation online and compare a clear one-time package price, and who will check the yearly add-ons."
  },
@@ -12180,7 +12185,7 @@
   ],
   "price": "$24",
   "price_note": "Starter (billed yearly) · billed yearly, $29 billed monthly, 1 seat, 600 research credits",
-  "verified": "2026-12-07",
+  "verified": "2026-12-08",
   "catch": "Amazon keyword and product research from $24 a month billed yearly, with a 7-day trial and no card.",
   "best": "New and growing Amazon FBA sellers who want keyword and product research, with PPC tools on the higher plans, and are willing to check the numbers themselves."
  },
