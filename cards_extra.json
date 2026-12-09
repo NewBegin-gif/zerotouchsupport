@@ -5773,8 +5773,8 @@
   "verified": "2026-11-27",
   "catch": "The meter is not recording time, it is separate-track download time, and separate tracks are the entire reason to use this rather than a video call.",
   "coupon": {
-   "code": "RSBF",
-   "label": "35% off Riverside annual plans for new customers with the code…"
+   "code": "MSSREVIEW20",
+   "label": "20% off the first payment of an eligible paid Riverside plan…"
   },
   "best": "Podcasters and interviewers who need broadcast-quality audio and video from guests on bad connections: local recording at each end is the thing that solves it."
  },
@@ -8785,9 +8785,9 @@
    ]
   ],
   "price": "$19",
-  "price_note": "Starter · per month for 200 quiz submissions and 500 chats a month, 30 days…",
-  "verified": "2026-11-12",
-  "catch": "Read the free plan as a trial, not a tier. Its 100 quiz submissions and 100 chats are lifetime totals, not monthly, so a store with real traffic uses them up in days or weeks and then has to pay.",
+  "price_note": "Starter · per month for 400 activations a month…",
+  "verified": "2026-12-09",
+  "catch": "Read the free plan as a trial, not a tier. Its 100 activations (chats and quiz submissions together) are a lifetime total, not monthly, so a store with real traffic uses them up in days or weeks and then has to pay.",
   "best": "Shopify stores with a catalogue where shoppers need help choosing, such as skincare, supplements or gifts, that want a product-finder quiz."
  },
  "Seele": {
