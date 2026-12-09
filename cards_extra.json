@@ -589,16 +589,11 @@
     "🧮",
     "Usage-metered",
     "usage_metered"
-   ],
-   [
-    "📅",
-    "Annual commit",
-    "annual_lock"
    ]
   ],
   "price": "$129",
-  "price_note": "from · a month, billed annually (a stated $360/yr saving), 5 seats",
-  "verified": "2026-12-03",
+  "price_note": "from · a month billed annually for 5 seats and 6,000 monthly credits",
+  "verified": "2026-12-09",
   "catch": "Two honest notes. It's credit-metered: AI credits and brand-tracking slots cap what you can generate and monitor, so a heavy user burns through Core's allowance and steps up to Plus.",
   "best": "Performance marketers and creative teams that want competitor ad research and AI ad-creative generation for Meta and TikTok in one platform."
  },
@@ -1486,17 +1481,10 @@
   "best": "Companies hiring hourly or gig workers at volume that need fast, API-driven, compliant background checks."
  },
  "ChemiCloud": {
-  "flags": [
-   [
-    "📈",
-    "Renewal jump",
-    "renewal_jump"
-   ]
-  ],
-  "price": "$1.49",
-  "price_note": "from · per month (Black Friday sale, until 7 December 2026)",
-  "verified": "2026-11-02",
-  "catch": "The honest catch is the one every budget host shares: the headline price is an introductory rate, and renewals land roughly three times higher, so judge it on the renewal cost, not the sign-up teaser.",
+  "price": "$1.95",
+  "price_note": "from · per month on the first 36-month term through 31 December 2026",
+  "verified": "2026-12-09",
+  "catch": "The headline price covers the first term.",
   "best": "Small businesses, freelancers and growing sites that want fast, well-supported managed shared or WordPress hosting at a low starting price."
  },
  "Circle": {
@@ -3832,7 +3820,7 @@
   ],
   "price": "$39",
   "price_note": "Creator · billed monthly",
-  "verified": "2026-11-30",
+  "verified": "2026-12-09",
   "catch": "Three honest notes. Subscriber-based pricing counts everyone on your list: cold subscribers cost the same as fans, so prune before you price.",
   "best": "Creators, writers and coaches building an audience-first business who want email, landing pages, digital products and a creator network in one."
  },
@@ -5104,7 +5092,7 @@
   ],
   "price": "€87",
   "price_note": "Starter · per year on the yearly tab (list price EUR 145)",
-  "verified": "2026-11-30",
+  "verified": "2026-12-09",
   "catch": "The meter is credits per attempt, not per usable result, and buyer reviews centre on exactly that.",
   "best": "Solo founders and small teams that want a steady stream of product-marketing videos and posters generated from a product link, without filming anything."
  },
@@ -5875,7 +5863,7 @@
   ],
   "price": "$33",
   "price_note": "Pro… · billed monthly",
-  "verified": "2026-11-30",
+  "verified": "2026-12-09",
   "catch": "Two things cost money here. First, calling runs on the same meter as texting (1 credit a minute, 2 a minute when forwarding), so voice minutes eat the allowance you budgeted for messages.",
   "best": "Sales and service teams that want two-way texting and calling in one CRM-linked inbox, and can estimate their monthly credit burn, messages plus call minutes.",
   "pw": "plans rebuilt Sep 2026",
@@ -6397,7 +6385,7 @@
   ],
   "price": "$15",
   "price_note": "Team, per seat · per seat per month billed annually, with a minimum of 3 billable users",
-  "verified": "2026-11-30",
+  "verified": "2026-12-09",
   "catch": "It's a broad, do-everything work-management platform, so the power comes with a learning curve and a per-seat cost that adds up for bigger teams: a single source of truth if you commit, overkill if you just need a task list.",
   "best": "Teams consolidating projects, CRM and operations into one flexible, database-driven work-management platform."
  },
