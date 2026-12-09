@@ -14,7 +14,7 @@
   ],
   "price": "$3.99",
   "price_note": "Individual · per month, regular rate billed annually",
-  "verified": "2026-11-30",
+  "verified": "2026-12-08",
   "catch": "It's the polished, category-leading pick, and it's priced like it: free and cheaper managers exist, so you're paying for the UX, integrations and business controls, not raw functionality.",
   "best": "Teams that want the most polished, secure password manager with solid admin controls and integrations."
  },
@@ -209,7 +209,7 @@
   ],
   "price": "$30",
   "price_note": "Essentials, per licence · per licence per month on annual billing, minimum 3 licences",
-  "verified": "2026-11-30",
+  "verified": "2026-12-08",
   "catch": "Two structural catches: the 3-seat minimum makes the real starting price triple the sticker, and the annual-vs-monthly gap is steep (Professional: $50 vs $70).",
   "best": "Sales and support teams (3+ seats) that want a polished cloud phone system embedded in their CRM/helpdesk, with call routing, analytics and 250+ integrations."
  },
@@ -795,7 +795,7 @@
   ],
   "price": "$14.50",
   "price_note": "Pro · per month billed annually",
-  "verified": "2026-11-30",
+  "verified": "2026-12-08",
   "catch": "The smart-template engine is the feature and the fence: decks look polished with zero design skill precisely because the system constrains you, so pixel-perfect custom layouts and heavy brand exceptions fight the tool.",
   "best": "Founders, sales and small teams that want consistently good-looking decks fast, where design consistency matters more than pixel-level control.",
   "pw": "price up Sep 2026",
@@ -1674,7 +1674,7 @@
   ],
   "price": "$19",
   "price_note": "Solo, per user · per month, billed month to month",
-  "verified": "2026-11-30",
+  "verified": "2026-12-08",
   "catch": "The built-in calling is the draw, but call and SMS credits stack on top of the seat price: a '$99' plan can effectively cost ~$160/user once a rep dials 50+ times a day.",
   "coupon": {
    "code": "STACK20",
@@ -1835,7 +1835,7 @@
   ],
   "price": "$16.95",
   "price_note": "from · per month billed yearly ($19.95 monthly)",
-  "verified": "2026-11-30",
+  "verified": "2026-12-08",
   "catch": "The pricing page prices one product and the marketing sells about a dozen.",
   "best": "Finance, tax and HR teams with a steady monthly volume of US identity and business checks, who would rather buy TIN matching, KYB."
  },
@@ -2613,7 +2613,7 @@
   ],
   "price": "$99",
   "price_note": "Solo… · per month, month-to-month per account",
-  "verified": "2026-11-30",
+  "verified": "2026-12-08",
   "catch": "There is no free tier and no cheap entry: Expandi starts at $99 a month per seat, and the friendlier $79 assumes annual commitment.",
   "best": "Sales teams and agencies running LinkedIn (and email) outreach at scale who want smart sending limits, warm-up and multi-account management."
  },
@@ -2861,7 +2861,7 @@
   ],
   "price": "$30",
   "price_note": "Standard, per member · billed monthly",
-  "verified": "2026-11-30",
+  "verified": "2026-12-08",
   "catch": "Zapier, Make and the REST API stay on Premium and Enterprise, enrichment is capped at 500 a month on Standard, and email sequences need at least Premium.",
   "best": "Small sales teams, agencies and VC/partnership teams who want a clean, fast-to-set-up CRM with a great LinkedIn enrichment extension."
  },
@@ -3150,7 +3150,7 @@
   ],
   "price": "$19",
   "price_note": "from · per month billed yearly ($25 monthly)",
-  "verified": "2026-11-30",
+  "verified": "2026-12-08",
   "catch": "Glide meters updates, not just seats.",
   "best": "Teams that already run operations out of spreadsheets and want a real app on top (internal tools, field data capture, client portals) without hiring a developer."
  },
@@ -3190,7 +3190,7 @@
   ],
   "price": "$40",
   "price_note": "Starter · per month with the AI Agent included, monthly billing…",
-  "verified": "2026-11-30",
+  "verified": "2026-12-08",
   "catch": "Never priced per agent is a real advantage, but it starts one tier up: the comparison table caps Starter at 3 user seats, and only Basic and above open the inbox to 500.",
   "best": "Ecommerce support teams with seasonal or spiky volume, where per-agent pricing punishes you for having enough people on a busy week."
  },
@@ -3603,6 +3603,11 @@
  "involve.me": {
   "flags": [
    [
+    "🪑",
+    "Per-seat pricing",
+    "per_seat"
+   ],
+   [
     "🧮",
     "Usage-metered",
     "usage_metered"
@@ -3611,17 +3616,12 @@
     "📅",
     "Annual commit",
     "annual_lock"
-   ],
-   [
-    "🆓",
-    "Free tier",
-    "free_tier"
    ]
   ],
   "price": "$29",
-  "price_note": "from · per person a month on annual billing ($49 month-to-month)",
-  "verified": "2026-11-30",
-  "catch": "The tier pages sell live funnels, but the meter that empties first is contacts.",
+  "price_note": "from · a month billed annually or $49 billed monthly, including one user",
+  "verified": "2026-12-08",
+  "catch": "Start includes 10,000 funnel visits and 300 leads collected through funnels in a month.",
   "best": "Marketers building interactive lead-gen (quizzes, calculators."
  },
  "Jibble": {
