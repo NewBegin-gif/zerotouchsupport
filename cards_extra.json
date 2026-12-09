@@ -344,21 +344,21 @@
     "per_seat"
    ],
    [
-    "🧮",
-    "Usage-metered",
-    "usage_metered"
+    "📅",
+    "Annual commit",
+    "annual_lock"
    ],
    [
-    "🧩",
-    "Add-ons extra",
-    "addons_extra"
+    "🆓",
+    "Free tier",
+    "free_tier"
    ]
   ],
   "price": "$6.99",
-  "price_note": "from · a month billed annually ($83.99/yr)",
-  "verified": "2026-11-19",
-  "catch": "The honest catch is that Alohi is a suite of separate products: Fax.Plus, Sign.Plus, Scan.Plus: each with its own subscription, so \"one ecosystem\" can mean several line items if you want e-signatures and faxing and scanning.",
-  "best": "Businesses that need secure online faxing, e-signatures or scanning: especially regulated ones needing HIPAA-compliant fax on the Enterprise tier.",
+  "price_note": "from · a month billed annually",
+  "verified": "2026-12-09",
+  "catch": "Alohi is a set of separate products, each with its own subscription, so one ecosystem can mean several line items if you want faxing, e-signatures and scanning.",
+  "best": "Teams that want a single vendor for faxing, e-signatures and scanning, and that will use at least one product enough to justify its plan.",
   "pw": "price held",
   "pw_soort": "held"
  },
@@ -12226,5 +12226,53 @@
   "verified": "2026-12-08",
   "catch": "Scheduler priced per client workspace with unlimited users; the 14-day trial needs a card and renews itself.",
   "best": "Freelancers and agencies that schedule posts for several client brands and want unlimited team members."
+ },
+ "Fax.Plus": {
+  "flags": [
+   [
+    "🧮",
+    "Usage-metered",
+    "usage_metered"
+   ],
+   [
+    "📅",
+    "Annual commit",
+    "annual_lock"
+   ],
+   [
+    "🆓",
+    "Free tier",
+    "free_tier"
+   ]
+  ],
+  "price": "$6.99",
+  "price_note": "Basic, billed annually… · per month, Basic card on fax.plus/pricing, read 9 December 2026",
+  "verified": "2026-12-09",
+  "catch": "We tested only the Free plan, and the main thing it showed is that you cannot receive faxes without paying: no free number is offered.",
+  "best": "Small teams and solo operators who want to send and receive faxes online from a browser or phone, regulated teams that need HIPAA fax on the Enterprise tier."
+ },
+ "Sign.Plus": {
+  "flags": [
+   [
+    "🪑",
+    "Per-seat pricing",
+    "per_seat"
+   ],
+   [
+    "🧮",
+    "Usage-metered",
+    "usage_metered"
+   ],
+   [
+    "🧩",
+    "Add-ons extra",
+    "addons_extra"
+   ]
+  ],
+  "price": "$9.99",
+  "price_note": "Personal, billed… · per month, Personal card on sign.plus/pricing, read 9 December 2026",
+  "verified": "2026-12-09",
+  "catch": "We have not used Sign.Plus, so everything here comes from Alohi's pages.",
+  "best": "Freelancers and small teams that want legally binding e-signatures with a clear per-user ladder."
  }
 }
