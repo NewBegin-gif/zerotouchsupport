@@ -820,7 +820,7 @@
   ],
   "price": "$59",
   "price_note": "Lite… · billed monthly",
-  "verified": "2026-12-01",
+  "verified": "2026-12-09",
   "catch": "Next to Substack it's more to learn.",
   "best": "Newsletter operators who want growth tools, automation, SEO control and ad/referral monetisation, and to keep 100% of subscription revenue."
  },
@@ -973,7 +973,7 @@
   ],
   "price": "$9.99",
   "price_note": "Premium, for individuals · billed monthly",
-  "verified": "2026-12-01",
+  "verified": "2026-12-09",
   "catch": "The core product is honestly cheap: the cost that grows sits in events, at $500 per Campaign on pay as you go, or $2,999 a year for five events, on top of the Business seats (read 24 November 2026; the leads themselves are not charged per lead), which is where teams that live on trade shows actually get value.",
   "best": "Teams and field-sales orgs that want consistent, branded digital cards with contacts syncing straight into the CRM, and events teams via the capture add-on."
  },
@@ -1507,7 +1507,7 @@
   ],
   "price": "$89",
   "price_note": "Professional · per month billed annually",
-  "verified": "2026-12-01",
+  "verified": "2026-12-09",
   "catch": "The sticker is only the entry: Circle keeps a commission on every sale on top of Stripe's processing fees, and email marketing is a separate add-on, so a monetized community's real bill runs meaningfully past the plan price.",
   "best": "Creators and brands running a paid community: courses, memberships, events and discussions in one branded home."
  },
@@ -1579,7 +1579,7 @@
   ],
   "price": "$167",
   "price_note": "Launch: smallest action… · per year, billed annually ($54 actions + $113 data credits a month)",
-  "verified": "2026-12-01",
+  "verified": "2026-12-09",
   "catch": "Two honest catches: a steep learning curve (expect 2–4 weeks, many teams need a dedicated Clay expert), and credits that are hard to forecast at scale.",
   "best": "Modern GTM and ops teams who want waterfall enrichment and custom research workflows, and have someone to own it."
  },
@@ -6705,7 +6705,7 @@
   ],
   "price": "$17",
   "price_note": "from · per month billed yearly ($204)",
-  "verified": "2026-11-30",
+  "verified": "2026-12-09",
   "catch": "There is no free plan after the 14-day trial and no cheaper tier: Pro at $22 a month billed monthly, or $17 billed yearly, per person, is the only self-serve option.",
   "best": "People whose problem is deciding what to do today rather than tracking what exists: it pulls from your existing tools and forces a daily plan, which is the whole product."
  },
@@ -12274,5 +12274,17 @@
   "verified": "2026-12-09",
   "catch": "We have not used Sign.Plus, so everything here comes from Alohi's pages.",
   "best": "Freelancers and small teams that want legally binding e-signatures with a clear per-user ladder."
+ },
+ "DataForSEO": {
+  "flags": [
+   [
+    "🧮",
+    "Usage-metered",
+    "usage_metered"
+   ]
+  ],
+  "verified": "2026-12-09",
+  "catch": "Pay-as-you-go SEO data API with an MCP server; $1 trial credit with no card, then a $50 minimum top-up.",
+  "best": "Developers, AI builders and agencies that need Google results and SEO data inside their own product or agent, billed per request with no subscription."
  }
 }

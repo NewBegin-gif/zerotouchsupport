@@ -195,10 +195,10 @@
   "lines": [
    "Vendor claims checked: 2",
    "2 confirmed",
-   "Data export: route checked, file not opened"
+   "Data export: file opened, re-import not tested"
   ],
-  "alt": "LiveChat hands-on test by ZeroTouch Support, 27 Nov 2026: Vendor claims checked 2; 2 confirmed; Data export: route checked, file not opened",
-  "snippet": "<a href=\"https://zerotouchsupport.com/livechat-review.html\"><img src=\"https://zerotouchsupport.com/badges/livechat.svg\" width=\"340\" height=\"115\" alt=\"LiveChat hands-on test by ZeroTouch Support, 27 Nov 2026: Vendor claims checked 2; 2 confirmed; Data export: route checked, file not opened\"></a>"
+  "alt": "LiveChat hands-on test by ZeroTouch Support, 27 Nov 2026: Vendor claims checked 2; 2 confirmed; Data export: file opened, re-import not tested",
+  "snippet": "<a href=\"https://zerotouchsupport.com/livechat-review.html\"><img src=\"https://zerotouchsupport.com/badges/livechat.svg\" width=\"340\" height=\"115\" alt=\"LiveChat hands-on test by ZeroTouch Support, 27 Nov 2026: Vendor claims checked 2; 2 confirmed; Data export: file opened, re-import not tested\"></a>"
  },
  {
   "slug": "neuroads",
