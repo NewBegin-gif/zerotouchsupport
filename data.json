@@ -5377,5 +5377,26 @@
   "domain": "postplanify.com",
   "desc": "Social media scheduler for agencies: one calendar, drafts, bulk scheduling, analytics and a shared inbox across ten platforms plus Telegram, priced per client workspace with unlimited users.",
   "link": "https://aibuildermarketplace.com/b2b/postplanify-review/"
+ },
+ {
+  "name": "Fax.Plus",
+  "category": "Operations & Workflow",
+  "domain": "fax.plus",
+  "desc": "Online faxing from the browser or phone, with an API and an MCP server for AI assistants. Part of the Alohi suite.",
+  "link": "https://aibuildermarketplace.com/b2b/fax-plus-review/"
+ },
+ {
+  "name": "Sign.Plus",
+  "category": "Operations & Workflow",
+  "domain": "sign.plus",
+  "desc": "E-signatures with per-user plans, qualified signatures and a separately priced API. Part of the Alohi suite.",
+  "link": "https://aibuildermarketplace.com/b2b/sign-plus-review/"
+ },
+ {
+  "name": "DataForSEO",
+  "category": "Developer Tools",
+  "domain": "dataforseo.com",
+  "desc": "SEO data API with pay-as-you-go pricing: Google SERPs, keyword data and backlinks per request, plus an MCP server for AI assistants.",
+  "link": "https://aibuildermarketplace.com/b2b/dataforseo-review/"
  }
 ]
