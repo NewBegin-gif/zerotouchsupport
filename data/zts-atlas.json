@@ -4,7 +4,7 @@
   "source": "https://aibuildermarketplace.com/data/",
   "license": "CC BY 4.0",
   "tools": 58,
-  "flags": 126,
+  "flags": 127,
   "note": "A slice of the AIBuilder Marketplace open dataset: the tools covered on zerotouchsupport.com. Every flag carries the dossier sentence it rests on."
  },
  "tools": [
@@ -529,15 +529,15 @@
    "entry_price": "$45",
    "entry_price_terms": "Essential, per agent · per agent per month billed annually ($55 billed monthly)",
    "pricing_status": "public",
-   "price_note": "(price re-verified 2026-12-01 on edesk.com/pricing/: Essential $45, Growth $99, Professional $129 per seat billed annually ($55, $125, $159 monthly), AI Agent $0.99 per outcome, add-ons and the 30-day guarantee unchanged; the page's automation claim is now 'up to 70%', see below) (re-verified 2026-11-10, 2026-11-22 and 2026-11-25, seat prices unchanged) No free plan: 'Start for free' opens a 14-day full-feature trial with no credit card. Essential $45 per agent/mo, Growth $99, Professional $129 (the plan eDesk marks Most Popular), Enterprise custom — all billed annually. Billed monthly the same plans cost $55, $125 and $159; the page now says 'Save up to 20%', and our own sum gives 18% on Essential and Professional and 21% on Growth. One contradiction on the page itself (22 November 2026, still there on 25 November): the Essential card shows both rates, but the FAQ says 'Growth and Professional can be billed monthly or yearly; Essential is billed monthly', so confirm the $45 yearly Essential rate at checkout. The AI Agent is included on every plan, but its automated resolutions bill separately at $0.99 per outcome: you pay when it actually resolves a query, not per attempt. eDesk now claims the agent can automate up to 70% of support across every channel (its menu and the page footer, read 1 December 2026; our readings up to 25 November recorded 65%), so model the outcome fee against your ticket volume — at 1,000 resolved tickets a month that is $990 on top of the seats. The AI Agent fee is per outcome, which the page defines as a reply sent or an action taken such as a return or cancellation, one outcome per ticket however many messages it takes, and no charge without a reply or action. The count settles after the fact: an AI Agent reply becomes billable only if the customer does not answer, no human replies after it and the same shopper opens no new ticket within 72 hours (chatbot chats: 24 hours), a completed action such as a return or cancellation counts immediately, and a ticket marked Resolved is not billable on that alone. A monthly outcome limit you set only pauses new automation: a reply sent before the limit was reached can still turn billable up to 72 hours later, so billable outcomes can exceed the limit. For example, Growth with 1 user costs $1,188 a year; with 100 billable outcomes add $99 a month, together $198 a month before tax (eDesk help centre, AI Automation, read 8 December 2026). Optional add-ons on the same page: AI Assist reply drafting at $30 a seat a month yearly or $39 monthly, Translate at $19 or $21, and API access from $299 a month. The page also carries a 30-day 'eDesk Guarantee': if eDesk does not start reducing your support workload within 30 days, you don't pay (read 22 November 2026; the page does not define how the reduction is measured).",
+   "price_note": "Read 10 December 2026 on https://www.edesk.com/pricing/. The US cards still show $45/$55, $99/$125 and $129/$159 per seat and $0.99 per AI outcome. Confirm Essential annual billing at checkout because the page labels the billing periods inconsistently. (price re-verified 2026-12-01 on edesk.com/pricing/: Essential $45, Growth $99, Professional $129 per seat billed annually ($55, $125, $159 monthly), AI Agent $0.99 per outcome, add-ons and the 30-day guarantee unchanged; the page's automation claim is now 'up to 70%', see below) (re-verified 2026-11-10, 2026-11-22 and 2026-11-25, seat prices unchanged) No free plan: 'Start for free' opens a 14-day full-feature trial with no credit card. Essential $45 per agent/mo, Growth $99, Professional $129 (the plan eDesk marks Most Popular), Enterprise custom — all billed annually. Billed monthly the same plans cost $55, $125 and $159; the page now says 'Save up to 20%', and our own sum gives 18% on Essential and Professional and 21% on Growth. One contradiction on the page itself (22 November 2026, still there on 25 November): the Essential card shows both rates, but the FAQ says 'Growth and Professional can be billed monthly or yearly; Essential is billed monthly', so confirm the $45 yearly Essential rate at checkout. The AI Agent is included on every plan, but its automated resolutions bill separately at $0.99 per outcome: you pay when it actually resolves a query, not per attempt. eDesk now claims the agent can automate up to 70% of support across every channel (its menu and the page footer, read 1 December 2026; our readings up to 25 November recorded 65%), so model the outcome fee against your ticket volume — at 1,000 resolved tickets a month that is $990 on top of the seats. The AI Agent fee is per outcome, which the page defines as a reply sent or an action taken such as a return or cancellation, one outcome per ticket however many messages it takes, and no charge without a reply or action. The count settles after the fact: an AI Agent reply becomes billable only if the customer does not answer, no human replies after it and the same shopper opens no new ticket within 72 hours (chatbot chats: 24 hours), a completed action such as a return or cancellation counts immediately, and a ticket marked Resolved is not billable on that alone. A monthly outcome limit you set only pauses new automation: a reply sent before the limit was reached can still turn billable up to 72 hours later, so billable outcomes can exceed the limit. For example, Growth with 1 user costs $1,188 a year; with 100 billable outcomes add $99 a month, together $198 a month before tax (eDesk help centre, AI Automation, read 8 December 2026). Optional add-ons on the same page: AI Assist reply drafting at $30 a seat a month yearly or $39 monthly, Translate at $19 or $21, and API access from $299 a month. The page also carries a 30-day 'eDesk Guarantee': if eDesk does not start reducing your support workload within 30 days, you don't pay (read 22 November 2026; the page does not define how the reduction is measured).",
    "flags": [
     {
      "flag": "per_seat",
-     "evidence": "(price re-verified 2026-12-01 on edesk.com/pricing/: Essential $45, Growth $99, Professional $129 per seat billed annually ($55, $125, $159 monthly), AI Agent $0.99 per outcome, add-ons and the 30-day guarantee unchanged; the page's automation claim is now 'up to 70%', see below) (re-verified 2026-11-10, 2026-11-22 and 2026-11-25, seat prices unchanged) No free plan: 'Start for free' opens a 14-day full-feature trial with no credit card.",
-     "evidence_excerpt": "(price re-verified 2026-12-01 on edesk.com/pricing/: Essential $45, Growth $99, Professional $129 per seat billed annually ($55, $125, $159 monthly), AI Agent $0.99 per outcome, add-ons and the 30-da…",
+     "evidence": "The US cards still show $45/$55, $99/$125 and $129/$159 per seat and $0.99 per AI outcome.",
+     "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-01"
+     "verified_at": "2026-12-10"
     },
     {
      "flag": "usage_metered",
@@ -545,7 +545,7 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-01"
+     "verified_at": "2026-12-10"
     },
     {
      "flag": "addons_extra",
@@ -553,12 +553,20 @@
      "evidence_excerpt": "(price re-verified 2026-12-01 on edesk.com/pricing/: Essential $45, Growth $99, Professional $129 per seat billed annually ($55, $125, $159 monthly), AI Agent $0.99 per outcome, add-ons and the 30-da…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-01"
+     "verified_at": "2026-12-10"
+    },
+    {
+     "flag": "annual_lock",
+     "evidence": "Confirm Essential annual billing at checkout because the page labels the billing periods inconsistently.",
+     "evidence_excerpt": null,
+     "source_url": null,
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-12-10"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-12-01",
-   "first_observed_at": "2026-12-01"
+   "price_verified_at": "2026-12-10",
+   "first_observed_at": null
   },
   {
    "name": "Fireflies.ai",
@@ -657,15 +665,15 @@
    "entry_price": "$19",
    "entry_price_terms": "per agent a month, billed annually ($29 billed monthly)",
    "pricing_status": "public",
-   "price_note": "(price re-verified 2026-12-01 against freshworks.com/freshservice/pricing/: Starter $19/$29, Growth $49/$59, Pro $99/$119 per agent, Enterprise 'Custom', and the add-on prices (Freddy AI Copilot $29 on annual billing, $35 in the plan data's monthly field; orchestration packs $250; MCP action packs $15; e-signature $90; project management $15; Business Agent $49; connector tasks $80) unchanged) (price re-verified 2026-11-24 against freshworks.com/freshservice/pricing/: Starter $19/$29, Growth $49/$59, Pro $99/$119 per agent, Enterprise 'Custom', Freddy AI Copilot $29 and Day Passes from $3 unchanged) (price re-verified 2026-11-21 against freshworks.com/freshservice/pricing/: Starter $19/$29, Growth $49/$59, Pro $99/$119 per agent and Enterprise 'Custom' unchanged) (price re-verified 2026-09-29 against the vendor's own pricing page) Per agent, read 29 Sep 2026 on freshworks.com/freshservice/pricing/: Starter $19/agent/mo billed annually or $29 monthly; Growth $49 or $59; Pro $99 or $119. Enterprise is quote-only again: the card now reads 'Custom' with a 'Contact us' button. The page's own plan data still carries $139 annual and $167 monthly for it, but with a hidePrices flag set and 'Custom' as the display text, so those two numbers are not an offer (on 1 Sep 2026 they were printed). Monthly billing costs 53% more on Starter and about 20% more on Growth and Pro. The same plan data carries a euro set -- Starter EUR 15 annual / EUR 25 monthly, Growth 40/50, Pro 84/102 -- in which the Starter monthly surcharge is 67%, not 53%. Add-ons and allowances: Freddy AI Copilot $29/agent/mo, offered on the Pro and Enterprise cards only and still an add-on on Enterprise even though that card now says 'Freddy AI included' (what is included there is the Freddy AI Agent (Classic) at 1,200 sessions per Enterprise licence per year, plus Freddy AI Insights); orchestration transactions included at 1,000/2,000/5,000/20,000 per account per month with extra packs at $250 per 1,000; MCP actions allowanced at 1,200, 6,000 or 12,000 a year with packs at $15 per 1,000; an e-signature pack at $90 for 30 signature credits; project management licences at $15/user/mo; a Business Agent licence for non-IT teams at $49/agent/mo on Pro and Enterprise only; connector app tasks at $80 per 5,000 after a one-time 500 free. Growth, Pro and Enterprise include the ITAM Growth package and 100 asset units (Starter does not); further units are sold in packs of 500. Three free Day Passes for occasional agents at signup, more from $3. 14-day free trial with all features. FAQ: upgrades apply instantly, downgrades and cancellations only at the end of the term.",
+   "price_note": "Read 10 December 2026 on https://www.freshworks.com/freshservice/pricing/. The public annual cards and the monthly USD values in the page data still show Starter $19/$29, Growth $49/$59 and Pro $99/$119 per agent. Enterprise requires a quote. (price re-verified 2026-12-01 against freshworks.com/freshservice/pricing/: Starter $19/$29, Growth $49/$59, Pro $99/$119 per agent, Enterprise 'Custom', and the add-on prices (Freddy AI Copilot $29 on annual billing, $35 in the plan data's monthly field; orchestration packs $250; MCP action packs $15; e-signature $90; project management $15; Business Agent $49; connector tasks $80) unchanged) (price re-verified 2026-11-24 against freshworks.com/freshservice/pricing/: Starter $19/$29, Growth $49/$59, Pro $99/$119 per agent, Enterprise 'Custom', Freddy AI Copilot $29 and Day Passes from $3 unchanged) (price re-verified 2026-11-21 against freshworks.com/freshservice/pricing/: Starter $19/$29, Growth $49/$59, Pro $99/$119 per agent and Enterprise 'Custom' unchanged) (price re-verified 2026-09-29 against the vendor's own pricing page) Per agent, read 29 Sep 2026 on freshworks.com/freshservice/pricing/: Starter $19/agent/mo billed annually or $29 monthly; Growth $49 or $59; Pro $99 or $119. Enterprise is quote-only again: the card now reads 'Custom' with a 'Contact us' button. The page's own plan data still carries $139 annual and $167 monthly for it, but with a hidePrices flag set and 'Custom' as the display text, so those two numbers are not an offer (on 1 Sep 2026 they were printed). Monthly billing costs 53% more on Starter and about 20% more on Growth and Pro. The same plan data carries a euro set -- Starter EUR 15 annual / EUR 25 monthly, Growth 40/50, Pro 84/102 -- in which the Starter monthly surcharge is 67%, not 53%. Add-ons and allowances: Freddy AI Copilot $29/agent/mo, offered on the Pro and Enterprise cards only and still an add-on on Enterprise even though that card now says 'Freddy AI included' (what is included there is the Freddy AI Agent (Classic) at 1,200 sessions per Enterprise licence per year, plus Freddy AI Insights); orchestration transactions included at 1,000/2,000/5,000/20,000 per account per month with extra packs at $250 per 1,000; MCP actions allowanced at 1,200, 6,000 or 12,000 a year with packs at $15 per 1,000; an e-signature pack at $90 for 30 signature credits; project management licences at $15/user/mo; a Business Agent licence for non-IT teams at $49/agent/mo on Pro and Enterprise only; connector app tasks at $80 per 5,000 after a one-time 500 free. Growth, Pro and Enterprise include the ITAM Growth package and 100 asset units (Starter does not); further units are sold in packs of 500. Three free Day Passes for occasional agents at signup, more from $3. 14-day free trial with all features. FAQ: upgrades apply instantly, downgrades and cancellations only at the end of the term.",
    "flags": [
     {
      "flag": "per_seat",
-     "evidence": "(price re-verified 2026-12-01 against freshworks.com/freshservice/pricing/: Starter $19/$29, Growth $49/$59, Pro $99/$119 per agent, Enterprise 'Custom', and the add-on prices (Freddy AI Copilot $29 on annual billing, $35 in the plan data's monthly field; orchestration packs $250; MCP action packs $15; e-signature $90; project management $15; Business Agent $49; connector tasks $80) unchanged) (price re-verified 2026-11-24 against freshworks.com/freshservice/pricing/: Starter $19/$29, Growth $49/$59, Pro $99/$119 per agent, Enterprise 'Custom', Freddy AI Copilot $29 and Day Passes from $3 unchanged) (price re-verified 2026-11-21 against freshworks.com/freshservice/pricing/: Starter $19/$29, Growth $49/$59, Pro $99/$119 per agent and Enterprise 'Custom' unchanged) (price re-verified 2026-09-29 against the vendor's own pricing page) Per agent, read 29 Sep 2026 on freshworks.com/freshservice/pricing/: Starter $19/agent/mo billed annually or $29 monthly; Growth $49 or $59; Pro $99 or $119.",
-     "evidence_excerpt": "(price re-verified 2026-12-01 against freshworks.com/freshservice/pricing/: Starter $19/$29, Growth $49/$59, Pro $99/$119 per agent, Enterprise 'Custom', and the add-on prices (Freddy AI Copilot $29 …",
+     "evidence": "The public annual cards and the monthly USD values in the page data still show Starter $19/$29, Growth $49/$59 and Pro $99/$119 per agent.",
+     "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-01"
+     "verified_at": "2026-12-10"
     },
     {
      "flag": "usage_metered",
@@ -673,7 +681,7 @@
      "evidence_excerpt": "Add-ons and allowances: Freddy AI Copilot $29/agent/mo, offered on the Pro and Enterprise cards only and still an add-on on Enterprise even though that card now says 'Freddy AI included' (what is inc…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-01"
+     "verified_at": "2026-12-10"
     },
     {
      "flag": "addons_extra",
@@ -681,7 +689,7 @@
      "evidence_excerpt": "(price re-verified 2026-12-01 against freshworks.com/freshservice/pricing/: Starter $19/$29, Growth $49/$59, Pro $99/$119 per agent, Enterprise 'Custom', and the add-on prices (Freddy AI Copilot $29 …",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-01"
+     "verified_at": "2026-12-10"
     },
     {
      "flag": "annual_lock",
@@ -689,12 +697,12 @@
      "evidence_excerpt": "(price re-verified 2026-12-01 against freshworks.com/freshservice/pricing/: Starter $19/$29, Growth $49/$59, Pro $99/$119 per agent, Enterprise 'Custom', and the add-on prices (Freddy AI Copilot $29 …",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-01"
+     "verified_at": "2026-12-10"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-12-01",
-   "first_observed_at": "2026-12-01"
+   "price_verified_at": "2026-12-10",
+   "first_observed_at": null
   },
   {
    "name": "Freshworks",

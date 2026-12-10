@@ -87,8 +87,8 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## eDesk
 - Review: https://zerotouchsupport.com/edesk-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
-- Verdict: eDesk: , AI Agent $0.99 per outcome, add-ons and the 30-day guarantee unchanged. The per-agent price is the entry ticket.
-- Price: (price re-verified 2026-12-01 on edesk.com/pricing/: Essential $45, Growth $99, Professional $129 per seat billed annually ($55, $125, $159 monthly), AI Agent $0.99 per outcome, add-ons and the 30-day guarantee unchanged; the page's automation claim is now 'up to 70%', see below) (re-verified 2026-11-10, 2026-11-22 and 2026-11-25, seat prices unchanged) No free plan: 'Start for free' opens a 14-day full-feature…
+- Verdict: eDesk: The US cards still show $45/$55, $99/$125 and $129/$159 per seat and $0.99 per AI outcome. The per-agent price is the entry ticket.
+- Price: Read 10 December 2026 on https://www.edesk.com/pricing/. The US cards still show $45/$55, $99/$125 and $129/$159 per seat and $0.99 per AI outcome.
 
 ## Fireflies.ai
 - Review: https://zerotouchsupport.com/fireflies-ai-review.html
