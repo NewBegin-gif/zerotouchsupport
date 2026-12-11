@@ -1481,6 +1481,13 @@
   "best": "Companies hiring hourly or gig workers at volume that need fast, API-driven, compliant background checks."
  },
  "ChemiCloud": {
+  "flags": [
+   [
+    "📈",
+    "Renewal jump",
+    "renewal_jump"
+   ]
+  ],
   "price": "$1.95",
   "price_note": "from · per month on the first 36-month term through 31 December 2026",
   "verified": "2026-12-09",
@@ -3279,7 +3286,7 @@
   ],
   "price": "$139",
   "price_note": "from · a month, billed annually ($159 billed monthly)",
-  "verified": "2026-12-01",
+  "verified": "2026-12-10",
   "catch": "Mind the fine print between tiers: the entry plan does not include your annual tax filing (a $750 add-on on Lite), month-to-month billing costs $20 to $50 a month more than the annual rate, and messy back-months cost extra as catch-up fees.",
   "best": "Therapists and health-and-wellness practice owners (SLPs, dieticians, chiropractors, audiologists, coaches, massage and physical therapists) who want books."
  },
@@ -3461,7 +3468,7 @@
   ],
   "price": "€9",
   "price_note": "Starter… · per month billed yearly for 3 profiles, 1 user and 30 posts a month",
-  "verified": "2026-12-01",
+  "verified": "2026-12-10",
   "catch": "Its depth is strongest on Instagram and the core networks; if your priority platform sits outside its best-supported set, coverage thins.",
   "best": "Agencies and brands that want deep social analytics, reporting and competitor benchmarking alongside scheduling, especially Instagram-first teams."
  },
@@ -3739,7 +3746,7 @@
   ],
   "price": "$320",
   "price_note": "the whole platform · billed monthly for 2 users and 1,500 contacts",
-  "verified": "2026-12-01",
+  "verified": "2026-12-10",
   "catch": "Cost is the big one (56% of reviewers flag it), the interface feels dated, and there's a real 2–4 week learning curve on the automation builder.",
   "best": "Service-based small businesses, coaches and solopreneurs who want CRM, email, payments and automation in one tool, and will invest the time to learn it."
  },
@@ -4014,7 +4021,7 @@
   ],
   "price": "$79",
   "price_note": "Discover · per month billed annually",
-  "verified": "2026-12-01",
+  "verified": "2026-12-10",
   "catch": "The price is set by how many companies Leadfeeder identifies a month: €79 covers up to 50 on Discover billed annually, and 501-1,000 companies cost €309 (€441 month to month).",
   "best": "B2B teams with real website traffic and a sales team that will actually work the list: the free tier is enough to find out whether your traffic contains anyone worth calling.",
   "pw": "price up Aug 2026",
@@ -4838,7 +4845,7 @@
     "addons_extra"
    ]
   ],
-  "verified": "2026-09-22",
+  "verified": "2026-12-10",
   "catch": "Two honest limits. It's Canada-only (provincial incorporation covers Ontario, Alberta, BC and Quebec) so it's no use outside Canada.",
   "best": "Canadian founders who want a straightforward sole proprietorship or single-shareholder incorporation done fast, without paying lawyer rates."
  },
@@ -5073,7 +5080,7 @@
   ],
   "price": "€14",
   "price_note": "Lite, per seat · per seat a month billed annually, one payment of EUR 168 per seat…",
-  "verified": "2026-12-01",
+  "verified": "2026-12-10",
   "catch": "Pipedrive manages what happens after a lead enters your pipeline: it doesn't do outbound prospecting or marketing, so you'll pair it with a separate tool for that.",
   "best": "Sales teams that want a simple, visual pipeline they can use on day one, with a separate marketing tool already in place."
  },
@@ -5154,11 +5161,11 @@
     "free_tier"
    ]
   ],
-  "price": "$19",
-  "price_note": "Pay on Extra Sales · per month, plus 2.5% of the first $20,000 of monthly upsell revenue",
-  "verified": "2026-11-16",
+  "price": "$19.99",
+  "price_note": "Minimal · per month, plus 2.5% of the first $20,000 of monthly upsell revenue",
+  "verified": "2026-12-10",
   "catch": "The 2.5% comes off revenue, not margin.",
-  "best": "Shopify stores that want post purchase upsells for a $19 monthly fee plus a commission capped at $500, and that are comfortable being early on an app a few months old.",
+  "best": "Shopify stores that want post purchase upsells for a $19.99 monthly fee plus a commission capped at $500, and that are comfortable being early on an app a few months old.",
   "pw": "price up Nov 2026",
   "pw_soort": "increase"
  },
@@ -7181,8 +7188,8 @@
     "free_tier"
    ]
   ],
-  "price": "$10",
-  "price_note": "from · per month",
+  "price": "$29",
+  "price_note": "from · a month, billed monthly",
   "verified": "2026-11-20",
   "catch": "The AI number on the homepage and the AI number on the pricing page do not agree, and the pricing page is the lower of the two.",
   "best": "Support teams that want an AI agent and a help desk from one vendor and can size the shared conversation quota against their own volume, and Shopify.",
@@ -8620,7 +8627,7 @@
   ],
   "price": "$9",
   "price_note": "Growth · per month for 300 synced orders, $0.05 per extra order, with Shopify's…",
-  "verified": "2026-11-17",
+  "verified": "2026-12-10",
   "catch": "The overage is the most expensive order on the ladder.",
   "best": "Shopify stores shipping from a few dozen to tens of thousands of orders a month, dropshippers included."
  },
@@ -8648,7 +8655,7 @@
   ],
   "price": "$6.99",
   "price_note": "Starter · per month for up to 10,000 timer views, or $67.08 a year",
-  "verified": "2026-11-17",
+  "verified": "2026-12-10",
   "catch": "A view is every time a timer loads, so the free plan's thousand views a month is a few hundred browsing sessions, and running out switches the timers off.",
   "best": "Shopify merchants who run real, dated promotions, launches or shipping cut-offs and want a top-bar, product-page or cart countdown without code, starting on a free plan."
  },
@@ -8669,7 +8676,7 @@
   ],
   "price": "$6.99",
   "price_note": "Starter · per month for up to 20,000 bar views, or $67.08 a year",
-  "verified": "2026-11-30",
+  "verified": "2026-12-10",
   "catch": "The bar the listing leads with is not on the free plan.",
   "best": "Shopify merchants who want a free, no-code top bar or rotating bar for shipping terms, offers and store notices."
  },
@@ -8683,7 +8690,7 @@
   ],
   "price": "$9.99",
   "price_note": "Starter · per month for up to 10,000 booster views",
-  "verified": "2026-11-17",
+  "verified": "2026-12-10",
   "catch": "The cart page, where a free-shipping progress bar does most of its work, is not on the free plan and not on Starter either.",
   "best": "Shopify stores that already offer free shipping above a threshold and want a no-code progress bar on the top bar or product pages."
  },
@@ -10019,7 +10026,7 @@
   ],
   "price": "$479",
   "price_note": "Starter · flat monthly service fee for one website and one primary business…",
-  "verified": "2026-11-13",
+  "verified": "2026-12-10",
   "catch": "A managed agency service, not software: the fee buys a monthly work allowance, and AI mentions are not guaranteed.",
   "best": "US local and service businesses with one website that want an agency to handle Google Business Profile, directory citations, schema and new content for AI search."
  },
@@ -12263,9 +12270,9 @@
    ]
   ],
   "price": "$9.99",
-  "price_note": "Personal, billed… · per month, Personal card on sign.plus/pricing, read 9 December 2026",
+  "price_note": "Personal, billed… · per month, billed annually at $119.99 a year",
   "verified": "2026-12-09",
-  "catch": "We have not used Sign.Plus, so everything here comes from Alohi's pages.",
+  "catch": "We tested only the Free plan, on 10 December 2026; everything about paid plans comes from Alohi's pages.",
   "best": "Freelancers and small teams that want legally binding e-signatures with a clear per-user ladder."
  },
  "DataForSEO": {
