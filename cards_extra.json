@@ -5296,8 +5296,8 @@
    ]
   ],
   "price": "$3.99",
-  "price_note": "Mail Plus · per month, billed yearly",
-  "verified": "2026-12-01",
+  "price_note": "Mail Plus · Per month billed yearly at $47.88 for the first year and each renewal…",
+  "verified": "2026-12-11",
   "catch": "Storage is the axis, and the jump from Drive Plus to Unlimited is not really about storage at all: you go from 200 GB to 500 GB, but you also start paying for Mail, Calendar, Pass and VPN whether or not you wanted them.",
   "best": "Teams and individuals for whom encryption is an actual requirement rather than a preference: handling client material, legal or medical files."
  },
@@ -5639,9 +5639,9 @@
     "annual_lock"
    ]
   ],
-  "price": "$499",
-  "price_note": "from · per employee per month (EOR Select from $199 in selected countries and salary ranges)",
-  "verified": "2026-12-01",
+  "price": "$199",
+  "price_note": "EOR Select, per employee · Starting monthly service fee per employee",
+  "verified": "2026-12-11",
   "catch": "Every rate is a 'from' price with no country-level figure, and recruitment fees charged as a share of salary can dwarf the subscription.",
   "best": "Small and mid-size teams hiring a handful of people abroad, above all in the countries and salary ranges that EOR Select covers. Read on 12 November 2026.",
   "pw": "plans rebuilt Nov 2026",
@@ -5683,7 +5683,7 @@
   ],
   "price": "$49",
   "price_note": "Email Volume… · per user per month billed annually, by active contacts",
-  "verified": "2026-12-01",
+  "verified": "2026-12-11",
   "catch": "The $89 is the Multichannel track on annual billing, and it does include LinkedIn, calls, SMS and WhatsApp: $99 month to month.",
   "coupon": {
    "code": "MERRY30",
@@ -5882,8 +5882,8 @@
  },
  "SaneBox": {
   "price": "$5.42",
-  "price_note": "Snack… · per month billed annually ($65 a year)",
-  "verified": "2026-12-01",
+  "price_note": "Snack… · per month billed annually, or $9.49 month to month",
+  "verified": "2026-12-11",
   "catch": "You pay monthly to filter mail that modern clients increasingly sort for free, and the headline rate is billed yearly: month to month the Snack plan is $9.49, not $5.42.",
   "best": "Heavy-email professionals drowning in a cluttered inbox who want AI triage that works across any mail client."
  },
@@ -6032,7 +6032,7 @@
   ],
   "price": "$29",
   "price_note": "Starter, up to $10k… · billed monthly",
-  "verified": "2026-12-01",
+  "verified": "2026-12-11",
   "catch": "The honest mechanic is the revenue ladder: plans cap by your ANNUAL SALES, so success moves you up.",
   "best": "Creators selling digital products, subscriptions and print-on-demand who want a simple store with zero platform commission.",
   "pw": "price down Sep 2026",
