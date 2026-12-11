@@ -5685,6 +5685,10 @@
   "price_note": "Email Volume… · per user per month billed annually, by active contacts",
   "verified": "2026-12-01",
   "catch": "The $89 is the Multichannel track on annual billing, and it does include LinkedIn, calls, SMS and WhatsApp: $99 month to month.",
+  "coupon": {
+   "code": "MERRY30",
+   "label": "30% off the first year of an annual Reply plan"
+  },
   "best": "Sales teams running structured multichannel outbound (email + LinkedIn + calls) who want sequences, warmup and a B2B database in one platform."
  },
  "respond.io": {
