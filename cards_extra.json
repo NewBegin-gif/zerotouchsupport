@@ -169,11 +169,6 @@
     "📅",
     "Annual commit",
     "annual_lock"
-   ],
-   [
-    "🆓",
-    "Free tier",
-    "free_tier"
    ]
   ],
   "price": "€7.25",
@@ -1288,7 +1283,7 @@
   "pw_soort": "withdrawn"
  },
  "Bybit": {
-  "verified": "2026-10-16",
+  "verified": "2026-12-12",
   "catch": "Derivatives are the draw and the danger: leverage cuts both ways, and funding rates on perpetuals are a real recurring cost the fee table doesn't show.",
   "best": "Active traders who want deep liquidity, low derivatives fees and a broad product range (spot, perps, options) with volume-tiered discounts."
  },
@@ -1419,7 +1414,9 @@
     "annual_lock"
    ]
   ],
-  "verified": "2026-10-17",
+  "price": "$18",
+  "price_note": "Starter · per user a month billed annually ($22 billed monthly)",
+  "verified": "2026-12-12",
   "catch": "Capsule's simplicity is the product: it deliberately does less than the CRM giants, which is why small teams actually use it.",
   "best": "Small businesses that want a clean, simple CRM for contacts, pipeline and tasks: one the team will actually keep updated."
  },
@@ -1626,7 +1623,7 @@
   ],
   "price": "€49",
   "price_note": "from · per month billed annually (€59 monthly)",
-  "verified": "2026-09-21",
+  "verified": "2026-12-11",
   "catch": "You pay every month to keep the translated clone in sync, and machine-translation quality varies by language pair.",
   "best": "Businesses that want a fast, continuously-updated translated version of an existing website without rebuilding it as a multilingual site."
  },
@@ -1638,6 +1635,11 @@
     "usage_metered"
    ],
    [
+    "🧩",
+    "Add-ons extra",
+    "addons_extra"
+   ],
+   [
     "🆓",
     "Free tier",
     "free_tier"
@@ -1646,7 +1648,7 @@
   "price": "$30",
   "price_note": "Lite · per month for 37,500 credits",
   "verified": "2026-11-19",
-  "catch": "The free tier is a sampler, not a trial of the real thing: 500 credits is about 100 async ChatGPT answers at the 5-credit rate we were actually charged, and their table lists 7 for a full response.",
+  "catch": "The 500-credit base allocation covers up to 100 basic async ChatGPT requests.",
   "best": "SEO and marketing teams who need AI-search visibility as structured data: who gets cited for which query on ChatGPT, Gemini."
  },
  "Close": {
@@ -2483,7 +2485,7 @@
   ],
   "price": "$20",
   "price_note": "from · per month ($17 yearly) for 100 credits",
-  "verified": "2026-10-17",
+  "verified": "2026-12-12",
   "catch": "The real cost is credit consumption, not the flat sticker -- Emergent's own guide says one prompt can cost from a handful of credits for a small UI tweak to hundreds for a full feature with tests, and a published app keeps drawing credits every month for its hosting tier.",
   "best": "Founders, PMs and builders who want to turn a prompt into a working full-stack web app or MVP fast, without writing the code themselves."
  },
@@ -4754,7 +4756,7 @@
   ],
   "price": "$13",
   "price_note": "from · per user a month on annual billing ($19 billed monthly)",
-  "verified": "2026-10-16",
+  "verified": "2026-12-12",
   "catch": "Full API access is included on every plan, so integrations are not the cost trap here: the add-ons are.",
   "coupon": {
    "code": "nspub-partner-1monthfree",
@@ -4966,7 +4968,7 @@
   "pw_soort": "withdrawn"
  },
  "PartnerStack": {
-  "verified": "2026-10-16",
+  "verified": "2026-12-12",
   "catch": "The reporting counts clicks and calls them customers.",
   "best": "B2B SaaS teams that want partner payments, lead and deal registration and a marketplace of active B2B partners in one place."
  },
@@ -5549,7 +5551,7 @@
   ],
   "price": "€7.99",
   "price_note": "from · a month billed annually, excl",
-  "verified": "2026-10-16",
+  "verified": "2026-12-12",
   "catch": "The free version is so generous that many sites never need to upgrade: PRO mainly earns its keep once you want built-in rank tracking, Content AI credits or to manage many sites.",
   "best": "WordPress site owners who want a powerful, feature-rich SEO plugin: the free version alone beats most paid rivals."
  },
@@ -6165,9 +6167,16 @@
   "best": "Trades and service businesses with a crew, where per-user pricing elsewhere punishes you for having enough people: this is one of the few tools in the category that does not."
  },
  "Shiftie": {
+  "flags": [
+   [
+    "🪑",
+    "Per-seat pricing",
+    "per_seat"
+   ]
+  ],
   "price": "£2.75",
   "price_note": "from · per employee per month",
-  "verified": "2026-09-24",
+  "verified": "2026-12-11",
   "catch": "It's focused, affordable rota software, which means it does scheduling, clock-ins, leave and swaps well, but it isn't a full HR or payroll platform, so a growing business will still bolt on payroll and HR tools around it.",
   "best": "Shift-based businesses (hospitality, retail, leisure) that want quick rota building, clock-ins and leave management without spreadsheet pain."
  },
@@ -6301,7 +6310,7 @@
   ],
   "price": "$8",
   "price_note": "from · per month billed annually",
-  "verified": "2026-09-26",
+  "verified": "2026-12-11",
   "catch": "It's built for straightforward everyday signing, if you need deep contract-lifecycle (CLM) features, a heavier platform fits better.",
   "best": "Teams where many people sign occasionally and want unlimited users on one plan - size it against the 100 invites a year, not the headcount."
  },
@@ -6320,7 +6329,7 @@
   ],
   "price": "$125",
   "price_note": "from · per month on annual billing ($199 monthly) for one user",
-  "verified": "2026-10-16",
+  "verified": "2026-12-12",
   "catch": "Similarweb does publish a price: $125 a month for one seat on annual billing, or $199 if you pay monthly.",
   "best": "A single analyst or marketer who needs competitor traffic and channel estimates often enough to justify $125 a month."
  },
@@ -6678,7 +6687,7 @@
   ],
   "price": "$49",
   "price_note": "Pro, per user · per user per month billed annually ($59 billed monthly)",
-  "verified": "2026-12-01",
+  "verified": "2026-12-11",
   "catch": "The pitch, CRM living inside Gmail, is also the ceiling: everything happens in the inbox, which power users love and growing teams outgrow (reporting, permissions, cross-team process).",
   "best": "Solo founders and small Gmail-native teams whose pipeline lives in email threads and who want zero context-switching."
  },
@@ -6824,7 +6833,7 @@
   ],
   "price": "$56",
   "price_note": "Growth (100 responses) · per month, billed annually",
-  "verified": "2026-12-01",
+  "verified": "2026-12-11",
   "catch": "The plan is metered by response volume, not by surveys: a viral NPS month can push you a tier up, and the free plan's 30-day retention quietly deletes your history.",
   "best": "Product and CX teams running always-on feedback (NPS, CSAT and in-app surveys) piped into the CRM and analytics stack they already use."
  },
@@ -6864,7 +6873,7 @@
   ],
   "price": "$19",
   "price_note": "Starter · billed monthly",
-  "verified": "2026-12-01",
+  "verified": "2026-12-11",
   "catch": "The minute caps are tight: Starter's 1,250 credits a month is roughly 10 to 12 minutes of finished video, and the meter counts seconds.",
   "best": "Teams making talking-head training, explainer and onboarding videos without cameras, actors or editing.",
   "pw": "price down Nov 2026",
@@ -7072,10 +7081,10 @@
     "annual_lock"
    ]
   ],
-  "price": "$77",
-  "price_note": "from · per month billed annually",
-  "verified": "2026-10-15",
-  "catch": "The Assessments bill is set by credits, and the page does not say how many credits its 'from' prices include.",
+  "price": "$215",
+  "price_note": "Assessments Core · from-price per account a month, billed annually, US and Canada…",
+  "verified": "2026-12-12",
+  "catch": "The Assessments bill is set by credits on a yearly allocation.",
   "best": "Companies that screen enough candidates to use a credit pool every month, and who will use the 350+ test library rather than writing their own questions.",
   "pw": "plans rebuilt Nov 2026",
   "pw_soort": "restructure"
@@ -7358,7 +7367,7 @@
   ],
   "price": "€36",
   "price_note": "Professional, 1 user · billed monthly",
-  "verified": "2026-12-01",
+  "verified": "2026-12-11",
   "catch": "You pay the Swiss-E2EE premium (noticeably above mainstream clouds and above Proton Drive per GB) and the encryption trade-offs are inherent: no server-side content search, more deliberate sharing flows, and credential/recovery discipline is on you.",
   "best": "Businesses and professionals with confidentiality obligations (legal, health, finance) that need end-to-end-encrypted storage."
  },
@@ -7611,7 +7620,7 @@
   ],
   "price": "$250",
   "price_note": "Starter · per month, 1 agent, no included usage: voice $0.15 a minute in 60-second…",
-  "verified": "2026-10-17",
+  "verified": "2026-12-12",
   "catch": "The $250 Starter fee buys the platform and one agent, not the calls: every voice minute is $0.15, AI tokens are billed on top by model, a second agent is another $250 a month, and one-time setup fees may come in a quote.",
   "best": "Service businesses, agencies and MSPs that want AI phone agents to answer, qualify or schedule calls.",
   "pw": "plans rebuilt Nov 2026",
@@ -7720,9 +7729,16 @@
   "best": "Teams that want an experience-optimisation platform (A/B testing + heatmaps + personalisation) with friendlier Bayesian stats and transparent pricing."
  },
  "Warmup Inbox": {
+  "flags": [
+   [
+    "🆓",
+    "Free tier",
+    "free_tier"
+   ]
+  ],
   "price": "$19",
   "price_note": "from · a month per inbox (billed monthly), or $15/mo billed yearly",
-  "verified": "2026-09-25",
+  "verified": "2026-12-11",
   "catch": "The pricing is published and readable: three tiers, per inbox, with both billing toggles printing a rate: $19, $59 and $99 monthly, or $15, $49 and $79 on the yearly plan.",
   "best": "Outbound teams warming new sending domains and inboxes before campaigns, with integrations across Google, Outlook, Zoho and SendGrid."
  },
@@ -7838,7 +7854,7 @@
   ],
   "price": "€99",
   "price_note": "Premium (75 viewers) · billed monthly",
-  "verified": "2026-12-01",
+  "verified": "2026-12-11",
   "catch": "The friendly €59 headline is the annual rate for 75 viewers, and the real cost lives in add-ons: localisation, the AI assistant, CRM integrations, RTMP and branding profiles are each €20-59 a month on top, and only a Premium subscription can buy them.",
   "best": "Marketing and sales teams running live and automated webinars in Europe who want a polished, GDPR-friendly platform with viewer-tier pricing."
  },
@@ -9826,7 +9842,7 @@
   ],
   "price": "$8",
   "price_note": "Time Tracker Billing · per user a month, billed annually and paid in full at activation, no…",
-  "verified": "2026-10-15",
+  "verified": "2026-12-12",
   "catch": "Base fee on two plans; fees are non-refundable.",
   "best": "Service businesses, payroll-focused teams and law firms that want employee time tracking, client billing and payroll exports in one tool."
  },
@@ -11746,8 +11762,8 @@
  "BSS B2B Request a Quote": {
   "price": "$19",
   "price_note": "Growth · per month, Growth $19 / month, or $194.40/year, on the Shopify App Store listing…",
-  "verified": "2026-11-28",
-  "catch": "Shopify quote app that hides prices behind an Add to quote button and turns quotes into draft orders; from $19 a month.",
+  "verified": "2026-12-12",
+  "catch": "Shopify quote app that hides prices behind an Add to quote button and turns quotes into draft orders; free Starter plan, paid plans from $19 a month.",
   "best": "Shopify stores that sell to business buyers and want to hide prices, collect quote requests and turn accepted quotes into draft orders."
  },
  "KeepCart": {
