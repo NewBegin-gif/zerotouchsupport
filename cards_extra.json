@@ -2371,7 +2371,7 @@
   ],
   "price": "$35.99",
   "price_note": "from · a month billed annually ($44.99 monthly) for 2 domains",
-  "verified": "2026-10-21",
+  "verified": "2026-12-13",
   "catch": "You are buying domains and history, not features, and no longer seats, since every tier now lists unlimited users.",
   "best": "Anyone who sends email from their own domain and has not yet got DMARC to enforcement: the reporting is the part that makes that safe rather than guesswork."
  },
@@ -2896,16 +2896,11 @@
     "🧮",
     "Usage-metered",
     "usage_metered"
-   ],
-   [
-    "🧩",
-    "Add-ons extra",
-    "addons_extra"
    ]
   ],
-  "price": "$39",
-  "price_note": "from · per month billed yearly ($49 monthly), 1 seat, 1 site",
-  "verified": "2026-10-21",
+  "price": "$55",
+  "price_note": "Starter · per month billed yearly ($660 a year)",
+  "verified": "2026-12-13",
   "catch": "The article quotas pinch if you publish at volume (overage docs bill each), and it's a research-and-optimization tool, not a magic ranking button: it speeds up briefs, it doesn't replace the writing or the backlinks.",
   "best": "Content teams and SEOs who want to speed up research, briefs and SERP-driven optimization in one workflow."
  },
@@ -3121,10 +3116,10 @@
     "per_seat"
    ]
   ],
-  "price": "$90",
+  "price": "$45",
   "price_note": "from · per year",
-  "verified": "2026-10-21",
-  "catch": "One product's plan does not include the others: decks, articles and proposals together mean Lumen plus Quill plus Arc, $69 a month for one person at the entry tiers.",
+  "verified": "2026-12-13",
+  "catch": "One product's plan does not include the others: decks, articles and proposals together mean Lumen plus Quill plus Arc, $34 a month for one person at the entry tiers.",
   "best": "Teams that want one dedicated, source-grounded tool per deliverable (a deck tool, a content tool."
  },
  "Glide": {
@@ -3379,8 +3374,8 @@
    ]
   ],
   "price": "$5",
-  "price_note": "from · per user a month, yearly billing",
-  "verified": "2026-10-18",
+  "price_note": "Starter · per user a month billed annually ($7 billed monthly)",
+  "verified": "2026-12-13",
   "catch": "The seat price is honest bait, the add-on grid is the business model: switch on three add-ons and your $12 seat becomes $27: a la carte flexibility that punishes teams who need the full toolkit.",
   "best": "Project teams that want flexible PM (Gantt, Kanban, forms, chat) and only pay for the modules they actually use."
  },
@@ -4090,8 +4085,8 @@
    ]
   ],
   "price": "$2.50",
-  "price_note": "from · per user a month billed yearly",
-  "verified": "2026-10-19",
+  "price_note": "Professional · per user a month billed yearly ($3 billed monthly)",
+  "verified": "2026-12-13",
   "catch": "The tidy per-user numbers are annual-billed, and it's priced per seat: every employee you track adds to the bill, with no volume break published (large teams are told to ask sales).",
   "best": "Teams that want straightforward time-tracking, attendance and overtime banking with transparent per-user pricing."
  },
@@ -7940,8 +7935,8 @@
    ]
   ],
   "price": "$79",
-  "price_note": "from · per month, Business + Signals $329/mo",
-  "verified": "2026-10-19",
+  "price_note": "Business · per month billed annually (Save 20% toggle)",
+  "verified": "2026-12-13",
   "catch": "Bandwidth is the meter that decides your bill, and it is the one number you cannot predict before you publish.",
   "best": "Marketing teams who want video on their own site with real analytics and lead capture, and who care that the player does not recommend a competitor's video afterwards."
  },
@@ -8275,7 +8270,7 @@
   ],
   "price": "€1",
   "price_note": "Standard · per user per month, minimum 20 licences",
-  "verified": "2026-10-19",
+  "verified": "2026-12-13",
   "catch": "The homepage sells deployment 'without going through IT', and Signitic's own help centre contradicts that on every path in.",
   "best": "European organisations of roughly twenty people and up, on Google Workspace or Microsoft 365."
  },
@@ -8308,7 +8303,7 @@
   "best": "People who want several image and video models behind one balance and one interface: switching between Nano Banana, GPT Image 2, Seedance, Kling."
  },
  "Skip To Checkout": {
-  "verified": "2026-10-19",
+  "verified": "2026-12-13",
   "catch": "The cart skip blinds the measurement you would use to judge it.",
   "best": "Shopify merchants who want a free sticky buy button, or who need to hide add-to-cart and express-payment buttons on products they list online but sell in person."
  },
@@ -9483,8 +9478,10 @@
     "free_tier"
    ]
   ],
-  "verified": "2026-10-20",
-  "catch": "Free covers 2,500 subscribers, but the paid prices on the cards are for 500; slide to your list size, and the 30% annual discount is for the first year only.",
+  "price": "$9",
+  "price_note": "Standard · per month billed monthly at the lowest subscriber step, excluding VAT",
+  "verified": "2026-12-13",
+  "catch": "Free covers 2,500 subscribers, but the paid prices on the cards are for 500; slide to your real list size before you compare.",
   "best": "Small businesses, shops and creators with lists up to a few thousand subscribers who want newsletters, automation, forms and SMS at a low price."
  },
  "xTiles": {
