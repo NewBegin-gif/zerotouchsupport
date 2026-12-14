@@ -1894,7 +1894,7 @@
   ],
   "price": "$10",
   "price_note": "Standard · a month, or $100 a year, for unlimited cookie scans, multi-region…",
-  "verified": "2026-10-13",
+  "verified": "2026-12-14",
   "catch": "Read the ladder before you budget $10 for this.",
   "best": "Shopify merchants selling into several jurisdictions who want one app to carry the cookie banner, the consent signals the ad platforms now demand."
  },
@@ -4671,7 +4671,7 @@
   ],
   "price": "€11",
   "price_note": "Starter · per user per month on annual billing",
-  "verified": "2026-10-14",
+  "verified": "2026-12-14",
   "catch": "Almost everything a sales team needs sits on the top tier: two-way email sync is Dream at €33 a user, and on Starter and Expert email is BCC only.",
   "best": "Solo sellers, small outbound teams and telesales operations that want a list of leads each carrying a next step, rather than a CRM to configure."
  },
@@ -5381,7 +5381,7 @@
   "price": "$89",
   "price_note": "Professional · per seat a month on an annual contract",
   "verified": "2026-11-20",
-  "catch": "The seat price is only part of the bill: AI agents run on credits that sales prices, phone adds $35 a seat and SSO on Advanced adds $125 a month, so model the full basket before you compare.",
+  "catch": "The seat price is only part of the bill: AI agents run on credits that sales prices, phone adds $35 a seat and SSO plus SCIM on Advanced adds $250 a month, so model the full basket before you compare.",
   "best": "B2B SaaS teams supporting customers in shared Slack/Teams channels who want tickets, accounts and AI in one B2B-native platform."
  },
  "Pythago": {
@@ -9396,8 +9396,8 @@
   ],
   "price": "$48",
   "price_note": "3 Sites · per year for up to 3 WordPress sites with every feature",
-  "verified": "2026-10-12",
-  "catch": "The free cookie plugin already covers banner, scanning, script blocking and Consent Mode v2; the paid tiers only add sites, TCF, geo-targeting and a dashboard, and automatic policy updates are still marked coming soon.",
+  "verified": "2026-12-14",
+  "catch": "The free cookie plugin already covers banner, scanning, script blocking and Consent Mode v2; the paid tiers only add sites, TCF, geo-targeting and a dashboard, and automatic policy updates went from coming soon to a listed feature in December, untested by us.",
   "best": "WordPress site owners and small agencies that want cookie consent and generated legal pages inside WordPress, with consent records in their own database."
  },
  "HostPapa": {
@@ -9616,7 +9616,7 @@
     "addons_extra"
    ]
   ],
-  "verified": "2026-10-14",
+  "verified": "2026-12-14",
   "catch": "Priced per form, monthly or once; Lifetime excludes the €18-a-month Business add-on, and Mailchimp is still planned.",
   "best": "Small businesses, agencies and EU-based teams that want a clean hosted form builder with unlimited responses and team members."
  },
