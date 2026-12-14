@@ -573,8 +573,8 @@
    ]
   ],
   "price": "$39",
-  "price_note": "All-in-one · per month, plus usage charges that scale with the revenue your store…",
-  "verified": "2026-10-09",
+  "price_note": "All-in-one · per month on the Shopify App Store listing, plus usage charges…",
+  "verified": "2026-12-14",
   "catch": "The meter runs on your success, not your usage.",
   "best": "Sellers testing many product ideas quickly who want a full Shopify storefront from a single product link."
  },
@@ -2316,7 +2316,7 @@
     "addons_extra"
    ]
   ],
-  "verified": "2026-10-10",
+  "verified": "2026-12-14",
   "catch": "This is consulting, not a tool you log into: best when you want AI designed and built for you, not when you'd rather DIY with software.",
   "best": "Businesses that want AI solutions built for them as a services engagement rather than assembling tools themselves."
  },
@@ -5476,10 +5476,6 @@
   "price_note": "from · per user a month ($48/yr), unlimited documents",
   "verified": "2026-11-13",
   "catch": "The price is the argument, and the legal ceiling is the limit.",
-  "coupon": {
-   "code": "AIBUILDER5",
-   "label": "5% off the first payment on any QuickSigner plan with the code…"
-  },
   "best": "Cost-conscious teams that want certified e-signing (ISO 27001, AATL) with unlimited documents from ~$5/mo and a real free tier."
  },
  "QuillBot": {
@@ -6639,7 +6635,7 @@
   ],
   "price": "$15",
   "price_note": "Starter · per month, removing Storista's branding and adding Instagram/TikTok…",
-  "verified": "2026-12-03",
+  "verified": "2026-12-14",
   "catch": "The first thing to know is how much this ladder has moved.",
   "best": "Shopify stores that already produce TikTok or Reels content and want it on the storefront as shoppable video."
  },
@@ -8150,23 +8146,14 @@
  "ZoomInfo": {
   "flags": [
    [
-    "🔒",
-    "Hidden pricing",
-    "quote_only"
-   ],
-   [
     "🧮",
     "Usage-metered",
     "usage_metered"
-   ],
-   [
-    "🧩",
-    "Add-ons extra",
-    "addons_extra"
    ]
   ],
-  "price_state": "quote-only",
-  "verified": "2026-10-08",
+  "price": "$3,000",
+  "price_note": "Teams · “Starting at $3K per year” for the GTM One Teams package, unlimited…",
+  "verified": "2026-12-14",
   "catch": "The contract is the most-cited frustration: annual lock-in; buyers report a 60 to 90 day cancellation window and 10 to 20% renewal increases, which we could not confirm from ZoomInfo's own terms.",
   "best": "Enterprise go-to-market teams that need the deepest US database, buyer-intent signals and conversation intelligence, and can absorb the contract."
  },
