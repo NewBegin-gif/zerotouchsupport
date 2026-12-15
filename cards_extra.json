@@ -815,7 +815,7 @@
   ],
   "price": "$59",
   "price_note": "Lite… · billed monthly",
-  "verified": "2026-12-09",
+  "verified": "2026-12-15",
   "catch": "Next to Substack it's more to learn.",
   "best": "Newsletter operators who want growth tools, automation, SEO control and ad/referral monetisation, and to keep 100% of subscription revenue."
  },
@@ -968,7 +968,7 @@
   ],
   "price": "$9.99",
   "price_note": "Premium, for individuals · billed monthly",
-  "verified": "2026-12-09",
+  "verified": "2026-12-15",
   "catch": "The core product is honestly cheap: the cost that grows sits in events, at $500 per Campaign on pay as you go, or $2,999 a year for five events, on top of the Business seats (read 24 November 2026; the leads themselves are not charged per lead), which is where teams that live on trade shows actually get value.",
   "best": "Teams and field-sales orgs that want consistent, branded digital cards with contacts syncing straight into the CRM, and events teams via the capture add-on."
  },
@@ -1511,7 +1511,7 @@
   ],
   "price": "$89",
   "price_note": "Professional · per month billed annually",
-  "verified": "2026-12-09",
+  "verified": "2026-12-15",
   "catch": "The sticker is only the entry: Circle keeps a commission on every sale on top of Stripe's processing fees, and email marketing is a separate add-on, so a monetized community's real bill runs meaningfully past the plan price.",
   "best": "Creators and brands running a paid community: courses, memberships, events and discussions in one branded home."
  },
@@ -1581,9 +1581,9 @@
     "free_tier"
    ]
   ],
-  "price": "$167",
-  "price_note": "Launch: smallest action… · per year, billed annually ($54 actions + $113 data credits a month)",
-  "verified": "2026-12-09",
+  "price": "$446",
+  "price_note": "from · per month",
+  "verified": "2026-12-15",
   "catch": "Two honest catches: a steep learning curve (expect 2–4 weeks, many teams need a dedicated Clay expert), and credits that are hard to forecast at scale.",
   "best": "Modern GTM and ops teams who want waterfall enrichment and custom research workflows, and have someone to own it."
  },
@@ -2858,7 +2858,7 @@
   ],
   "price": "$30",
   "price_note": "Standard, per member · billed monthly",
-  "verified": "2026-12-08",
+  "verified": "2026-12-15",
   "catch": "Zapier, Make and the REST API stay on Premium and Enterprise, enrichment is capped at 500 a month on Standard, and email sequences need at least Premium.",
   "best": "Small sales teams, agencies and VC/partnership teams who want a clean, fast-to-set-up CRM with a great LinkedIn enrichment extension."
  },
@@ -3142,7 +3142,7 @@
   ],
   "price": "$19",
   "price_note": "from · per month billed yearly ($25 monthly)",
-  "verified": "2026-12-08",
+  "verified": "2026-12-15",
   "catch": "Glide meters updates, not just seats.",
   "best": "Teams that already run operations out of spreadsheets and want a real app on top (internal tools, field data capture, client portals) without hiring a developer."
  },
@@ -3182,7 +3182,7 @@
   ],
   "price": "$40",
   "price_note": "Starter · per month with the AI Agent included, monthly billing…",
-  "verified": "2026-12-08",
+  "verified": "2026-12-15",
   "catch": "Never priced per agent is a real advantage, but it starts one tier up: the comparison table caps Starter at 3 user seats, and only Basic and above open the inbox to 500.",
   "best": "Ecommerce support teams with seasonal or spiky volume, where per-agent pricing punishes you for having enough people on a busy week."
  },
@@ -3612,7 +3612,7 @@
   ],
   "price": "$29",
   "price_note": "from · a month billed annually or $49 billed monthly, including one user",
-  "verified": "2026-12-08",
+  "verified": "2026-12-15",
   "catch": "Start includes 10,000 funnel visits and 300 leads collected through funnels in a month.",
   "best": "Marketers building interactive lead-gen (quizzes, calculators."
  },
@@ -3824,7 +3824,7 @@
   ],
   "price": "$39",
   "price_note": "Creator · billed monthly",
-  "verified": "2026-12-09",
+  "verified": "2026-12-15",
   "catch": "Three honest notes. Subscriber-based pricing counts everyone on your list: cold subscribers cost the same as fans, so prune before you price.",
   "best": "Creators, writers and coaches building an audience-first business who want email, landing pages, digital products and a creator network in one."
  },
@@ -5096,7 +5096,7 @@
   ],
   "price": "€87",
   "price_note": "Starter · per year on the yearly tab (list price EUR 145)",
-  "verified": "2026-12-09",
+  "verified": "2026-12-15",
   "catch": "The meter is credits per attempt, not per usable result, and buyer reviews centre on exactly that.",
   "best": "Solo founders and small teams that want a steady stream of product-marketing videos and posters generated from a product link, without filming anything."
  },
@@ -5239,7 +5239,7 @@
   "price": "$39",
   "price_note": "from · per month, or from $24.99/mo billed yearly",
   "verified": "2026-11-28",
-  "catch": "Free to save a draft. With a connected shop, Printify bills production and shipping separately, potentially before the shop pays you. With Printify Pop-Up Store, those costs are deducted from your proceeds instead. The Premium fee only pays off past a break-even order volume, and because it's a middleman marketplace, print quality and shipping vary by the provider you pick.",
+  "catch": "Free to save a draft.",
   "best": "Creators and stores testing print-on-demand with no upfront cost, upgrading to Premium once volume justifies it."
  },
  "Process Street": {
