@@ -1671,7 +1671,7 @@
   ],
   "price": "$19",
   "price_note": "Solo, per user · per month, billed month to month",
-  "verified": "2026-12-08",
+  "verified": "2026-12-15",
   "catch": "The built-in calling is the draw, but call and SMS credits stack on top of the seat price: a '$99' plan can effectively cost ~$160/user once a rep dials 50+ times a day.",
   "coupon": {
    "code": "STACK20",
@@ -1832,7 +1832,7 @@
   ],
   "price": "$16.95",
   "price_note": "from · per month billed yearly ($19.95 monthly)",
-  "verified": "2026-12-08",
+  "verified": "2026-12-15",
   "catch": "The pricing page prices one product and the marketing sells about a dozen.",
   "best": "Finance, tax and HR teams with a steady monthly volume of US identity and business checks, who would rather buy TIN matching, KYB."
  },
@@ -2610,7 +2610,7 @@
   ],
   "price": "$99",
   "price_note": "Solo… · per month, month-to-month per account",
-  "verified": "2026-12-08",
+  "verified": "2026-12-15",
   "catch": "There is no free tier and no cheap entry: Expandi starts at $99 a month per seat, and the friendlier $79 assumes annual commitment.",
   "best": "Sales teams and agencies running LinkedIn (and email) outreach at scale who want smart sending limits, warm-up and multi-account management."
  },
@@ -11261,8 +11261,8 @@
   "best": "Shopify stores that want a slide-out cart with upsells, a free-shipping goal and a sticky add-to-cart bar in one app."
  },
  "PayRewards": {
-  "verified": "2026-11-16",
-  "catch": "Pay vendors by card, earn points; 1.75% fee, no subscription.",
+  "verified": "2026-12-15",
+  "catch": "Pay vendors by card, earn points; 1.99% fee, no subscription.",
   "coupon": {
    "code": "KF10",
    "label": "10"
