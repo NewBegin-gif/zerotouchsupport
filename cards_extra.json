@@ -1581,8 +1581,8 @@
     "free_tier"
    ]
   ],
-  "price": "$446",
-  "price_note": "from · per month",
+  "price": "$50",
+  "price_note": "Flex · monthly billing only, 3,000 actions and 500 data credits a month",
   "verified": "2026-12-15",
   "catch": "Two honest catches: a steep learning curve (expect 2–4 weeks, many teams need a dedicated Clay expert), and credits that are hard to forecast at scale.",
   "best": "Modern GTM and ops teams who want waterfall enrichment and custom research workflows, and have someone to own it."
