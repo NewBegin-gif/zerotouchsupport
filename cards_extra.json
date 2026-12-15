@@ -11263,6 +11263,10 @@
  "PayRewards": {
   "verified": "2026-11-16",
   "catch": "Pay vendors by card, earn points; 1.75% fee, no subscription.",
+  "coupon": {
+   "code": "KF10",
+   "label": "10"
+  },
   "best": "US small businesses that pay many vendor bills and want to put them on a credit card or earn travel points even when the vendor only takes ACH or a check."
  },
  "Klap": {
