@@ -537,7 +537,7 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-10"
+     "verified_at": "2026-12-16"
     },
     {
      "flag": "usage_metered",
@@ -545,7 +545,7 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-10"
+     "verified_at": "2026-12-16"
     },
     {
      "flag": "addons_extra",
@@ -553,7 +553,7 @@
      "evidence_excerpt": "(price re-verified 2026-12-01 on edesk.com/pricing/: Essential $45, Growth $99, Professional $129 per seat billed annually ($55, $125, $159 monthly), AI Agent $0.99 per outcome, add-ons and the 30-da…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-10"
+     "verified_at": "2026-12-16"
     },
     {
      "flag": "annual_lock",
@@ -561,11 +561,11 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-10"
+     "verified_at": "2026-12-16"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-12-10",
+   "price_verified_at": "2026-12-16",
    "first_observed_at": null
   },
   {
@@ -673,7 +673,7 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-10"
+     "verified_at": "2026-12-16"
     },
     {
      "flag": "usage_metered",
@@ -681,7 +681,7 @@
      "evidence_excerpt": "Add-ons and allowances: Freddy AI Copilot $29/agent/mo, offered on the Pro and Enterprise cards only and still an add-on on Enterprise even though that card now says 'Freddy AI included' (what is inc…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-10"
+     "verified_at": "2026-12-16"
     },
     {
      "flag": "addons_extra",
@@ -689,7 +689,7 @@
      "evidence_excerpt": "(price re-verified 2026-12-01 against freshworks.com/freshservice/pricing/: Starter $19/$29, Growth $49/$59, Pro $99/$119 per agent, Enterprise 'Custom', and the add-on prices (Freddy AI Copilot $29 …",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-10"
+     "verified_at": "2026-12-16"
     },
     {
      "flag": "annual_lock",
@@ -697,11 +697,11 @@
      "evidence_excerpt": "(price re-verified 2026-12-01 against freshworks.com/freshservice/pricing/: Starter $19/$29, Growth $49/$59, Pro $99/$119 per agent, Enterprise 'Custom', and the add-on prices (Freddy AI Copilot $29 …",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-10"
+     "verified_at": "2026-12-16"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-12-10",
+   "price_verified_at": "2026-12-16",
    "first_observed_at": null
   },
   {
@@ -1342,7 +1342,7 @@
      "evidence_excerpt": null,
      "source_url": "https://www.salesmessage.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-09"
+     "verified_at": "2026-12-16"
     },
     {
      "flag": "annual_lock",
@@ -1350,11 +1350,11 @@
      "evidence_excerpt": null,
      "source_url": "https://www.salesmessage.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-09"
+     "verified_at": "2026-12-16"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-12-09",
+   "price_verified_at": "2026-12-16",
    "first_observed_at": "2026-11-23"
   },
   {
