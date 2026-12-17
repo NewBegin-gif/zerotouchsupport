@@ -5876,7 +5876,7 @@
  "SaneBox": {
   "price": "$5.42",
   "price_note": "Snack… · per month billed annually, or $9.49 month to month",
-  "verified": "2026-12-11",
+  "verified": "2026-12-17",
   "catch": "You pay monthly to filter mail that modern clients increasingly sort for free, and the headline rate is billed yearly: month to month the Snack plan is $9.49, not $5.42.",
   "best": "Heavy-email professionals drowning in a cluttered inbox who want AI triage that works across any mail client."
  },
@@ -6025,7 +6025,7 @@
   ],
   "price": "$29",
   "price_note": "Starter, up to $10k… · billed monthly",
-  "verified": "2026-12-11",
+  "verified": "2026-12-17",
   "catch": "The honest mechanic is the revenue ladder: plans cap by your ANNUAL SALES, so success moves you up.",
   "best": "Creators selling digital products, subscriptions and print-on-demand who want a simple store with zero platform commission.",
   "pw": "price down Sep 2026",
@@ -6678,7 +6678,7 @@
   ],
   "price": "$49",
   "price_note": "Pro, per user · per user per month billed annually ($59 billed monthly)",
-  "verified": "2026-12-11",
+  "verified": "2026-12-17",
   "catch": "The pitch, CRM living inside Gmail, is also the ceiling: everything happens in the inbox, which power users love and growing teams outgrow (reporting, permissions, cross-team process).",
   "best": "Solo founders and small Gmail-native teams whose pipeline lives in email threads and who want zero context-switching."
  },
@@ -12063,10 +12063,6 @@
   "price_note": "Creator · Creator $19 a month billed yearly on playout.video/pricing, read…",
   "verified": "2026-12-02",
   "catch": "24/7 livestream tool that plays your uploaded videos to YouTube, Twitch and other platforms; free plan with a watermark, paid plans from $19 a month billed yearly.",
-  "coupon": {
-   "code": "AIBUILDER20",
-   "label": "20% off the first payment with the code AIBUILDER20"
-  },
   "best": "Channel owners and small shows who want a 24/7 stream from videos they already have, with a free plan to set it up first."
  },
  "Mangools": {
