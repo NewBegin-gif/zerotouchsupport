@@ -172,8 +172,8 @@
    ]
   ],
   "price": "€7.25",
-  "price_note": "from · a month billed yearly (NL price - varies by country)",
-  "verified": "2026-09-30",
+  "price_note": "from · a month billed yearly",
+  "verified": "2026-12-17",
   "catch": "AhaSlides runs regional pricing: the number on the pricing page depends on where you browse from, so any review quoting one price (including ours) may not match yours.",
   "best": "Educators, trainers and event hosts running interactive sessions (polls, quizzes, word clouds and live Q&A) with audiences up to 50 free."
  },
@@ -487,14 +487,14 @@
     "usage_metered"
    ],
    [
-    "🆓",
-    "Free tier",
-    "free_tier"
+    "🧩",
+    "Add-ons extra",
+    "addons_extra"
    ]
   ],
   "price": "$49",
-  "price_note": "from · per seat/mo billed annually ($65 monthly)",
-  "verified": "2026-10-01",
+  "price_note": "from · per seat/mo billed annually ($65 monthly on our 1 Oct 2026 reading)",
+  "verified": "2026-12-17",
   "catch": "The credit and export caps are the catch: real usage on enrichment and dialing often runs well above the sticker, and data accuracy is hit-or-miss, so verify before you outreach at scale.",
   "best": "Sales teams that want prospecting data, enrichment and sequencing in one affordable platform."
  },
@@ -1149,7 +1149,7 @@
   "price_note": "from · a month or €6.33 billed yearly",
   "verified": "2026-12-03",
   "catch": "Charging by sends looks cheaper for a big list you email rarely, but the send tiers cap stored contacts too: 5,000 sends a month stores only 500 contacts, and a 20,000-contact list needs the 20,000-send tier whatever you send.",
-  "best": "Businesses with large contact lists who email selectively and want to pay by send volume, not list size."
+  "best": "Businesses with large contact lists who email selectively and want to pay by send volume, not list size. The condition: the send tiers also cap stored contacts."
  },
  "Bright Data": {
   "flags": [
@@ -4536,7 +4536,7 @@
   ],
   "price": "$19",
   "price_note": "from · per month billed annually ($228/yr), 100 projects",
-  "verified": "2026-10-03",
+  "verified": "2026-12-17",
   "catch": "The meter is generation hours per YEAR, not per month: 24 hours sounds generous until you count retakes, because every text edit regenerates the whole sub-block and bills again.",
   "best": "Creators, trainers and product teams that need studio-quality voiceovers in many languages without booking voice actors: explainers, courses, product videos."
  },
@@ -5039,7 +5039,7 @@
   ],
   "price": "$10",
   "price_note": "from · per member per month billed yearly ($15 monthly)",
-  "verified": "2026-11-17",
+  "verified": "2026-12-17",
   "catch": "The ladder here is not about how much you make, it is about which file you are allowed to hand over.",
   "best": "Individuals and small teams who need infographics, data-heavy reports and posters to look designed without hiring a designer, and above all students."
  },
@@ -5568,6 +5568,10 @@
   "price_note": "from · per month billed yearly ($39 monthly)",
   "verified": "2026-11-03",
   "catch": "The meter is on exporting, not on looking, and that is the number to size before you pick a tier.",
+  "coupon": {
+   "code": "XMAS25",
+   "label": "25% off all ReachStream products with the code XMAS25"
+  },
   "best": "Small sales and marketing teams that want a B2B contact database with a published price rather than a quote."
  },
  "Readymode": {
@@ -6654,7 +6658,7 @@
   ],
   "price": "$50",
   "price_note": "from · per month ($40 yearly), then nothing until Growth at $625/mo",
-  "verified": "2026-09-29",
+  "verified": "2026-12-17",
   "catch": "The jump from Starter to Growth is $50 to $625 a month (twelve and a half times) and the free tier is capped at one live demo, so the moment you want a second demo published you are on the ladder.",
   "best": "Sales and marketing teams who show a product before a call and want to know which prospects clicked what: the free tier is usable for one demo."
  },
@@ -6824,7 +6828,7 @@
   ],
   "price": "$56",
   "price_note": "Growth (100 responses) · per month, billed annually",
-  "verified": "2026-12-11",
+  "verified": "2026-12-17",
   "catch": "The plan is metered by response volume, not by surveys: a viral NPS month can push you a tier up, and the free plan's 30-day retention quietly deletes your history.",
   "best": "Product and CX teams running always-on feedback (NPS, CSAT and in-app surveys) piped into the CRM and analytics stack they already use."
  },
@@ -6864,7 +6868,7 @@
   ],
   "price": "$19",
   "price_note": "Starter · billed monthly",
-  "verified": "2026-12-11",
+  "verified": "2026-12-17",
   "catch": "The minute caps are tight: Starter's 1,250 credits a month is roughly 10 to 12 minutes of finished video, and the meter counts seconds.",
   "best": "Teams making talking-head training, explainer and onboarding videos without cameras, actors or editing.",
   "pw": "price down Nov 2026",
@@ -7358,7 +7362,7 @@
   ],
   "price": "€36",
   "price_note": "Professional, 1 user · billed monthly",
-  "verified": "2026-12-11",
+  "verified": "2026-12-17",
   "catch": "You pay the Swiss-E2EE premium (noticeably above mainstream clouds and above Proton Drive per GB) and the encryption trade-offs are inherent: no server-side content search, more deliberate sharing flows, and credential/recovery discipline is on you.",
   "best": "Businesses and professionals with confidentiality obligations (legal, health, finance) that need end-to-end-encrypted storage."
  },
@@ -7845,7 +7849,7 @@
   ],
   "price": "€99",
   "price_note": "Premium (75 viewers) · billed monthly",
-  "verified": "2026-12-11",
+  "verified": "2026-12-17",
   "catch": "The friendly €59 headline is the annual rate for 75 viewers, and the real cost lives in add-ons: localisation, the AI assistant, CRM integrations, RTMP and branding profiles are each €20-59 a month on top, and only a Premium subscription can buy them.",
   "best": "Marketing and sales teams running live and automated webinars in Europe who want a polished, GDPR-friendly platform with viewer-tier pricing."
  },
@@ -9158,7 +9162,7 @@
   ],
   "price": "€1.99",
   "price_note": "from · per month for the first year",
-  "verified": "2026-10-14",
+  "verified": "2026-12-17",
   "catch": "Teams only comes as a 10-user pack; Business and Enterprise need 5 users minimum.",
   "best": "Small and mid-sized companies that want a simple password manager with sharing and breach monitoring, and individuals who want a cheap first year of Premium."
  },
@@ -12290,5 +12294,42 @@
   "verified": "2026-12-09",
   "catch": "Pay-as-you-go SEO data API with an MCP server; $1 trial credit with no card, then a $50 minimum top-up.",
   "best": "Developers, AI builders and agencies that need Google results and SEO data inside their own product or agent, billed per request with no subscription."
+ },
+ "Nereo": {
+  "flags": [
+   [
+    "🧮",
+    "Usage-metered",
+    "usage_metered"
+   ],
+   [
+    "📈",
+    "Renewal jump",
+    "renewal_jump"
+   ]
+  ],
+  "price": "$39",
+  "price_note": "Mini · per month billed monthly for 400 credits on nereo.io/pricing, read…",
+  "verified": "2026-12-15",
+  "catch": "AI video generator that spends credits on every clip; the free credits cover two short test clips with a watermark.",
+  "coupon": {
+   "code": "AIBUILDERMARKETPLACE",
+   "label": "10% off your first Nereo subscription"
+  },
+  "best": "Founders and creators who want short vertical ads or image to video clips from several video models in one account, and who are happy to budget in credits."
+ },
+ "Insider Club": {
+  "flags": [
+   [
+    "🆓",
+    "Free tier",
+    "free_tier"
+   ]
+  ],
+  "price": "$19.99",
+  "price_note": "Growth · per month billed monthly on insider-club.app/pricing, read 17 December…",
+  "verified": "2026-12-17",
+  "catch": "Forum app for Shopify stores, free to start; Growth at $19.99 a month adds photos, polls and roles.",
+  "best": "Shopify store owners who want a customer forum on a page of their own store, with categories and a login through the store account."
  }
 }
