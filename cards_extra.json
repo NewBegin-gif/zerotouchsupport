@@ -8327,8 +8327,8 @@
    ]
   ],
   "price": "$649",
-  "price_note": "from · a month, or $454 a month billed annually (also $519 billed quarterly)",
-  "verified": "2026-10-21",
+  "price_note": "from · a month on a 3-month commitment",
+  "verified": "2026-12-18",
   "catch": "The three-month minimum is the real commitment, and there is no free trial to soften it.",
   "best": "Brands running influencer marketing as a continuous programme rather than a campaign, with enough volume to use 1,000 reach-outs a month from the first month."
  },
@@ -8525,9 +8525,9 @@
     "usage_metered"
    ],
    [
-    "🧩",
-    "Add-ons extra",
-    "addons_extra"
+    "📅",
+    "Annual commit",
+    "annual_lock"
    ],
    [
     "🆓",
@@ -8535,11 +8535,11 @@
     "free_tier"
    ]
   ],
-  "price": "$5",
-  "price_note": "from · per month",
-  "verified": "2026-10-21",
-  "catch": "The Fixed price depends on your Shopify plan, not on what you use.",
-  "best": "Shopify stores that take pre-orders, deposits or back-in-stock sign-ups on a modest or seasonal volume and want to start free."
+  "price": "$7.49",
+  "price_note": "Pro · per month for 125 Timesact orders plus $0.20 per extra order",
+  "verified": "2026-12-18",
+  "catch": "The price list changed on 1 December 2026, and only for new stores.",
+  "best": "Shopify stores that take pre-orders, deposits or back-in-stock sign-ups on a modest or seasonal volume and want to start free, then pay by monthly order volume."
  },
  "SoftSync": {
   "flags": [
@@ -8749,7 +8749,7 @@
   ],
   "price": "$30",
   "price_note": "Email Outreach Growth · per month for 10,000 emails, email module only, 1 user, warmup…",
-  "verified": "2026-11-18",
+  "verified": "2026-12-18",
   "catch": "The credit numbers on the plan cards shrink once you read the price list.",
   "best": "Small sales teams and agencies that want a B2B lead database."
  },
@@ -9928,7 +9928,7 @@
   ],
   "price": "$39",
   "price_note": "Semi-Annual · one-time payment with 6 months of upgrades and priority support",
-  "verified": "2026-10-23",
+  "verified": "2026-12-18",
   "catch": "Personal, non-commercial licence; unclear what the time-limited plans keep.",
   "best": "Individuals, students and teachers who edit, convert and sign PDFs regularly and prefer paying once over a monthly subscription."
  },
@@ -9961,7 +9961,7 @@
   ],
   "price": "$29.90",
   "price_note": "Starter · per month on the Shopify App Store listing, billed in USD",
-  "verified": "2026-10-23",
+  "verified": "2026-12-18",
   "catch": "Launched May 2026 with no reviews yet; 4K and video use credits fast.",
   "coupon": {
    "code": "AIBUILDER",
@@ -10012,7 +10012,7 @@
   ],
   "price": "$149",
   "price_note": "Starter (per user) · per user per month, 5,000 credits",
-  "verified": "2026-10-23",
+  "verified": "2026-12-18",
   "catch": "Per user from $149 a month; credits not explained; fees non-refundable.",
   "best": "B2B sales teams first, and founders who do their own selling second, who want leads chosen by a recent signal (a funding round, a new role."
  },
@@ -12323,5 +12323,12 @@
   "verified": "2026-12-17",
   "catch": "Forum app for Shopify stores, free to start; Growth at $19.99 a month adds photos, polls and roles.",
   "best": "Shopify store owners who want a customer forum on a page of their own store, with categories and a login through the store account."
+ },
+ "Ecto - Persistent Cart Sync": {
+  "price": "$15",
+  "price_note": "Standard · per month on the Shopify App Store listing…",
+  "verified": "2026-12-18",
+  "catch": "Cart sync for Shopify: a signed in customer's cart follows them across devices, from $15 a month.",
+  "best": "Shopify stores whose customers sign in and shop from more than one device, and who want the cart to follow the account without pop ups or recovery emails."
  }
 }
