@@ -1,9 +1,9 @@
 {
  "meta": {
-  "title": "Cost Traps in 58 Support and Phone Tools, With Sources (data)",
+  "title": "Cost Traps in 59 Support and Phone Tools, With Sources (data)",
   "source": "https://aibuildermarketplace.com/data/",
   "license": "CC BY 4.0",
-  "tools": 58,
+  "tools": 59,
   "flags": 127,
   "note": "A slice of the AIBuilder Marketplace open dataset: the tools covered on zerotouchsupport.com. Every flag carries the dossier sentence it rests on."
  },
@@ -1380,6 +1380,21 @@
    "researched": "2026-07",
    "price_verified_at": "2026-12-05",
    "first_observed_at": "2026-09-11"
+  },
+  {
+   "name": "Simbye",
+   "category": "Communication & Voice",
+   "domain": "simbye.com",
+   "review_url": "https://aibuildermarketplace.com/b2b/simbye-review/",
+   "from_price_usd_mo": null,
+   "entry_price": "€1.95",
+   "entry_price_terms": "Spain 1 GB for 7 days · per one-off, per plan on simbye.com Spain product page, read 18 December 2026",
+   "pricing_status": "public",
+   "price_note": "(read 2026-12-18 on simbye.com, Spain product page, euro) 1 GB for 7 days 1.95; 3 GB for 30 days 4.95; 5 GB for 30 days 6.95; 10 GB for 30 days 11.95; 20 GB for 30 days 18.95; 50 GB for 180 days 39.95; unlimited 7 days 17.95, 15 days 33.95, 30 days 43.95. The English home page says eSIMs start from 1.99 dollars and the Dutch page from 1.95 euro. eSIMs with a phone number start at 11.95 euro (Thailand) and 24.95 euro (US); virtual numbers for the UK, the Netherlands, Australia and the US start at 9.95 euro for 30 days. Prices differ by country and plan.",
+   "flags": [],
+   "researched": "2026-07",
+   "price_verified_at": "2026-12-18",
+   "first_observed_at": "2026-12-18"
   },
   {
    "name": "SimpleTexting",

@@ -270,8 +270,8 @@
    ]
   ],
   "price": "$19.99",
-  "price_note": "from · per month (purchased annually), Web Dev Kit $51.20 and Business $71.99",
-  "verified": "2026-10-11",
+  "price_note": "PRO · per month, purchased annually",
+  "verified": "2026-12-18",
   "catch": "AISQ (the Squirrly family) evolves its pricing and product names often: the honest advice is to buy only what's currently priced in front of you, in small credit batches first, and judge output on YOUR niche keywords before committing to bundles.",
   "best": "Solo marketers and small WordPress site owners who want AI-assisted SEO and content workflows on the free plan or a low-cost entry plan."
  },
@@ -1041,7 +1041,9 @@
     "addons_extra"
    ]
   ],
-  "verified": "2026-10-06",
+  "price": "$99",
+  "price_note": "250 credits… · one-time pack, no subscription",
+  "verified": "2026-12-18",
   "catch": "Bought lists are only as good as your targeting, and cold-emailing purchased contacts has legal boundaries that vary by country, GDPR territory especially.",
   "best": "Sporadic, project-based prospecting where a subscription would idle: buy exactly the verified contacts you need, when you need them."
  },
@@ -1559,8 +1561,8 @@
   ],
   "price": "$17",
   "price_note": "from · a month billed annually ($200 upfront), or $20 a month billed monthly",
-  "verified": "2026-10-11",
-  "catch": "The honest catch is usage limits: even on Pro you can hit a ceiling mid-session on a heavy day, and the step up to Max is a real $100 to $200 a month: you're buying headroom, not extra features.",
+  "verified": "2026-12-18",
+  "catch": "The honest catch is usage limits: even on Pro you can hit a ceiling mid-session on a heavy day, and the step up to Max or Ultra is a real $100 or $200 a month: you're buying headroom, not extra features.",
   "best": "Developers, writers, analysts and researchers who want strong reasoning, coding and long-document work, and a model that's careful and direct rather than eager to please."
  },
  "Clay": {
@@ -2137,7 +2139,7 @@
   ],
   "price": "$25.21",
   "price_note": "from · per month billed annually ($31.50 billed monthly)",
-  "verified": "2026-10-10",
+  "verified": "2026-12-18",
   "catch": "It's a data-capture layer, not accounting software: it feeds Xero, QuickBooks or Sage, so you still need one of those.",
   "best": "Accountants, bookkeepers and growing businesses drowning in receipts who want fast, accurate capture flowing straight into Xero, QuickBooks or Sage."
  },
@@ -5853,8 +5855,8 @@
    ]
   ],
   "price": "$99",
-  "price_note": "from · per seat a month, from 1 seat",
-  "verified": "2026-10-01",
+  "price_note": "Basic, per seat… · billed monthly",
+  "verified": "2026-12-18",
   "catch": "The per-seat rate falls with team size but the monthly bill does not follow it: 19 seats on Starter is $1,330 while 20 seats on Pro is $799, so a team that stops one seat short of a tier pays $531 a month more for less.",
   "best": "Outbound sales teams and agencies running LinkedIn sequences across several seats, where the per-seat price drops and the admin panel earns its keep."
  },
