@@ -10694,8 +10694,8 @@
    ]
   ],
   "price": "$29.99",
-  "price_note": "Lite · Lite billed monthly, 1 connected store, 25 product imports…",
-  "verified": "2026-11-15",
+  "price_note": "Lite · Lite billed monthly, 1 connected store, 50 product imports…",
+  "verified": "2026-12-18",
   "catch": "Fulfilled orders and VAT are billed on top of the plan.",
   "best": "New and growing Shopify dropshippers who want product research, competitor store data and fulfillment in one tool, and who will use the tier quotas."
  },
@@ -12330,5 +12330,16 @@
   "verified": "2026-12-18",
   "catch": "Cart sync for Shopify: a signed in customer's cart follows them across devices, from $15 a month.",
   "best": "Shopify stores whose customers sign in and shop from more than one device, and who want the cart to follow the account without pop ups or recovery emails."
+ },
+ "Simbye": {
+  "price": "€1.95",
+  "price_note": "Spain 1 GB for 7 days · per one-off, per plan on simbye.com Spain product page, read 18 December 2026",
+  "verified": "2026-12-18",
+  "catch": "Prepaid travel eSIMs for 190+ countries from 1.99 dollars, with top-ups and real phone numbers.",
+  "coupon": {
+   "code": "AIBUILDER15",
+   "label": "15% off all eSIMs with the code AIBUILDER15"
+  },
+  "best": "Individual travellers who want prepaid data in another country, and sometimes a real phone number, without roaming charges or a local SIM card."
  }
 }
