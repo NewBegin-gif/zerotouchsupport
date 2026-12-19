@@ -1355,8 +1355,8 @@
    ]
   ],
   "price": "$55",
-  "price_note": "from · a month (plus usage), or $50 a month billed yearly",
-  "verified": "2026-10-13",
+  "price_note": "Lead Tracking · per month, month to month, plus usage",
+  "verified": "2026-12-19",
   "catch": "The headline price is a floor, not a ceiling: the included minutes, numbers and SMS are modest, so an active campaign quickly hits metered overages that meaningfully lift the bill.",
   "best": "Marketers and agencies that need to prove which campaigns, keywords and ads drive phone calls and form leads, with recordings and multi-touch attribution."
  },
@@ -2769,8 +2769,8 @@
    ]
   ],
   "price": "$499",
-  "price_note": "from · a month",
-  "verified": "2026-10-11",
+  "price_note": "Essentials (starting at) · per month",
+  "verified": "2026-12-19",
   "catch": "It's built for real warehouse volume and priced that way: Essentials starts at $499 a month and Growth at $799, with Enterprise quoted.",
   "best": "E-commerce and wholesale operations with real order volume that need multi-channel stock sync, purchasing and barcode-driven warehouse workflows."
  },
@@ -3508,8 +3508,8 @@
  },
  "InboxAlly": {
   "price": "$149",
-  "price_note": "from · per month (100 seed emails/day, 1 sender profile)",
-  "verified": "2026-10-14",
+  "price_note": "Starter… · per month, billed monthly",
+  "verified": "2026-12-19",
   "catch": "This is a premium, seed-list-based deliverability tool, and the price reflects it: Starter alone is well above casual warm-up apps, so it only makes sense if inbox placement is costing you real revenue.",
   "best": "Serious senders (email marketers and cold-outreach teams) whose deliverability problems are costing measurable revenue and who need active reputation repair."
  },
@@ -4726,8 +4726,8 @@
    ]
   ],
   "price": "$19.99",
-  "price_note": "from · a month and Pro $49.99, both billed monthly",
-  "verified": "2026-10-12",
+  "price_note": "Essential · per month, billed monthly",
+  "verified": "2026-12-19",
   "catch": "Their own site does not agree with itself about what this costs, and we have now checked that twice.",
   "coupon": {
    "code": "86ECADE3E22E",
@@ -5342,8 +5342,8 @@
   "price": "$9.99",
   "price_note": "Starter · per month, or $94.68 a year",
   "verified": "2026-11-17",
-  "catch": "The paid tiers ship the same features, so what you are buying is a ceiling on the revenue the app is allowed to earn you.",
-  "best": "Shopify stores that want bundles, quantity breaks, BOGO and free-gift offers without touching code."
+  "catch": "The Free plan is smaller than the listing suggests: in our own test on 17 November 2026 the app called it a 'Lifetime limit of $300 in bundle revenue' and left out Buy X Get Y, Mix and Match, upsells, free shipping goals and the countdown timer, so BOGO-style offers are not on Free.",
+  "best": "Shopify stores that want bundles, quantity breaks and volume discounts without touching code."
  },
  "PushOwl": {
   "flags": [
@@ -6407,8 +6407,8 @@
    ]
   ],
   "price": "$9.99",
-  "price_note": "from · a month or $99.99 a year (17% off vs monthly)",
-  "verified": "2026-10-11",
+  "price_note": "Pro Basic… · per month, billed every 30 days",
+  "verified": "2026-12-19",
   "catch": "The evidence base is thin.",
   "best": "Shopify merchants whose promotions have outgrown the native discount engine: capped amounts, a fixed amount that behaves correctly in several currencies."
  },
