@@ -5418,7 +5418,7 @@
   "category": "E-commerce",
   "domain": "insider-club.app",
   "desc": "Shopify app that puts a customer forum on a page of your own store, with categories, moderation tools and a login through the store account on the free plan, and polls, roles and staff moderators from Growth at $19.99 a month.",
-  "link": "https://aibuildermarketplace.com/b2b/insider-club-review/",
+  "link": "https://insider-club.app/",
   "platform": "shopify"
  },
  {
@@ -5435,5 +5435,12 @@
   "domain": "simbye.com",
   "desc": "Prepaid travel eSIMs for 190+ countries from 1.99 dollars, with top-ups on the same eSIM and eSIMs with a real phone number. We have not tested it, so speed and coverage are Simbye's claims.",
   "link": "https://aibuildermarketplace.com/b2b/simbye-review/"
+ },
+ {
+  "name": "Monid",
+  "category": "Developer Tools",
+  "domain": "monid.ai",
+  "desc": "Marketplace that lets an AI agent find and run thousands of data and automation tools through one key and one balance, billed per call with no subscription.",
+  "link": "https://aibuildermarketplace.com/b2b/monid-review/"
  }
 ]
