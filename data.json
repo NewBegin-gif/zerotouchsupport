@@ -3025,7 +3025,7 @@
   "name": "Toggl",
   "category": "Operations & Workflow",
   "domain": "toggl.com",
-  "desc": "Time tracking and capacity planning for freelancers, consultants and agencies, with budgets, rates and profitability per project. Relaunched from Toggl Track to Toggl in 2026.",
+  "desc": "Time tracking and capacity planning for freelancers, consultants and agencies, with budgets, rates and profitability per project. Toggl Track remains available as a separate product.",
   "link": "https://aibuildermarketplace.com/b2b/toggl-review/",
   "replaces": "Harvest"
  },
@@ -5404,6 +5404,36 @@
   "category": "Video & Audio",
   "domain": "nereo.io",
   "desc": "AI video generator that turns an image or a prompt into short clips, with several video models in one account. Every clip spends credits from a monthly plan, and clips made on the free credits carry a watermark.",
-  "link": "https://nereo.io/"
+  "link": "https://aibuildermarketplace.com/b2b/nereo-review/"
+ },
+ {
+  "name": "Consio",
+  "category": "E-commerce",
+  "domain": "consio.ai",
+  "desc": "AI CRM and support agents for ecommerce brands: handles customer conversations by phone, SMS and iMessage.",
+  "link": "https://consio.ai/"
+ },
+ {
+  "name": "Insider Club",
+  "category": "E-commerce",
+  "domain": "insider-club.app",
+  "desc": "Shopify app that puts a customer forum on a page of your own store, with categories, moderation tools and a login through the store account on the free plan, and polls, roles and staff moderators from Growth at $19.99 a month.",
+  "link": "https://aibuildermarketplace.com/b2b/insider-club-review/",
+  "platform": "shopify"
+ },
+ {
+  "name": "Ecto - Persistent Cart Sync",
+  "category": "E-commerce",
+  "domain": "ecto-cart.com",
+  "desc": "Shopify app that keeps a signed in customer's cart on every device for 90 days, with open carts, cart history, B2B draft orders and an API, from $15 a month.",
+  "link": "https://aibuildermarketplace.com/b2b/ecto-persistent-cart-sync-review/",
+  "platform": "shopify"
+ },
+ {
+  "name": "Simbye",
+  "category": "Communication & Voice",
+  "domain": "simbye.com",
+  "desc": "Prepaid travel eSIMs for 190+ countries from 1.99 dollars, with top-ups on the same eSIM and eSIMs with a real phone number. We have not tested it, so speed and coverage are Simbye's claims.",
+  "link": "https://aibuildermarketplace.com/b2b/simbye-review/"
  }
 ]
