@@ -153,8 +153,8 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Landbot
 - Review: https://zerotouchsupport.com/landbot-review.html
 - Hands-on: tested by us on 2026-10-31. Measured 2026-10-31: The builder showed fourteen trial days remaining.
-- Verdict: Landbot: Free is €0 for 100 chats a month, one seat, the full builder and templates. Starter keeps Landbot branding and has no own WhatsApp number.
-- Price: (read 2026-10-25 on landbot.io/pricing with both the Annual and the Monthly toggle clicked, and in Landbot's billing FAQ at help.landbot.io) Free is €0 for 100 chats a month, one seat, the full builder and templates, and a WhatsApp test number, but no AI chats. Starter is €32 a month billed annually or €40 paid monthly, with 500 chats, 100 AI chats and 2 seats.
+- Verdict: Landbot: Starter is €32 a month billed annually or €40 paid monthly, with 500 chats, 100 AI chats and 2 seats. The pages also disagree with each other.
+- Price: (re-read 2026-12-19 with a plain fetch of landbot.io/pricing, marked 'Prices updated: November 2026': every euro price, allowance and overage unchanged; read 2026-10-25 on landbot.io/pricing with both the Annual and the Monthly toggle clicked, and in Landbot's billing FAQ at help.landbot.io) Free is €0 for 100 chats a month, one seat, the full builder and templates, and a WhatsApp test number, but no AI chats.…
 
 ## LiveChat
 - Review: https://zerotouchsupport.com/livechat-review.html
