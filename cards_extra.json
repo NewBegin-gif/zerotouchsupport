@@ -3654,7 +3654,7 @@
   ],
   "price": "$28",
   "price_note": "from · a month for one company on Core, billed annually ($35 monthly)",
-  "verified": "2026-10-24",
+  "verified": "2026-12-19",
   "catch": "The headline now hides a three-way split.",
   "best": "Finance teams and accountants consolidating multi-entity, multi-currency group reporting from Xero, QuickBooks or Sage without hand-built spreadsheets."
  },
@@ -4470,7 +4470,7 @@
   ],
   "price": "$9",
   "price_note": "from · per seat a month",
-  "verified": "2026-10-23",
+  "verified": "2026-12-19",
   "catch": "Each of monday's four products is its own subscription, and Standard allows 250 automation actions a month across the whole account.",
   "best": "Teams who want one visual system for projects and work, and who will actually use the automations and views that justify the per-seat price at Standard or above."
  },
@@ -9081,10 +9081,10 @@
   "best": "Founders, including non-US founders, who want to form a US LLC or corporation online and compare a clear one-time package price, and who will check the yearly add-ons."
  },
  "NameRobot": {
-  "price": "$19",
-  "price_note": "NameScore, 1 NameReport · one-time, excluding VAT, shown as an offer against a regular $39",
-  "verified": "2026-10-24",
-  "catch": "NameScore prices are offers against regular prices twice as high, and the checks are a screening, not legal trademark clearance.",
+  "price": "$50",
+  "price_note": "NameScore, 1 NameReport · one-time, prices incl",
+  "verified": "2026-12-19",
+  "catch": "NameScore now costs $50 a report after a $10 first one, and the checks are a screening, not legal trademark clearance.",
   "best": "Founders, agencies and marketers naming a company or product who want generators plus a paid availability and sound check per name, without a subscription."
  },
  "Vendoo": {
@@ -9177,7 +9177,7 @@
   ],
   "price": "$29",
   "price_note": "Lite · billed monthly",
-  "verified": "2026-10-24",
+  "verified": "2026-12-19",
   "catch": "Video formats start on Standard ($99), and the fee for launching on Omneky's own ad accounts is not published.",
   "best": "E-commerce brands and performance marketers who want AI-generated image and video ads launched and measured across Meta, Google, TikTok and other channels from one place."
  },
@@ -10048,8 +10048,8 @@
    ]
   ],
   "price": "$9",
-  "price_note": "Launch Film · per one-time, one-time credit packs, no subscription: Launch Film $9 (1 credit)…",
-  "verified": "2026-10-24",
+  "price_note": "Launch Reel · per one-time, one-time credit packs, no subscription: Launch Reel…",
+  "verified": "2026-12-19",
   "catch": "One-time packs from $9, but the refund covers only the first purchase and films are deleted after 30 days.",
   "best": "Founders and small SaaS, AI-tool and ecommerce teams who need a narrated launch or promo video for a product page or a Product Hunt or LinkedIn launch."
  },
@@ -11142,10 +11142,10 @@
     "free_tier"
    ]
   ],
-  "price": "$8",
+  "price": "$14.99",
   "price_note": "Basic · Free plan 3 documents a month",
-  "verified": "2026-11-14",
-  "catch": "E-signatures with palm verification; free plan, paid from $8 a month.",
+  "verified": "2026-12-19",
+  "catch": "E-signatures with palm verification; free plan, paid from $14.99 a month ($8 billed yearly).",
   "coupon": {
    "code": "AIBUILDER",
    "label": "20% off the first 3 months of a SignThis plan with the code…"
@@ -12339,5 +12339,33 @@
    "label": "15% off all eSIMs with the code AIBUILDER15"
   },
   "best": "Individual travellers who want prepaid data in another country, and sometimes a real phone number, without roaming charges or a local SIM card."
+ },
+ "Monid": {
+  "flags": [
+   [
+    "🧮",
+    "Usage-metered",
+    "usage_metered"
+   ]
+  ],
+  "price": "$0.00",
+  "price_note": "Pay per call, cheapest… · per per call, per call for Parallel /search in fast mode and mrscraper…",
+  "verified": "2026-12-19",
+  "catch": "One balance and one key for thousands of agent tools, billed per call; $1 of free credit and no card to start.",
+  "best": "Developers and AI builders whose agents need search, scraping and data from several providers, paid per call from one balance without a subscription."
+ },
+ "Myfactory": {
+  "flags": [
+   [
+    "🧩",
+    "Add-ons extra",
+    "addons_extra"
+   ]
+  ],
+  "price": "€99",
+  "price_note": "Entry price (from) · from, per month excluding VAT on myfactory.com/de/preise, read…",
+  "verified": "2026-12-19",
+  "catch": "Cloud ERP from Germany for small trade and production firms, from €99 a month; we tested the quote step only, in a German demo.",
+  "best": "Small trading and production firms in Germany, Austria and Switzerland that want ERP."
  }
 }
