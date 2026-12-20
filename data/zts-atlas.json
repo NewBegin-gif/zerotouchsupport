@@ -137,7 +137,7 @@
    "entry_price": "$29",
    "entry_price_terms": "a month, includes 100 call minutes, then $0.10 a minute overage",
    "pricing_status": "public",
-   "price_note": "(verified 2026-10-16 on apps.shopify.com/ava-ai and avasales.ai) Three paid tiers, no free plan, each with a 7-day trial. Support is $29 a month and includes 100 call minutes, then $0.10 a minute; Recover is $99 a month with 400 minutes and $0.08 over; Scale is $499 a month with 1,500 minutes and $0.07 over. The headline price is really a minutes bucket: a store with real call volume pays the overage, so cost tracks conversation length, not seats. Estimate your monthly call minutes before you compare — at heavy volume the effective bill can sit well above the tier price.",
+   "price_note": "(re-verified 2026-12-20 on apps.shopify.com/ava-ai; first read on avasales.ai and the listing in August 2026) Three paid tiers, no free plan, each with a 7-day trial. Support is $29 a month and includes 100 call minutes, then $0.10 a minute; Recover is $99 a month with 400 minutes and $0.08 over; Scale is $499 a month with 1,500 minutes and $0.07 over, and the listing adds up to 5 AI agents and 20 phone numbers on that tier. The headline price is really a minutes bucket: a store with real call volume pays the overage, so cost tracks conversation length, not seats. Estimate your monthly call minutes before you compare — at heavy volume the effective bill can sit well above the tier price.",
    "flags": [
     {
      "flag": "usage_metered",
@@ -145,12 +145,12 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-16"
+     "verified_at": "2026-12-20"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-16",
-   "first_observed_at": "2026-10-16"
+   "price_verified_at": "2026-12-20",
+   "first_observed_at": "2026-12-20"
   },
   {
    "name": "bOnline",
@@ -1247,20 +1247,20 @@
    "entry_price": "$239",
    "entry_price_terms": "per license a month billed monthly or $199 billed annually",
    "pricing_status": "public",
-   "price_note": "(re-verified 2026-10-15 on readymode.com/demo/pricing-readymode/, the page titled 'Readymode Pricing and Flexible Plans'; first read at $239/$299 on 2026-08-17, after the vendor announced a price change effective 1 Aug 2026) Two published plans, priced per license per month, with a Monthly/Annual toggle: Starter $239 billed monthly or $199 billed annually, for 1+ licenses, and iQ $299 billed monthly or $249 billed annually, which the page calls ideal for 5+ licenses. The page labels the annual price '20% OFF' and says 'Save 20% when you sign up for an annual plan'; our arithmetic gives 16.7% ($199 is $40 below $239, $249 is $50 below $299; a 20% cut would be $191.20 and $239.20). Both plans have a one-license minimum. Both waive the set-up fee and the phone-number (DID) activation fee, both give free outbound minutes subject to a fair-use policy, and both charge inbound at $0.02/min. Starter includes up to 30 DIDs per license; iQ includes up to 75 and adds caller-ID reputation monitoring, assisted remediation, call cadencing, Autopilot and unlimited integrations, none of which Starter has. Implementation and training are included from 3 licenses. One complimentary Admin license comes with every plan, and the page is explicit that it is not an agent license — no floor plan, no web phone. Voicemail Drop is available only to those who qualify and costs extra per drop. Before 1 August 2026 $199 and $249 were the only published prices; since our 15 October reading the same two amounts are the annual rates. The ~$200 admin fee for sharing a license is not on the pricing page. On 7 October 2026 the short address readymode.com/pricing redirected to an old page titled 'TEST PAGE'; read from the Netherlands in a browser the price table did not render, so we read the served page.",
+   "price_note": "(re-verified 2026-12-20 on readymode.com/demo/pricing-readymode/, the page titled 'Readymode Pricing and Flexible Plans'; first read at $239/$299 on 2026-08-17, after the vendor announced a price change effective 1 Aug 2026) Two published plans, priced per license per month, with a Monthly/Annual toggle: Starter $239 billed monthly or $199 billed annually, for 1+ licenses, and iQ $299 billed monthly or $249 billed annually, which the page calls ideal for 5+ licenses. The page labels the annual price '20% OFF' and says 'Save 20% when you sign up for an annual plan'; our arithmetic gives 16.7% ($199 is $40 below $239, $249 is $50 below $299; a 20% cut would be $191.20 and $239.20). Both plans have a one-license minimum. Both waive the set-up fee and the phone-number (DID) activation fee, both give free outbound minutes subject to a fair-use policy, and both charge inbound at $0.02/min. Starter includes up to 30 DIDs per license; iQ includes up to 75 and adds caller-ID reputation monitoring, assisted remediation, call cadencing, Autopilot and unlimited integrations, none of which Starter has. Implementation and training are included from 3 licenses. One complimentary Admin license comes with every plan, and the page is explicit that it is not an agent license — no floor plan, no web phone. Voicemail Drop is available only to those who qualify and costs extra per drop. Before 1 August 2026 $199 and $249 were the only published prices; since our 15 October reading the same two amounts are the annual rates. The ~$200 admin fee for sharing a license is not on the pricing page. On 7 October 2026 the short address readymode.com/pricing redirected to an old page titled 'TEST PAGE'; read from the Netherlands in a browser the price table did not render, so we read the served page. On 20 December 2026 readymode.com/pricing redirected to the pricing page itself, and the amounts were unchanged. The served page still carries an older card block that labels $199 and $249 'billed monthly'; the Monthly/Annual toggle below it shows $239 and $299 billed monthly and $199 and $249 billed annually, and we follow the toggle.",
    "flags": [
     {
      "flag": "per_seat",
-     "evidence": "(re-verified 2026-10-15 on readymode.com/demo/pricing-readymode/, the page titled 'Readymode Pricing and Flexible Plans'; first read at $239/$299 on 2026-08-17, after the vendor announced a price change effective 1 Aug 2026) Two published plans, priced per license per month, with a Monthly/Annual toggle: Starter $239 billed monthly or $199 billed annually, for 1+ licenses, and iQ $299 billed monthly or $249 billed annually, which the page calls ideal for 5+ licenses.",
-     "evidence_excerpt": "(re-verified 2026-10-15 on readymode.com/demo/pricing-readymode/, the page titled 'Readymode Pricing and Flexible Plans'; first read at $239/$299 on 2026-08-17, after the vendor announced a price cha…",
+     "evidence": "(re-verified 2026-12-20 on readymode.com/demo/pricing-readymode/, the page titled 'Readymode Pricing and Flexible Plans'; first read at $239/$299 on 2026-08-17, after the vendor announced a price change effective 1 Aug 2026) Two published plans, priced per license per month, with a Monthly/Annual toggle: Starter $239 billed monthly or $199 billed annually, for 1+ licenses, and iQ $299 billed monthly or $249 billed annually, which the page calls ideal for 5+ licenses.",
+     "evidence_excerpt": "(re-verified 2026-12-20 on readymode.com/demo/pricing-readymode/, the page titled 'Readymode Pricing and Flexible Plans'; first read at $239/$299 on 2026-08-17, after the vendor announced a price cha…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-15"
+     "verified_at": "2026-12-20"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-15",
-   "first_observed_at": "2026-10-15"
+   "price_verified_at": "2026-12-20",
+   "first_observed_at": "2026-12-20"
   },
   {
    "name": "Remote CoWorker",

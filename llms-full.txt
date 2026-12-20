@@ -202,7 +202,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://zerotouchsupport.com/readymode-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Readymode: Starter $239 billed monthly or $199 billed annually, for 1+ licenses. The per-seat price is premium, and the model rewards scale.
-- Price: (re-verified 2026-10-15 on readymode.com/demo/pricing-readymode/, the page titled 'Readymode Pricing and Flexible Plans'; first read at $239/$299 on 2026-08-17, after the vendor announced a price change effective 1 Aug 2026) Two published plans, priced per license per month, with a Monthly/Annual toggle: Starter $239 billed monthly or $199 billed annually, for 1+ licenses, and iQ $299 billed monthly or $249…
+- Price: (re-verified 2026-12-20 on readymode.com/demo/pricing-readymode/, the page titled 'Readymode Pricing and Flexible Plans'; first read at $239/$299 on 2026-08-17, after the vendor announced a price change effective 1 Aug 2026) Two published plans, priced per license per month, with a Monthly/Annual toggle: Starter $239 billed monthly or $199 billed annually, for 1+ licenses, and iQ $299 billed monthly or $249…
 
 ## Remote CoWorker
 - Review: https://zerotouchsupport.com/remote-coworker-review.html
