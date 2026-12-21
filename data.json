@@ -5465,5 +5465,13 @@
   "desc": "Shopify popup app that shows an offer when a visitor goes to leave, on a timer or both, with a visual editor, A/B testing and a dashboard of views, clicks, orders and revenue.",
   "link": "https://aibuildermarketplace.com/b2b/easy-popups-on-exit-intent-review/",
   "platform": "shopify"
+ },
+ {
+  "name": "Upload-Lift",
+  "category": "E-commerce",
+  "domain": "cloudlift.app",
+  "desc": "Shopify app that lets customers upload images and files on product pages, with the file link added to the cart line and an uploads list in the app admin.",
+  "link": "https://aibuildermarketplace.com/b2b/upload-lift-review/",
+  "platform": "shopify"
  }
 ]
