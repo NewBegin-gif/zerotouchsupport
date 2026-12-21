@@ -14,7 +14,7 @@
   ],
   "price": "$3.99",
   "price_note": "Individual · per month, regular rate billed annually",
-  "verified": "2026-12-14",
+  "verified": "2026-12-21",
   "catch": "It's the polished, category-leading pick, and it's priced like it: free and cheaper managers exist, so you're paying for the UX, integrations and business controls, not raw functionality.",
   "best": "Teams that want the most polished, secure password manager with solid admin controls and integrations."
  },
@@ -204,7 +204,7 @@
   ],
   "price": "$30",
   "price_note": "Essentials, per licence · per licence per month on annual billing, minimum 3 licences",
-  "verified": "2026-12-14",
+  "verified": "2026-12-21",
   "catch": "Two structural catches: the 3-seat minimum makes the real starting price triple the sticker, and the annual-vs-monthly gap is steep (Professional: $50 vs $70).",
   "best": "Sales and support teams (3+ seats) that want a polished cloud phone system embedded in their CRM/helpdesk, with call routing, analytics and 250+ integrations."
  },
@@ -785,7 +785,7 @@
   ],
   "price": "$14.50",
   "price_note": "Pro · per month billed annually",
-  "verified": "2026-12-14",
+  "verified": "2026-12-21",
   "catch": "The smart-template engine is the feature and the fence: decks look polished with zero design skill precisely because the system constrains you, so pixel-perfect custom layouts and heavy brand exceptions fight the tool.",
   "best": "Founders, sales and small teams that want consistently good-looking decks fast, where design consistency matters more than pixel-level control.",
   "pw": "price up Sep 2026",
@@ -4369,7 +4369,7 @@
   ],
   "price": "$8",
   "price_note": "from · per member a month, billed annually ($10 billed monthly)",
-  "verified": "2026-12-14",
+  "verified": "2026-12-21",
   "catch": "Per-member pricing charges for every member added to the workspace, so an org-wide rollout multiplies at full headcount, and the free plan's cap of 3 editable boards is workspace-wide, not per person.",
   "best": "Teams that think visually: brainstorms, flowcharts, retros, workshops and planning on an infinite shared canvas with strong templates and facilitation tools."
  },
@@ -6054,7 +6054,7 @@
   ],
   "price": "€28",
   "price_note": "Lite · billed monthly",
-  "verified": "2026-12-14",
+  "verified": "2026-12-21",
   "catch": "The pricing has layers: a per-label fee on top of the subscription, plus carrier surcharges that can land on invoices weeks later.",
   "best": "European e-commerce stores that want easy multi-carrier shipping (DHL, PostNL, Colissimo, GLS, DPD), branded tracking and a returns portal live in under 30 minutes."
  },
