@@ -493,7 +493,7 @@
    ]
   ],
   "price": "$49",
-  "price_note": "from · per seat/mo billed annually ($65 monthly on our 1 Oct 2026 reading)",
+  "price_note": "from · per seat per month billed annually ($65 month to month, last read 1 October 2026)",
   "verified": "2026-12-17",
   "catch": "The credit and export caps are the catch: real usage on enrichment and dialing often runs well above the sticker, and data accuracy is hit-or-miss, so verify before you outreach at scale.",
   "best": "Sales teams that want prospecting data, enrichment and sequencing in one affordable platform."
@@ -1535,9 +1535,9 @@
     "addons_extra"
    ]
   ],
-  "price": "$32",
-  "price_note": "from · per month",
-  "verified": "2026-12-03",
+  "price": "€24",
+  "price_note": "Pro · per month, annual",
+  "verified": "2026-12-21",
   "catch": "The four tiers sell two different products, and only one of them is self-serve.",
   "best": "Revenue teams that want every call captured: by default with no notetaker bot in the meeting, though a customisable bot is there for teams that prefer one."
  },
@@ -1796,7 +1796,7 @@
    ]
   ],
   "price_state": "quote-only",
-  "verified": "2026-10-19",
+  "verified": "2026-12-20",
   "catch": "No price, no credit allowance, and a five-seat minimum on both named plans.",
   "best": "Outbound sales teams in Europe who need mobile numbers that are actually verified and care about GDPR provenance: that is the specific thing this is better at."
  },
@@ -2203,7 +2203,7 @@
     "usage_metered"
    ]
   ],
-  "verified": "2026-10-19",
+  "verified": "2026-12-20",
   "catch": "All four services bill per event: a fifth of each recovery, $17 to $27.50 an alert, five cents an order twice over, so the cost scales with exactly the thing you are trying to reduce.",
   "best": "Shopify stores with a chargeback problem big enough to cost real money and nobody in-house to fight disputes."
  },
@@ -2660,7 +2660,7 @@
   ],
   "price": "$2,000",
   "price_note": "from · per month)",
-  "verified": "2026-10-15",
+  "verified": "2026-12-21",
   "catch": "Since October 2026 no tier shows a price: Premier, Enterprise and Unlimited all go through a demo, and the last published paid plan was $2,000 a month.",
   "best": "B2B software teams (especially HubSpot-first) that want a live AI sales agent to qualify website visitors, hold buying conversations and route leads to reps.",
   "pw": "rates withdrawn Oct 2026",
@@ -7906,7 +7906,7 @@
  "Wing Assistant": {
   "price": "$699",
   "price_note": "General Virtual… · per month as published",
-  "verified": "2026-12-01",
+  "verified": "2026-12-21",
   "catch": "You're renting a person, not automating a task: a good VA is real leverage, but only if you already have documented, delegatable work.",
   "best": "Founders drowning in delegatable admin who have processes to hand off and want a managed VA without recruiting one themselves."
  },
@@ -8262,7 +8262,7 @@
  "Kumo": {
   "price": "$15",
   "price_note": "B2B · per month with unlimited pricing rules",
-  "verified": "2026-10-19",
+  "verified": "2026-12-21",
   "catch": "Five stars over nine reviews is not a track record, and the age makes that worse rather than better.",
   "best": "Shopify merchants on a standard plan who need wholesale prices for named customer groups, with CSV price lists and a registration form that someone approves."
  },
@@ -8852,7 +8852,7 @@
  "Create": {
   "price": "€9.99",
   "price_note": "Portfolio · per month billed monthly, excluding VAT, 10 pages and no shop",
-  "verified": "2026-10-27",
+  "verified": "2026-12-20",
   "catch": "Professional's shop stops at 250 products and leaves out digital downloads, basket recovery and Google Shopping; those start on Business at twice the price.",
   "coupon": {
    "code": "AIBUILDER10",
@@ -9881,7 +9881,7 @@
   ],
   "price": "$49",
   "price_note": "Starter · billed monthly",
-  "verified": "2026-12-03",
+  "verified": "2026-12-21",
   "catch": "Payments non-refundable; card required for the trial; requests expire monthly.",
   "best": "Local businesses that want to send review requests by SMS and email, watch their Google reviews and answer them from one dashboard."
  },
@@ -9895,7 +9895,7 @@
   ],
   "price": "$99.99",
   "price_note": "Home & Student · one-time purchase of the download as shown on the US English product…",
-  "verified": "2026-10-22",
+  "verified": "2026-12-20",
   "catch": "Windows only; price moves with promotions; guarantee only for direct purchases.",
   "best": "Windows users and organisations that already work with WordPerfect documents or Reveal Codes."
  },
@@ -10102,14 +10102,14 @@
   "best": "Recruitment and staffing agencies that want an applicant tracking system and a client CRM in one place, with a Chrome sourcing extension, a hiring manager portal and."
  },
  "Froonze": {
-  "verified": "2026-10-25",
+  "verified": "2026-12-20",
   "catch": "Each plugin is billed separately by order volume, and the 14-day trial is spent once for the whole app.",
   "best": "Shopify stores that want loyalty points, VIP tiers, referrals and a wishlist with restock and price-drop alerts from one vendor, paying only for the modules they use."
  },
  "Visibility Mesh": {
   "price": "$29",
   "price_note": "Starter · per month, Shopify app billed every 30 days in USD",
-  "verified": "2026-10-25",
+  "verified": "2026-12-20",
   "catch": "Only the $179 Growth plan applies fixes for you, and the vendor promises no rankings or traffic.",
   "best": "Shopify store owners who want a concrete list of what to change so AI assistants and search engines can read their products, collections and pages.",
   "pw": "price up Nov 2026",
@@ -10132,7 +10132,7 @@
  "Design.com": {
   "price": "$25",
   "price_note": "Starter (Logo Pack) · per month, the purchasing FAQ's 'typically' figure, not a checkout quote: Starter…",
-  "verified": "2026-10-26",
+  "verified": "2026-12-20",
   "catch": "One logo per subscription; real price shown only at checkout.",
   "best": "Founders and small businesses that want one logo plus matching business cards, social graphics and a simple website from the same template library."
  },
@@ -10166,17 +10166,12 @@
     "🧩",
     "Add-ons extra",
     "addons_extra"
-   ],
-   [
-    "📅",
-    "Annual commit",
-    "annual_lock"
    ]
   ],
-  "price": "$499",
-  "price_note": "Basic · flat price for a workspace of up to 5 seats with 35,000 credits a month",
-  "verified": "2026-10-26",
-  "catch": "From $499 a month; a full event unlock costs 5,000 credits.",
+  "price": "$4,990",
+  "price_note": "Basic · yearly billing only",
+  "verified": "2026-12-20",
+  "catch": "From $4,990 a year; a full event unlock costs 5,000 credits.",
   "best": "B2B sales and marketing teams that exhibit at or prospect around trade shows and want exhibitor and attendee lists per event."
  },
  "Yaps": {
@@ -10189,7 +10184,7 @@
   ],
   "price": "$144",
   "price_note": "Yaps Pro · per year, annual billing, shown as $12 a month, for the desktop apps",
-  "verified": "2026-10-26",
+  "verified": "2026-12-20",
   "catch": "Desktop trial converts automatically; Windows still in beta.",
   "best": "Writers, students and professionals who dictate or transcribe every day and want the speech processing on their own computer, across Windows, macOS and Linux."
  },
@@ -10208,7 +10203,7 @@
   ],
   "price": "€219",
   "price_note": "Premium 500 GB Lifetime · one-time payment for 500 GB, read from a Netherlands connection…",
-  "verified": "2026-10-26",
+  "verified": "2026-12-20",
   "catch": "Client-side encryption costs extra; refunds can be refused on discounts.",
   "best": "Individuals and families who want a large amount of cloud storage for years and would rather pay once than keep a subscription running."
  },
@@ -12367,5 +12362,26 @@
   "verified": "2026-12-19",
   "catch": "Cloud ERP from Germany for small trade and production firms, from €99 a month; we tested the quote step only, in a German demo.",
   "best": "Small trading and production firms in Germany, Austria and Switzerland that want ERP."
+ },
+ "langify": {
+  "flags": [
+   [
+    "🆓",
+    "Free tier",
+    "free_tier"
+   ]
+  ],
+  "price": "$17.50",
+  "price_note": "Basic (lowest paid plan) · per month, per 30 days on the Shopify App Store listing, read 21 December 2026",
+  "verified": "2026-12-21",
+  "catch": "Shopify translation app that has been in the App Store since 2014; the free plan translates by hand in up to 5 languages, and the paid plans start at $17.50.",
+  "best": "Shopify merchants who want a second language on their store and are happy to translate by hand on the free plan."
+ },
+ "Easy Popups on Exit Intent": {
+  "price": "$9.99",
+  "price_note": "Premium Monthly · per month on the Shopify App Store listing, read 21 December 2026",
+  "verified": "2026-12-21",
+  "catch": "Shopify exit intent popup app from $9.99 a month with a 7 day trial; live in about three minutes in our test, but the discount code is not created for you.",
+  "best": "Small Shopify stores that want an exit offer popup live in minutes at one flat price, and will create the discount code in Shopify themselves."
  }
 }
