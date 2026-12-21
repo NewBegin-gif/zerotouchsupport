@@ -2214,7 +2214,7 @@
   "name": "Pumper Bundles",
   "category": "Growth & Revenue",
   "domain": "pumper.run",
-  "desc": "Shopify bundle app by Profit Pumper: unlimited product bundles, quantity breaks, volume and cart discounts, BOGO and free-gift offers, with cart drawer and page builder integrations. The plans are a revenue ceiling rather than a feature ladder: all four carry identical features.",
+  "desc": "Shopify bundle app by Profit Pumper: unlimited product bundles, quantity breaks, volume and cart discounts, BOGO and free-gift offers, with cart drawer and page builder integrations. The paid plans differ mainly by a revenue ceiling; in our 17 November 2026 test the Free plan, capped at a lifetime bundle-revenue limit, left out Buy X Get Y, Mix and Match, upsells and free shipping.",
   "link": "https://aibuildermarketplace.com/b2b/pumper-bundles-review/",
   "platform": "shopify"
  },
@@ -5417,15 +5417,15 @@
   "name": "Insider Club",
   "category": "E-commerce",
   "domain": "insider-club.app",
-  "desc": "Shopify app that puts a customer forum on a page of your own store, with categories, moderation tools and a login through the store account on the free plan, and polls, roles and staff moderators from Growth at $19.99 a month.",
-  "link": "https://insider-club.app/",
+  "desc": "Shopify app that puts a customer forum on a page of your own store, with categories, moderation tools and a login through the store account on the free plan, and polls, roles and staff moderators from the paid Growth tier.",
+  "link": "https://aibuildermarketplace.com/b2b/insider-club-review/",
   "platform": "shopify"
  },
  {
   "name": "Ecto - Persistent Cart Sync",
   "category": "E-commerce",
   "domain": "ecto-cart.com",
-  "desc": "Shopify app that keeps a signed in customer's cart on every device for 90 days, with open carts, cart history, B2B draft orders and an API, from $15 a month.",
+  "desc": "Shopify app that keeps a signed in customer's cart on every device for 90 days, with open carts, cart history, B2B draft orders and an API on paid tiers.",
   "link": "https://aibuildermarketplace.com/b2b/ecto-persistent-cart-sync-review/",
   "platform": "shopify"
  },
@@ -5448,6 +5448,22 @@
   "category": "Operations & Workflow",
   "domain": "myfactory.com",
   "desc": "Cloud ERP from Germany for small trade and production firms: finance, e invoicing, CRM, stock, production planning and a POS till as modules, with a 30 day free trial.",
-  "link": "https://officesoftwaremarketplace.com/myfactory-review.html"
+  "link": "https://aibuildermarketplace.com/b2b/myfactory-review/"
+ },
+ {
+  "name": "langify",
+  "category": "E-commerce",
+  "domain": "langify-app.com",
+  "desc": "Shopify translation app: translate products, pages and theme text by hand for free in up to 5 languages, with machine and bulk translation on paid plans.",
+  "link": "https://aibuildermarketplace.com/b2b/langify-review/",
+  "platform": "shopify"
+ },
+ {
+  "name": "Easy Popups on Exit Intent",
+  "category": "E-commerce",
+  "domain": "apps.qodebites.com",
+  "desc": "Shopify popup app that shows an offer when a visitor goes to leave, on a timer or both, with a visual editor, A/B testing and a dashboard of views, clicks, orders and revenue.",
+  "link": "https://aibuildermarketplace.com/b2b/easy-popups-on-exit-intent-review/",
+  "platform": "shopify"
  }
 ]
