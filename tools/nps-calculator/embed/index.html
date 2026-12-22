@@ -183,11 +183,24 @@ body{padding:6px 10px}.wrap{padding:0;max-width:none}</style></head><body><div c
 <div><label for="np-p">Promoters (9–10)</label><input type="number" id="np-p" value="60" min="0" step="1"></div>
 <div><label for="np-a">Passives (7–8)</label><input type="number" id="np-a" value="25" min="0" step="1"></div>
 <div><label for="np-d">Detractors (0–6)</label><input type="number" id="np-d" value="15" min="0" step="1"></div></div>
-<div id="np-out" aria-live="polite" style="margin-top:16px"></div></div></div><p style="margin:10px 0 4px;font-size:.78rem;text-align:right"><a href="https://zerotouchsupport.com/tools/nps-calculator/?utm_source=embed&utm_medium=widget" target="_blank" rel="nofollow noopener" style="color:#8b93a7;text-decoration:none">&#9889; NPS Calculator &mdash; free tool by <span style="color:#60a5fa">ZeroTouch Support</span></a></p></div><script>function veldPoort(outId,ids,wis){
+<div id="np-out" aria-live="polite" style="margin-top:16px"></div></div></div><p style="margin:10px 0 4px;font-size:.78rem;text-align:right"><a href="https://zerotouchsupport.com/tools/nps-calculator/?utm_source=embed&utm_medium=widget" target="_blank" rel="nofollow noopener" style="color:#8b93a7;text-decoration:none">&#9889; NPS Calculator &mdash; free tool by <span style="color:#60a5fa">ZeroTouch Support</span></a></p></div><script>
+function leesGetal(r){var s=String(r).replace(/\s/g,'');if(s==='')return '';
+if(/^-?(\d+(\.\d*)?|\.\d+)$/.test(s))return s;
+var m=s.match(/^(-?)(\d*),(\d*)$/);
+if(m&&(m[2]||m[3])&&(m[3].length!==3||m[2]===''||m[2]==='0'||m[2].length>3))return m[1]+(m[2]||'0')+(m[3]?'.'+m[3]:'');
+return s;}
+(function(){var d=Object.getOwnPropertyDescriptor(HTMLInputElement.prototype,'value');
+[].forEach.call(document.querySelectorAll('input[type=number]'),function(e){if(e.readOnly)return;
+var mn=e.getAttribute('min'),heel=e.getAttribute('step')==='1';e.type='text';e.setAttribute('autocomplete','off');
+e.inputMode=(mn!==null&&Number(mn)>=0)?(heel?'numeric':'decimal'):'text';
+Object.defineProperty(e,'value',{configurable:true,get:function(){var u=leesGetal(d.get.call(this));return isFinite(Number(u))?u:'';},set:function(v){d.set.call(this,v);}});
+Object.defineProperty(e,'ongeldig',{get:function(){return !isFinite(Number(leesGetal(d.get.call(this))));}});});})();
+</script><script>function veldPoort(outId,ids,wis){
 var o=document.getElementById(outId),fout=[],leeg=[],w={};
 ids.forEach(function(id){var e=document.getElementById(id);if(!e)return;
 var lb=document.querySelector('label[for="'+id+'"]')||(e.previousElementSibling&&e.previousElementSibling.tagName==='LABEL'?e.previousElementSibling:null);
 var naam=(lb?lb.textContent:(e.getAttribute('aria-label')||id)).replace(/\s*\([^)]*\)\s*$/,'').trim();
+if(e.ongeldig){fout.push(naam+' must be a number without thousands separators.');return;}
 if(e.validity&&e.validity.badInput){fout.push(naam+' must be a number.');return;}
 var raw=String(e.value).trim();if(raw===''){if(!e.hasAttribute('data-optional'))leeg.push(naam);return;}
 var n=Number(raw),mn=e.getAttribute('min'),mx=e.getAttribute('max');
