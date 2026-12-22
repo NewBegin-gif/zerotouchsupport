@@ -318,6 +318,7 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
     try{history.replaceState(null,'',p.length?'#'+p.join('&'):location.pathname+location.search);}catch(e){}
   }
   function apply(){
+    if(!search||!status||!reset||!empty)return;
     var shown=0;
     cards.forEach(function(c){var ok=past(c,st.g);c.hidden=!ok;if(ok)shown++;});
     secs.forEach(function(s){var n=s.querySelectorAll('.deal-card:not([hidden])').length;s.hidden=!n;var k=s.querySelector('.sec-n');if(k)k.textContent=n;});
@@ -334,8 +335,8 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
     d.addEventListener('toggle',function(){if(d.open)meet('deal_terms_open',{tool:d.closest('.deal-card').querySelector('.dc-name').textContent});});
   });
   if(sel)sel.addEventListener('change',function(){st.cat=sel.value;apply();meet('deal_filter',{filter_category:st.cat||'all'});});
-  search.addEventListener('input',function(){st.q=search.value.trim().toLowerCase();apply();});
-  reset.addEventListener('click',function(){st.q='';st.cat='';search.value='';if(sel)sel.value='';zet('');apply();search.focus();});
+  if(search)search.addEventListener('input',function(){st.q=search.value.trim().toLowerCase();apply();});
+  if(reset)reset.addEventListener('click',function(){st.q='';st.cat='';search.value='';if(sel)sel.value='';zet('');apply();search.focus();});
   document.querySelectorAll('.dc-copy').forEach(function(b){
     b.addEventListener('click',function(){
       var code=b.getAttribute('data-code'),oud=b.textContent;
@@ -350,7 +351,7 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
   if(h.indexOf('=')>-1){h.split('&').forEach(function(kv){var p=kv.split('='),v=decodeURIComponent(p[1]||'');
     if(p[0]==='type'&&btns.some(function(b){return b.getAttribute('data-type')===v;}))zet(v);
     if(p[0]==='cat'&&sel&&[].some.call(sel.options,function(o){return o.value===v;})){st.cat=v;sel.value=v;}
-    if(p[0]==='q'){st.q=v.toLowerCase();search.value=v;}});}
+    if(p[0]==='q'&&search){st.q=v.toLowerCase();search.value=v;}});}
   apply();
 })();
 </script>
