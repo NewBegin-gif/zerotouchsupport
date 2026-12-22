@@ -2976,7 +2976,7 @@
   ],
   "price": "$19",
   "price_note": "from · per agent a month, billed annually ($29 billed monthly)",
-  "verified": "2026-12-16",
+  "verified": "2026-12-22",
   "catch": "The ITSM features most IT teams buy for (change/problem management, deeper analytics) live at Pro, and so does Freddy AI Copilot, a $29-an-agent add-on.",
   "best": "IT teams that want proper ITSM (incidents, assets, changes, service catalog) running in weeks, without enterprise-suite implementation pain."
  },
@@ -3269,7 +3269,7 @@
   ],
   "price": "$49.99",
   "price_note": "Essentials · billed monthly; $45 is the yearly rate",
-  "verified": "2026-12-16",
+  "verified": "2026-12-22",
   "catch": "Two honest limits: it's pricier than alternatives with thin mid-tier options, and several users report slow customer service (sometimes a week or more to reply).",
   "coupon": {
    "code": "READYTOGROW",
@@ -3287,7 +3287,7 @@
   ],
   "price": "$139",
   "price_note": "from · a month, billed annually ($159 billed monthly)",
-  "verified": "2026-12-16",
+  "verified": "2026-12-22",
   "catch": "Mind the fine print between tiers: the entry plan does not include your annual tax filing (a $750 add-on on Lite), month-to-month billing costs $20 to $50 a month more than the annual rate, and messy back-months cost extra as catch-up fees.",
   "best": "Therapists and health-and-wellness practice owners (SLPs, dieticians, chiropractors, audiologists, coaches, massage and physical therapists) who want books."
  },
@@ -3469,7 +3469,7 @@
   ],
   "price": "€9",
   "price_note": "Starter… · per month billed yearly for 3 profiles, 1 user and 30 posts a month",
-  "verified": "2026-12-16",
+  "verified": "2026-12-22",
   "catch": "Its depth is strongest on Instagram and the core networks; if your priority platform sits outside its best-supported set, coverage thins.",
   "best": "Agencies and brands that want deep social analytics, reporting and competitor benchmarking alongside scheduling, especially Instagram-first teams."
  },
@@ -3745,9 +3745,9 @@
     "annual_lock"
    ]
   ],
-  "price": "$320",
+  "price": "$299",
   "price_note": "the whole platform · billed monthly for 2 users and 1,500 contacts",
-  "verified": "2026-12-16",
+  "verified": "2026-12-22",
   "catch": "Cost is the big one (56% of reviewers flag it), the interface feels dated, and there's a real 2–4 week learning curve on the automation builder.",
   "best": "Service-based small businesses, coaches and solopreneurs who want CRM, email, payments and automation in one tool, and will invest the time to learn it."
  },
@@ -4022,7 +4022,7 @@
   ],
   "price": "$79",
   "price_note": "Discover · per month billed annually",
-  "verified": "2026-12-16",
+  "verified": "2026-12-22",
   "catch": "The price is set by how many companies Leadfeeder identifies a month: €79 covers up to 50 on Discover billed annually, and 501-1,000 companies cost €309 (€441 month to month).",
   "best": "B2B teams with real website traffic and a sales team that will actually work the list: the free tier is enough to find out whether your traffic contains anyone worth calling.",
   "pw": "price up Aug 2026",
@@ -5081,7 +5081,7 @@
   ],
   "price": "€14",
   "price_note": "Lite, per seat · per seat a month billed annually, one payment of EUR 168 per seat…",
-  "verified": "2026-12-16",
+  "verified": "2026-12-22",
   "catch": "Pipedrive manages what happens after a lead enters your pipeline: it doesn't do outbound prospecting or marketing, so you'll pair it with a separate tool for that.",
   "best": "Sales teams that want a simple, visual pipeline they can use on day one, with a separate marketing tool already in place."
  },
@@ -5298,7 +5298,7 @@
   ],
   "price": "$3.99",
   "price_note": "Mail Plus · Per month billed yearly at $47.88 for the first year and each renewal…",
-  "verified": "2026-12-16",
+  "verified": "2026-12-22",
   "catch": "Storage is the axis, and the jump from Drive Plus to Unlimited is not really about storage at all: you go from 200 GB to 500 GB, but you also start paying for Mail, Calendar, Pass and VPN whether or not you wanted them.",
   "best": "Teams and individuals for whom encryption is an actual requirement rather than a preference: handling client material, legal or medical files."
  },
@@ -5642,7 +5642,7 @@
   ],
   "price": "$199",
   "price_note": "EOR Select, per employee · Starting monthly service fee per employee",
-  "verified": "2026-12-16",
+  "verified": "2026-12-22",
   "catch": "Every rate is a 'from' price with no country-level figure, and recruitment fees charged as a share of salary can dwarf the subscription.",
   "best": "Small and mid-size teams hiring a handful of people abroad, above all in the countries and salary ranges that EOR Select covers. Read on 12 November 2026.",
   "pw": "plans rebuilt Nov 2026",
@@ -5684,7 +5684,7 @@
   ],
   "price": "$49",
   "price_note": "Email Volume… · per user per month billed annually, by active contacts",
-  "verified": "2026-12-16",
+  "verified": "2026-12-22",
   "catch": "The $89 is the Multichannel track on annual billing, and it does include LinkedIn, calls, SMS and WhatsApp: $99 month to month.",
   "coupon": {
    "code": "MERRY30",
@@ -11513,7 +11513,7 @@
   ],
   "price": "€8",
   "price_note": "Basic · per month, Basic billed yearly, before tax, as the page showed it from a European…",
-  "verified": "2026-11-18",
+  "verified": "2026-12-22",
   "catch": "PDF editing and e-signing; the free plan has 3 uses a month.",
   "best": "Freelancers and small teams who fill in and sign their own PDFs in the browser, and who will pay for Pro once they send many documents for other people to sign."
  },
