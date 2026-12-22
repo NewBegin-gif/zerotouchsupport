@@ -2803,7 +2803,7 @@
   "desc": "No-code Shopify Functions generator (by Nextools): build and migrate custom discount, checkout, payment, shipping and validation logic from the Shopify Admin, with a migrator for deprecated Scripts and an AI generator that writes functions from a plain-language brief.",
   "link": "https://aibuildermarketplace.com/b2b/supaeasy-review/",
   "platform": "shopify",
-  "url": "https://aibuildermarketplace.com/b2b/supaeasy-review/"
+  "url": "https://apps.shopify.com/supaeasy"
  },
  {
   "name": "Superfiliate",
@@ -5473,5 +5473,19 @@
   "desc": "Shopify app that lets customers upload images and files on product pages, with the file link added to the cart line and an uploads list in the app admin.",
   "link": "https://aibuildermarketplace.com/b2b/upload-lift-review/",
   "platform": "shopify"
+ },
+ {
+  "name": "HProxy",
+  "category": "IT & Productivity",
+  "domain": "hproxy.com",
+  "desc": "Proxy provider that sells residential proxies, including a Residential Premium product.",
+  "link": "https://hproxy.com/"
+ },
+ {
+  "name": "Yoya",
+  "category": "Operations & Workflow",
+  "domain": "yoya.ai",
+  "desc": "AI meeting booking tool: guests book through a chat, each booking comes with a short brief, and it connects to Google Calendar with Meet.",
+  "link": "https://aibuildermarketplace.com/b2b/yoya-review/"
  }
 ]
