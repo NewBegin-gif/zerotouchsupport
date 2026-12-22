@@ -1609,7 +1609,7 @@
   ],
   "price": "$9",
   "price_note": "Core, per user · per month, billed yearly",
-  "verified": "2026-12-16",
+  "verified": "2026-12-22",
   "catch": "The everything-app breadth is also the downside: it's feature-dense with a real learning curve, and teams can drown in options.",
   "best": "Teams that want one highly customizable app for tasks, docs, goals and reporting and will invest in setting it up.",
   "pw": "plans rebuilt Nov 2026",
@@ -3616,7 +3616,7 @@
   ],
   "price": "$29",
   "price_note": "from · a month billed annually or $49 billed monthly, including one user",
-  "verified": "2026-12-15",
+  "verified": "2026-12-22",
   "catch": "Start includes 10,000 funnel visits and 300 leads collected through funnels in a month.",
   "best": "Marketers building interactive lead-gen (quizzes, calculators."
  },
@@ -3828,7 +3828,7 @@
   ],
   "price": "$39",
   "price_note": "Creator · billed monthly",
-  "verified": "2026-12-15",
+  "verified": "2026-12-22",
   "catch": "Three honest notes. Subscriber-based pricing counts everyone on your list: cold subscribers cost the same as fans, so prune before you price.",
   "best": "Creators, writers and coaches building an audience-first business who want email, landing pages, digital products and a creator network in one."
  },
@@ -5100,7 +5100,7 @@
   ],
   "price": "€87",
   "price_note": "Starter · per year on the yearly tab (list price EUR 145)",
-  "verified": "2026-12-15",
+  "verified": "2026-12-22",
   "catch": "The meter is credits per attempt, not per usable result, and buyer reviews centre on exactly that.",
   "best": "Solo founders and small teams that want a steady stream of product-marketing videos and posters generated from a product link, without filming anything."
  },
@@ -12442,5 +12442,19 @@
   "verified": "2026-12-22",
   "catch": "Shopify cart drawer builder with shipping bar, upsells and A/B tests; first 100 orders free, then from $99 a month.",
   "best": "Shopify stores that want a drag and drop cart drawer with a free shipping bar and upsells, and will try it free on the first 100 orders before paying."
+ },
+ "Fecto": {
+  "flags": [
+   [
+    "🆓",
+    "Free tier",
+    "free_tier"
+   ]
+  ],
+  "price": "$30",
+  "price_note": "Result band +20% · per site per month at the first band, read 22 December 2026",
+  "verified": "2026-12-22",
+  "catch": "Free AI readiness scan of your site in about ten seconds with no account; paid fixes only bill when Fecto's own count shows the result, up to $100 a month.",
+  "best": "Owners of small sites who want a free ten second AI readiness scan with no account, and who are open to paying only when a measured rise is reached."
  }
 }
