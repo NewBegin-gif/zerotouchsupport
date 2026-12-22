@@ -2411,7 +2411,7 @@
   ],
   "price": "$45",
   "price_note": "Essential, per agent · per agent per month billed annually ($55 billed monthly)",
-  "verified": "2026-12-16",
+  "verified": "2026-12-22",
   "catch": "The per-agent price is the entry ticket, but the AI Agent charges $0.99 for every automated resolution on top, a variable line that scales with your ticket volume.",
   "best": "E-commerce and marketplace sellers who want one unified inbox across Amazon, eBay.",
   "pw": "price up Nov 2026",
@@ -12456,5 +12456,12 @@
   "verified": "2026-12-22",
   "catch": "Free AI readiness scan of your site in about ten seconds with no account; paid fixes only bill when Fecto's own count shows the result, up to $100 a month.",
   "best": "Owners of small sites who want a free ten second AI readiness scan with no account, and who are open to paying only when a measured rise is reached."
+ },
+ "SellProof": {
+  "price": "€39",
+  "price_note": "Early access · per one-time, one time, VAT included, no subscription, on the vendor page read…",
+  "verified": "2026-12-22",
+  "catch": "Desktop app that checks Meta's Ad Library in 28 European markets and says PASS, UNSURE or FAIL for a product; EUR 39 one time.",
+  "best": "Sellers in Europe who test products with paid ads and want a quick yes or no from public Meta ad data before buying stock."
  }
 }
