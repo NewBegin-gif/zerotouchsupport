@@ -7191,9 +7191,9 @@
    ]
   ],
   "price": "$29",
-  "price_note": "from · a month, billed monthly",
+  "price_note": "from · Starter, human only, a month, billed monthly",
   "verified": "2026-11-20",
-  "catch": "The AI number on the homepage and the AI number on the pricing page do not agree, and the pricing page is the lower of the two.",
+  "catch": "Tidio's homepage advertised 67% resolution and its pricing table guaranteed 50% on Premium (both read 24 August 2026).",
   "best": "Support teams that want an AI agent and a help desk from one vendor and can size the shared conversation quota against their own volume, and Shopify.",
   "pw": "price held",
   "pw_soort": "held"
@@ -7252,7 +7252,7 @@
   "price": "$9",
   "price_note": "from · per user a month billed annually, or $12 monthly",
   "verified": "2026-12-19",
-  "catch": "Toggl's honesty problem is the good kind: the free tier is so capable that many teams never need to pay: the paid line is drawn exactly at 'do you bill clients' (budgets, rates, profitability).",
+  "catch": "We tested the new Toggl, which Toggl used to call Toggl Focus, not Toggl Track.",
   "best": "Freelancers, consultants and agencies that bill by the hour and want frictionless tracking with budgets, rates and profitability per project.",
   "pw": "plans rebuilt Oct 2026",
   "pw_soort": "restructure"
@@ -10641,6 +10641,10 @@
   "price_note": "Starter · Starter billed monthly, for one business or a few clients",
   "verified": "2026-12-03",
   "catch": "Usage and add-on fees come on top of the plan.",
+  "coupon": {
+   "code": "",
+   "label": "via our link: 50% off the first 3 months of the HighLevel Founder plan for…"
+  },
   "best": "Marketing agencies and consultants who manage several clients and want CRM, funnels, texting, email and automation in one white-label platform."
  },
  "Upwork": {
@@ -12347,8 +12351,8 @@
     "usage_metered"
    ]
   ],
-  "price": "$0.00",
-  "price_note": "Pay per call, cheapest… · per call, per call for Parallel /search in fast mode and mrscraper…",
+  "price": "$0.001",
+  "price_note": "Cheapest endpoints · per call, for Parallel /search in fast mode and mrscraper /scrape/extract…",
   "verified": "2026-12-19",
   "catch": "One balance and one key for thousands of agent tools, billed per call; $1 of free credit and no card to start.",
   "best": "Developers and AI builders whose agents need search, scraping and data from several providers, paid per call from one balance without a subscription."
@@ -12401,5 +12405,24 @@
   "verified": "2026-12-21",
   "catch": "Shopify app for customer file uploads on product pages; the free plan covers 50 uploads linked to orders, and the paid plans start at $9 a month.",
   "best": "Shopify stores that sell personalised products and want customers to upload a logo or photo on the product page, starting on the free plan."
+ },
+ "Yoya": {
+  "flags": [
+   [
+    "🪑",
+    "Per-seat pricing",
+    "per_seat"
+   ],
+   [
+    "🆓",
+    "Free tier",
+    "free_tier"
+   ]
+  ],
+  "price": "$12",
+  "price_note": "Pro (lowest paid plan) · per month on yoya.ai/pricing, read 22 December 2026",
+  "verified": "2026-12-22",
+  "catch": "AI meeting booking links with a guest chat and a brief for each booking; Free covers one link and 10 bookings a month, paid plans start at $12 a month.",
+  "best": "Freelancers and consultants who book calls with new leads and want a booking chat that gives them a short brief before the call, starting on the Free plan."
  }
 }
