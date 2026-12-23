@@ -1155,9 +1155,9 @@
    "category": "Communication & Voice",
    "domain": "usepylon.com",
    "review_url": "https://aibuildermarketplace.com/b2b/pylon-review/",
-   "from_price_usd_mo": 89.0,
+   "from_price_usd_mo": null,
    "entry_price": "$89",
-   "entry_price_terms": "Professional · per seat a month on an annual contract",
+   "entry_price_terms": "per seat a month on an annual contract (Professional); a minimum seat count applies",
    "pricing_status": "public",
    "price_note": "(re-read 2026-11-20 on usepylon.com/pricing, usepylon.com/pylon-facts and usepylon.com/llms.txt) Pylon publishes rates again. Professional is $89 per seat a month and Advanced $139 per seat a month, both on an annual contract; Enterprise is a custom quote. Pylon's facts page (updated 10 November 2026) says monthly billing is also available but prints no monthly rate, and says there is a minimum seat count for new customers without giving the number. Viewer seats appear in all three tiers. AI agents (Assist Agent, Support Agent, Slack Agent, Automations) run on credits instead of a per-seat AI add-on: you buy them pay as you go or as a yearly commitment, and committed packages start at 5,000 credits a year according to llms.txt. No credit price is published; sales estimates the volume, and the pricing page has a calculator that asks for tickets per month, the share you want automated and the share that needs deep investigation. Priced add-ons: Phone at $35 per seat a month, Account Intelligence at $10 per customer account a month, and SAML SSO + SCIM at $250 a month on Advanced (read 14 December 2026; included in Enterprise). Free trials exist but are set up through sales; there is no free plan. History: from 1 September to at least 11 October 2026 the pricing page was a demo booking form with no rates, and llms.txt returned a 404. Before that it listed Starter at about $59, Professional at about $89 and Enterprise at about $139 per seat, with a three-seat minimum on the first two and seven seats on Enterprise, plus AI agents from about $100 a month and an AI assistant at about $50 a seat. Starter is gone, $139 now buys Advanced instead of Enterprise, and Pylon's own facts page calls the $50 and $100 AI figures outdated.",
    "flags": [

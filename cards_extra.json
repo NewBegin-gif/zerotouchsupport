@@ -586,9 +586,9 @@
     "usage_metered"
    ]
   ],
-  "price": "$129",
-  "price_note": "from · a month billed annually for 5 seats and 6,000 monthly credits",
-  "verified": "2026-12-09",
+  "price": "$39",
+  "price_note": "from · a month billed annually for one seat and 4,000 monthly credits",
+  "verified": "2026-12-23",
   "catch": "Two honest notes. It's credit-metered: AI credits and brand-tracking slots cap what you can generate and monitor, so a heavy user burns through Core's allowance and steps up to Plus.",
   "best": "Performance marketers and creative teams that want competitor ad research and AI ad-creative generation for Meta and TikTok in one platform."
  },
@@ -3570,7 +3570,7 @@
   "price": "$49",
   "price_note": "Basic · per month for up to 100 products or variants, or $490 a year…",
   "verified": "2026-11-28",
-  "catch": "The ladder counts variants, not products, and that is where stores get caught.",
+  "catch": "The tiers are sold as “Products / Variants”, and the listing does not say which one it counts.",
   "best": "Shopify stores with hundreds to a few thousand variants that compete on price on Google Shopping and want competitor monitoring and repricing handled automatically.",
   "pw": "price down Oct 2026",
   "pw_soort": "decrease"
@@ -5490,8 +5490,8 @@
     "free_tier"
    ]
   ],
-  "price": "$19.95",
-  "price_note": "from · a month, or $8.33 a month billed annually ($99.95 a year)",
+  "price": "$8.33",
+  "price_note": "Premium · per month billed annually at $99.95 a year",
   "verified": "2026-12-02",
   "catch": "The free tier is deliberately narrow: 125 words per paraphrase and two of the modes.",
   "best": "Students, non-native writers and anyone who wants quick paraphrasing, grammar and summarizing help."
@@ -6676,7 +6676,7 @@
   ],
   "price": "$49",
   "price_note": "Pro, per user · per user per month billed annually ($59 billed monthly)",
-  "verified": "2026-12-17",
+  "verified": "2026-12-23",
   "catch": "The pitch, CRM living inside Gmail, is also the ceiling: everything happens in the inbox, which power users love and growing teams outgrow (reporting, permissions, cross-team process).",
   "best": "Solo founders and small Gmail-native teams whose pipeline lives in email threads and who want zero context-switching."
  },
@@ -6822,7 +6822,7 @@
   ],
   "price": "$56",
   "price_note": "Growth (100 responses) · per month, billed annually",
-  "verified": "2026-12-17",
+  "verified": "2026-12-23",
   "catch": "The plan is metered by response volume, not by surveys: a viral NPS month can push you a tier up, and the free plan's 30-day retention quietly deletes your history.",
   "best": "Product and CX teams running always-on feedback (NPS, CSAT and in-app surveys) piped into the CRM and analytics stack they already use."
  },
@@ -6862,7 +6862,7 @@
   ],
   "price": "$19",
   "price_note": "Starter · billed monthly",
-  "verified": "2026-12-17",
+  "verified": "2026-12-23",
   "catch": "The minute caps are tight: Starter's 1,250 credits a month is roughly 10 to 12 minutes of finished video, and the meter counts seconds.",
   "best": "Teams making talking-head training, explainer and onboarding videos without cameras, actors or editing.",
   "pw": "price down Nov 2026",
@@ -7356,7 +7356,7 @@
   ],
   "price": "€36",
   "price_note": "Professional, 1 user · billed monthly",
-  "verified": "2026-12-17",
+  "verified": "2026-12-23",
   "catch": "You pay the Swiss-E2EE premium (noticeably above mainstream clouds and above Proton Drive per GB) and the encryption trade-offs are inherent: no server-side content search, more deliberate sharing flows, and credential/recovery discipline is on you.",
   "best": "Businesses and professionals with confidentiality obligations (legal, health, finance) that need end-to-end-encrypted storage."
  },
@@ -7847,7 +7847,7 @@
   ],
   "price": "€99",
   "price_note": "Premium (75 viewers) · billed monthly",
-  "verified": "2026-12-17",
+  "verified": "2026-12-23",
   "catch": "The friendly €59 headline is the annual rate for 75 viewers, and the real cost lives in add-ons: localisation, the AI assistant, CRM integrations, RTMP and branding profiles are each €20-59 a month on top, and only a Premium subscription can buy them.",
   "best": "Marketing and sales teams running live and automated webinars in Europe who want a polished, GDPR-friendly platform with viewer-tier pricing."
  },
@@ -9197,10 +9197,10 @@
     "addons_extra"
    ]
   ],
-  "price": "$63.99",
-  "price_note": "Yearly Plan… · per year, Black Friday sale price, struck-through price US$129",
-  "verified": "2026-11-25",
-  "catch": "Black Friday sale prices; 50 AI uses and 3 eSign requests per paid plan.",
+  "price": "$79.99",
+  "price_note": "Yearly Plan… · per year, Christmas Sale price, struck-through price US$129",
+  "verified": "2026-12-23",
+  "catch": "Christmas Sale prices; 50 AI uses and 3 eSign requests per paid plan.",
   "best": "Individuals and small offices on Windows or Mac who want a full PDF editor with OCR, forms and conversion, and prefer a one-time licence over an Acrobat subscription."
  },
  "iubenda": {
@@ -10005,7 +10005,7 @@
    "code": "DAAN15",
    "label": "15% off FineVoice for AI Builder Marketplace readers"
   },
-  "best": "Solo creators, educators and small teams who want text to speech, voice changing, cloning, transcription and sound effects in one subscription."
+  "best": "Solo creators and educators who want text to speech, voice changing, cloning, transcription and sound effects in one subscription."
  },
  "RoverLead": {
   "flags": [
@@ -12434,6 +12434,17 @@
   "catch": "AI meeting booking links with a guest chat and a brief for each booking; Free covers one link and 10 bookings a month, paid plans start at $12 a month.",
   "best": "Freelancers and consultants who book calls with new leads and want a booking chat that gives them a short brief before the call, starting on the Free plan."
  },
+ "HelpRange": {
+  "price": "$49",
+  "price_note": "from · per month ($39 yearly)",
+  "verified": "2026-12-23",
+  "catch": "Tracked links and data rooms with an NDA gate, priced per team; Free covers 100 views a month, paid plans start at $49 a month.",
+  "coupon": {
+   "code": "",
+   "label": "via our link: 10% off the first year of a yearly plan"
+  },
+  "best": "Founders and small deal teams who send pitch decks and want page by page reading time, with a data room and NDA gate for a deal, priced per team and not per reader."
+ },
  "Cartie: Cart Drawer & Upsell": {
   "flags": [
    [
@@ -12464,7 +12475,7 @@
  },
  "SellProof": {
   "price": "€39",
-  "price_note": "Early access · one time, VAT included, no subscription, on the vendor page read…",
+  "price_note": "Early access · one-off, VAT included, no subscription, on the vendor page read 22 December 2026",
   "verified": "2026-12-22",
   "catch": "Desktop app that checks Meta's Ad Library in 28 European markets and says PASS, UNSURE or FAIL for a product; EUR 39 one time.",
   "best": "Sellers in Europe who test products with paid ads and want a quick yes or no from public Meta ad data before buying stock."

@@ -225,12 +225,12 @@
   "tested_on": "2026-11-17",
   "signup_blocked": false,
   "lines": [
-   "Vendor claims checked: 8",
-   "3 confirmed · 1 contradicted · 2 not comparable · 2 not testable",
+   "Vendor claims checked: 6",
+   "3 confirmed · 1 contradicted · 2 not comparable",
    "Data export: route checked, file not opened"
   ],
-  "alt": "Orateur hands-on test by ZeroTouch Support, 17 Nov 2026: Vendor claims checked 8; 3 confirmed · 1 contradicted · 2 not comparable · 2 not testable; Data export: route checked, file not opened",
-  "snippet": "<a href=\"https://zerotouchsupport.com/orateur-review.html\"><img src=\"https://zerotouchsupport.com/badges/orateur.svg\" width=\"340\" height=\"115\" alt=\"Orateur hands-on test by ZeroTouch Support, 17 Nov 2026: Vendor claims checked 8; 3 confirmed · 1 contradicted · 2 not comparable · 2 not testable; Data export: route checked, file not opened\"></a>"
+  "alt": "Orateur hands-on test by ZeroTouch Support, 17 Nov 2026: Vendor claims checked 6; 3 confirmed · 1 contradicted · 2 not comparable; Data export: route checked, file not opened",
+  "snippet": "<a href=\"https://zerotouchsupport.com/orateur-review.html\"><img src=\"https://zerotouchsupport.com/badges/orateur.svg\" width=\"340\" height=\"115\" alt=\"Orateur hands-on test by ZeroTouch Support, 17 Nov 2026: Vendor claims checked 6; 3 confirmed · 1 contradicted · 2 not comparable; Data export: route checked, file not opened\"></a>"
  },
  {
   "slug": "quo",
