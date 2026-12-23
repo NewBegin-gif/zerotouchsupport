@@ -69,7 +69,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## CometChat
 - Review: https://zerotouchsupport.com/cometchat-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
-- Verdict: CometChat, Billed yearly, shown as a monthly equivalent: at 1,000 MAU Basic is $239 and Advanced $359. The pricing cliff is the honest headline.
+- Verdict: CometChat: $298.75 and $448.75 at 1,000 MAU. The pricing cliff is the honest headline: the free plan is for building only.
 - Price: (re-verified 2026-08-17, 2026-10-07 and 2026-11-29 against CometChat's own machine-readable pricing reference at cometchat.com/pricing.md, which on 29 November said CometChat last verified it on 2026-11-19, and against the live pricing page; USD) Build is free for development: all features, up to 100 users and 25 concurrent connections, no card. Paid Chat plans are priced by monthly active users.
 
 ## CrankWheel

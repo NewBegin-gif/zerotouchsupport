@@ -4,7 +4,7 @@
   "source": "https://aibuildermarketplace.com/data/",
   "license": "CC BY 4.0",
   "tools": 59,
-  "flags": 127,
+  "flags": 128,
   "note": "A slice of the AIBuilder Marketplace open dataset: the tools covered on zerotouchsupport.com. Every flag carries the dossier sentence it rests on."
  },
  "tools": [
@@ -421,7 +421,7 @@
     },
     {
      "flag": "free_tier",
-     "evidence": "The pricing cliff is the honest headline: from a 100-MAU free tier straight to ~$239/mo is a brutal jump for an early-stage app, and users report plan structures changing under them.",
+     "evidence": "The pricing cliff is the honest headline: the free plan is for building only, and going live starts at $239 a month billed yearly.",
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
@@ -1342,7 +1342,7 @@
      "evidence_excerpt": null,
      "source_url": "https://www.salesmessage.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-16"
+     "verified_at": "2026-12-23"
     },
     {
      "flag": "annual_lock",
@@ -1350,11 +1350,11 @@
      "evidence_excerpt": null,
      "source_url": "https://www.salesmessage.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-16"
+     "verified_at": "2026-12-23"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-12-16",
+   "price_verified_at": "2026-12-23",
    "first_observed_at": "2026-11-23"
   },
   {
@@ -1497,12 +1497,20 @@
    "category": "Customer Support",
    "domain": "supportyourapp.com",
    "review_url": "https://aibuildermarketplace.com/b2b/supportyourapp-review/",
-   "from_price_usd_mo": 1200.0,
-   "entry_price": "$1,200",
-   "entry_price_terms": "Pay-Per-Seat… · Pay-Per-Seat from $1,200 a month, given by SupportYourApp in a partner…",
-   "pricing_status": "public",
+   "from_price_usd_mo": null,
+   "entry_price": null,
+   "entry_price_terms": null,
+   "pricing_status": "quote_only",
    "price_note": "(vendor answer, 23 October 2026; pricing page re-read 6 November 2026 shows no amounts) SupportYourApp does not publish prices: its pricing page says to get custom pricing. In a message to us on 23 October 2026 the company said its Pay-Per-Seat model starts from $1,200 a month and that this model is being reviewed, so treat the figure as a starting point, not a quote. It did not say whether the figure is per seat or for a team. Round-the-clock coverage needs at least 5 seats. Language mix and ticket volume change the price. In a message to us on 24 November 2026 the company said there are now no lock-in contracts and no long-term obligations, so new clients are no longer tied to a 3-, 6- or 12-month term, and that it now points clients to pay-per-resolution billing rather than the older Pay-As-You-Go model; it gave no amount for pay-per-resolution. You can scale up or down within 30 days (vendor answer, 23 October 2026). New clients pay a one-time setup fee, quoted per project; the vendor says existing clients who add a new solution later do not pay it again (24 November 2026). The pricing page also names a Pay-As-You-Go billing model. AI text agents are priced per resolution and AI voice agents per minute and per resolution. SupportCRM, the vendor's inbox, is free alongside another service, or $45 per seat with 1,000 AI responses on its own.",
    "flags": [
+    {
+     "flag": "quote_only",
+     "evidence": "(vendor answer, 23 October 2026; pricing page re-read 6 November 2026 shows no amounts) SupportYourApp does not publish prices: its pricing page says to get custom pricing.",
+     "evidence_excerpt": null,
+     "source_url": "https://supportyourapp.com/pricing/",
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-10-23"
+    },
     {
      "flag": "per_seat",
      "evidence": "In a message to us on 23 October 2026 the company said its Pay-Per-Seat model starts from $1,200 a month and that this model is being reviewed, so treat the figure as a starting point, not a quote.",

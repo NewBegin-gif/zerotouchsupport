@@ -89,7 +89,7 @@ And be clear about what this is not. There is no live human takeover on any tier
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/yXbHeqDPdhQ/hqdefault.jpg</video:thumbnail_loc>
       <video:title>CometChat Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>The pricing cliff is the honest headline: from a 100-MAU free tier straight to ~$239/mo is a brutal jump for an early-stage app, and users report plan structures changing under them. Model your MAU growth curve and the overage math before you architect around it. Chat infrastructure is sticky by nature; the time to compare vendors is before launch, not after.</video:description>
+      <video:description>The pricing cliff is the honest headline: the free plan is for building only, and going live starts at $239 a month billed yearly. That is a brutal jump for an early-stage app, and users report plan structures changing under them. Model your MAU growth curve and the overage math before you architect around it. Chat infrastructure is sticky by nature; the time to compare vendors is before launch, not after.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/yXbHeqDPdhQ</video:player_loc>
     <video:publication_date>2026-07-13T00:00:00+00:00</video:publication_date>
     </video:video>
@@ -203,7 +203,7 @@ Count a normal month&#x27;s tickets and a busy month&#x27;s, and price both. The
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/8UxO_G2h8Sg/hqdefault.jpg</video:thumbnail_loc>
       <video:title>KrispCall Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>Same honest math as most budget VoIP: the plan buys the platform, the meter buys the conversations: per-minute and per-SMS charges land on top of every seat, so the comparison that matters is call-rate-per-country at your volume. The 100+ country number coverage is the draw; verify number availability and local regulations for your specific target countries before committing.</video:description>
+      <video:description>Same honest math as most budget VoIP: the plan buys the platform and a monthly allowance, the meter buys the rest. The Starter card includes 200 outbound and 200 inbound minutes and 100 SMS segments per user; use beyond that is billed per minute and per SMS. The KrispCall FAQ says calls and SMS are billed separately, so confirm the allowance before you buy, then compare the rate per country at your volume. The 100+ country number coverage is the draw; verify number availability and local regulations for your specific target countries before committing.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/8UxO_G2h8Sg</video:player_loc>
     <video:publication_date>2026-07-18T00:00:00+00:00</video:publication_date>
     </video:video>

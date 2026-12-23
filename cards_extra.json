@@ -229,9 +229,9 @@
     "usage_metered"
    ]
   ],
-  "price": "$12",
-  "price_note": "from · a month per active Spend user plus a team-size platform fee",
-  "verified": "2026-11-19",
+  "price": "$29",
+  "price_note": "from · a month, or $0 if you hold at least $10,000",
+  "verified": "2026-12-23",
   "catch": "The honest headline here is that the FX markup is published at all: 0.5% and 1% above interbank is a real number, and most competitors will not print one.",
   "best": "Companies invoicing or paying in several currencies, where a 0.5% spread against your bank's 2–3% is the whole business case."
  },
@@ -1821,7 +1821,7 @@
   "price": "$239",
   "price_note": "from · a month at 1,000 MAU billed yearly ($298.75 monthly)",
   "verified": "2026-11-29",
-  "catch": "The pricing cliff is the honest headline: from a 100-MAU free tier straight to ~$239/mo is a brutal jump for an early-stage app, and users report plan structures changing under them.",
+  "catch": "The pricing cliff is the honest headline: the free plan is for building only, and going live starts at $239 a month billed yearly.",
   "best": "Product teams that want proven in-app text/voice/video chat with SDKs for every major framework, without building messaging infrastructure themselves."
  },
  "Compliancely": {
@@ -2802,7 +2802,7 @@
  },
  "Flatpay": {
   "verified": "2026-12-05",
-  "catch": "There is no subscription, but miss £1,100 of card turnover in a month and you are charged £39, which for a quiet month is a monthly fee wearing a different hat.",
+  "catch": "There is no subscription, but there is a £1,100 monthly minimum of card turnover and a £39 fee when it is not met.",
   "best": "A physical shop, café or bar with steady card turnover above £1,100 a month that wants one predictable rate on every card type instead of a pricing table full of card categories."
  },
  "FlexiQuiz": {
@@ -3933,7 +3933,7 @@
   "price": "$12",
   "price_note": "from · per user a month billed annually, or $15 monthly (up to 5 users)",
   "verified": "2026-11-29",
-  "catch": "Same honest math as most budget VoIP: the plan buys the platform, the meter buys the conversations: per-minute and per-SMS charges land on top of every seat, so the comparison that matters is call-rate-per-country at your volume.",
+  "catch": "Same honest math as most budget VoIP: the plan buys the platform and a monthly allowance, the meter buys the rest.",
   "best": "Sales and support teams that need virtual numbers across many countries with a shared dashboard, dialer and CRM hooks at a budget seat price."
  },
  "Landingi": {
@@ -5875,7 +5875,7 @@
   ],
   "price": "$33",
   "price_note": "Pro… · billed monthly",
-  "verified": "2026-12-16",
+  "verified": "2026-12-23",
   "catch": "Two things cost money here. First, calling runs on the same meter as texting (1 credit a minute, 2 a minute when forwarding), so voice minutes eat the allowance you budgeted for messages.",
   "best": "Sales and service teams that want two-way texting and calling in one CRM-linked inbox, and can estimate their monthly credit burn, messages plus call minutes.",
   "pw": "plans rebuilt Sep 2026",
@@ -5884,7 +5884,7 @@
  "SaneBox": {
   "price": "$5.42",
   "price_note": "Snack… · per month billed annually, or $9.49 month to month",
-  "verified": "2026-12-17",
+  "verified": "2026-12-23",
   "catch": "You pay monthly to filter mail that modern clients increasingly sort for free, and the headline rate is billed yearly: month to month the Snack plan is $9.49, not $5.42.",
   "best": "Heavy-email professionals drowning in a cluttered inbox who want AI triage that works across any mail client."
  },
@@ -6033,7 +6033,7 @@
   ],
   "price": "$29",
   "price_note": "Starter, up to $10k… · billed monthly",
-  "verified": "2026-12-17",
+  "verified": "2026-12-23",
   "catch": "The honest mechanic is the revenue ladder: plans cap by your ANNUAL SALES, so success moves you up.",
   "best": "Creators selling digital products, subscriptions and print-on-demand who want a simple store with zero platform commission.",
   "pw": "price down Sep 2026",
@@ -6394,7 +6394,7 @@
   ],
   "price": "$15",
   "price_note": "Team, per seat · per seat per month billed annually, with a minimum of 3 billable users",
-  "verified": "2026-12-16",
+  "verified": "2026-12-23",
   "catch": "It's a broad, do-everything work-management platform, so the power comes with a learning curve and a per-seat cost that adds up for bigger teams: a single source of truth if you commit, overkill if you just need a task list.",
   "best": "Teams consolidating projects, CRM and operations into one flexible, database-driven work-management platform."
  },
@@ -6714,7 +6714,7 @@
   ],
   "price": "$17",
   "price_note": "from · per month billed yearly ($204)",
-  "verified": "2026-12-16",
+  "verified": "2026-12-23",
   "catch": "There is no free plan after the 14-day trial and no cheaper tier: Pro at $22 a month billed monthly, or $17 billed yearly, per person, is the only self-serve option.",
   "best": "People whose problem is deciding what to do today rather than tracking what exists: it pulls from your existing tools and forces a daily plan, which is the whole product."
  },
@@ -10562,6 +10562,11 @@
  "SupportYourApp": {
   "flags": [
    [
+    "🔒",
+    "Hidden pricing",
+    "quote_only"
+   ],
+   [
     "🪑",
     "Per-seat pricing",
     "per_seat"
@@ -10572,8 +10577,8 @@
     "usage_metered"
    ]
   ],
-  "price": "$1,200",
-  "price_note": "Pay-Per-Seat… · Pay-Per-Seat from $1,200 a month, given by SupportYourApp in a partner…",
+  "price": "$45",
+  "price_note": "from · per seat with 1,000 AI responses",
   "verified": "2026-10-23",
   "catch": "No public prices; quote-based, no lock-in term (vendor, 24 Nov 2026).",
   "best": "Startups and scale-ups in SaaS, fintech and eCommerce that want an outsourced, human-led support team, with or without AI."
@@ -11019,10 +11024,10 @@
     "usage_metered"
    ]
   ],
-  "price": "€11",
-  "price_note": "10-hour pack · per one-time, 10 hours cost €11",
-  "verified": "2026-11-15",
-  "catch": "Timestamped transcripts in 99 languages; 60 free minutes, then from €11 for 10 hours.",
+  "price": "€4.40",
+  "price_note": "smallest top-up · per one-time, smallest custom top-up €4.4",
+  "verified": "2026-12-23",
+  "catch": "Timestamped transcripts in 99 languages; 60 free minutes, then from a €4.4 top-up.",
   "coupon": {
    "code": "",
    "label": "via our link: readers who sign up through our Pepys link get 60 extra free…"
@@ -11537,7 +11542,7 @@
   ],
   "price": "$9",
   "price_note": "Basic · Per seat per month billed yearly ($12 monthly)",
-  "verified": "2026-11-20",
+  "verified": "2026-12-23",
   "catch": "CRM with pipelines, helpdesk, invoicing and projects in one subscription; free plan, paid from $9 per seat a month.",
   "coupon": {
    "code": "",
@@ -12459,9 +12464,40 @@
  },
  "SellProof": {
   "price": "€39",
-  "price_note": "Early access · per one-time, one time, VAT included, no subscription, on the vendor page read…",
+  "price_note": "Early access · one time, VAT included, no subscription, on the vendor page read…",
   "verified": "2026-12-22",
   "catch": "Desktop app that checks Meta's Ad Library in 28 European markets and says PASS, UNSURE or FAIL for a product; EUR 39 one time.",
   "best": "Sellers in Europe who test products with paid ads and want a quick yes or no from public Meta ad data before buying stock."
+ },
+ "Dashform": {
+  "flags": [
+   [
+    "🧮",
+    "Usage-metered",
+    "usage_metered"
+   ],
+   [
+    "📅",
+    "Annual commit",
+    "annual_lock"
+   ],
+   [
+    "🆓",
+    "Free tier",
+    "free_tier"
+   ]
+  ],
+  "price": "$39",
+  "price_note": "Pro · Pro billed monthly as the pricing page showed on 23 December 2026",
+  "verified": "2026-12-23",
+  "catch": "AI form builder: describe a form in a paragraph and get it in about 20 seconds; free plan with 30 AI credits, paid from $39 a month.",
+  "best": "Coaches, consultants and small firms who want a first draft of an intake or qualification form from a short description, and are happy to adjust the logic by hand."
+ },
+ "Platmart Bulk Price Editor": {
+  "price": "$14.99",
+  "price_note": "Basic · per month on the Shopify App Store listing, read 23 December 2026",
+  "verified": "2026-12-23",
+  "catch": "Shopify app for bulk price edits and sales with rollback; free plan, paid from $14.99 a month.",
+  "best": "Shopify stores that change prices or run sales across many variants and want a quick rollback if a change goes wrong."
  }
 }
