@@ -5487,5 +5487,63 @@
   "domain": "yoya.ai",
   "desc": "AI meeting booking tool: guests book through a chat, each booking comes with a short brief, and it connects to Google Calendar with Meet.",
   "link": "https://aibuildermarketplace.com/b2b/yoya-review/"
+ },
+ {
+  "name": "HelpRange",
+  "category": "Productivity",
+  "domain": "helprange.com",
+  "desc": "Data room and document sharing service from Poland that stores files in the EU and shows who opened which page.",
+  "link": "https://helprange.com/"
+ },
+ {
+  "name": "Cartie: Cart Drawer & Upsell",
+  "category": "E-commerce",
+  "domain": "cartie.io",
+  "desc": "Shopify cart drawer builder with drag and drop widgets: a free shipping bar, upsells, discount fields, rewards and A/B testing, with analytics by widget.",
+  "link": "https://aibuildermarketplace.com/b2b/cartie-cart-drawer-upsell-review/",
+  "platform": "shopify"
+ },
+ {
+  "name": "Fecto",
+  "category": "Developer Tools",
+  "domain": "fecto.ai",
+  "desc": "Free website scan for AI readiness with fixes by your own coding agent, billed only when Fecto's own count shows the agreed result.",
+  "link": "https://aibuildermarketplace.com/b2b/fecto-review/"
+ },
+ {
+  "name": "SellProof",
+  "category": "E-commerce",
+  "domain": "sellproof.setuplabco.com",
+  "desc": "Desktop app that checks Meta's Ad Library in 28 European markets and gives a PASS, UNSURE or FAIL verdict on a product, with competitor prices and their best ads.",
+  "link": "https://aibuildermarketplace.com/b2b/sellproof-review/"
+ },
+ {
+  "name": "Staff Time Tracker",
+  "category": "HR & People",
+  "domain": "stafftimetracker.org",
+  "desc": "Employee time tracking for remote, hybrid and in office teams, with timesheets, attendance and project time tracking.",
+  "link": "https://stafftimetracker.org/"
+ },
+ {
+  "name": "CutBay",
+  "category": "Video & Audio",
+  "domain": "cutbay.ai",
+  "desc": "AI video agent that turns prompts, URLs, documents and slides into videos through a chat interface.",
+  "link": "https://cutbay.ai/"
+ },
+ {
+  "name": "Dashform",
+  "category": "Website Builders",
+  "domain": "getaiform.com",
+  "desc": "AI form builder that turns a written description into a form with logic, replies and voice, with a free plan.",
+  "link": "https://aibuildermarketplace.com/b2b/dashform-review/"
+ },
+ {
+  "name": "Platmart Bulk Price Editor",
+  "category": "E-commerce",
+  "domain": "platmart.io",
+  "desc": "Shopify app for bulk price edits, scheduled sales and price rollback, store-wide or by collection, tag, product or variant.",
+  "link": "https://aibuildermarketplace.com/b2b/platmart-bulk-price-editor-review/",
+  "platform": "shopify"
  }
 ]
