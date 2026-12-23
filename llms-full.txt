@@ -58,7 +58,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://zerotouchsupport.com/cloudtalk-review.html
 - Hands-on: tested by us on 2026-10-24. Measured 2026-10-24: On sign-up day the dashboard showed 'Your demo will EXPIRE in 14 days.' No card was asked.
 - Verdict: CloudTalk: Starter €25, Essential €29 and Expert €49 per user/mo on annual billing, or €34, €39 and €69 billed monthly. The per-seat price is only part of it.
-- Price: Starter €25, Essential €29 and Expert €49 per user/mo on annual billing, or €34, €39 and €69 billed monthly, and Expert needs at least 3 licences (re-verified 2026-10-06 and 2026-11-11). The Lite plan we listed earlier (€19 annual, €27 monthly) no longer appears on the pricing page on 11 November 2026.
+- Price: Starter €25, Essential €29 and Expert €49 per user/mo on annual billing, or €34, €39 and €69 billed monthly, and Expert needs at least 3 licences (re-verified 2026-12-23). The Lite plan we listed earlier (€19 annual, €27 monthly) no longer appears on the pricing page (missing on 11 November 2026 and on 23 December 2026).
 
 ## Cloze
 - Review: https://zerotouchsupport.com/cloze-review.html

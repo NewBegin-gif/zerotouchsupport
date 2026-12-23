@@ -532,9 +532,9 @@
     "free_tier"
    ]
   ],
-  "price": "S$15",
-  "price_note": "from · a month (SGD)",
-  "verified": "2026-11-28",
+  "price": "S$25",
+  "price_note": "from · a month (SGD), Scale plan; Starter is S$0",
+  "verified": "2026-12-23",
   "catch": "It's a fintech account (strongest in Southeast Asia), not a full bank: great for keeping fixed costs near zero on mostly-domestic activity, but confirm it supports your country and currencies before you build your finances around it.",
   "best": "Startups and SMBs that want a business account with $0 monthly fees and built-in spend management."
  },
@@ -551,10 +551,10 @@
     "free_tier"
    ]
   ],
-  "price": "$29",
-  "price_note": "from · a month, billed annually ($49 billed monthly)",
-  "verified": "2026-11-27",
-  "catch": "Two meters run at once. Active contacts bite first: Starter stops at 50, and the step to 500 costs $70 more a month on yearly billing ($90 monthly).",
+  "price": "$39",
+  "price_note": "from · a month, billed annually ($69 billed monthly)",
+  "verified": "2026-12-23",
+  "catch": "Two meters run at once. Active contacts bite first: Starter stops at 50, and the step to 500 costs $110 more a month on yearly billing ($130 monthly).",
   "best": "Agencies and professional services firms who want one branded place for clients to message, sign, pay and share files instead of four tools and an email thread."
  },
  "Assortion": {
@@ -1701,7 +1701,7 @@
   ],
   "price": "€25",
   "price_note": "Starter · per user per month on annual billing",
-  "verified": "2026-11-11",
+  "verified": "2026-12-23",
   "catch": "The per-seat price is only part of it: number rental, outbound minutes and the AI add-ons stack on top, so a call-heavy team's real bill runs above the plan rate.",
   "best": "Support and sales teams that want a cloud call center with strong CRM integrations and call analytics.",
   "pw": "plans rebuilt Nov 2026",
@@ -2834,17 +2834,11 @@
   "pw_soort": "increase"
  },
  "Flocksy": {
-  "flags": [
-   [
-    "📅",
-    "Annual commit",
-    "annual_lock"
-   ]
-  ],
-  "price": "$1,199",
-  "price_note": "2 hours a day · per month billed annually",
-  "verified": "2026-11-16",
-  "catch": "'Unlimited' means unlimited queue, not unlimited throughput: work happens at your plan's daily capacity, so a big launch week still needs planning, and turnaround expectations are where subscription-design relationships sour.",
+  "flags": [],
+  "price": "$3,099",
+  "price_note": "Standard pod · per month billed monthly, 84 shared hours",
+  "verified": "2026-12-23",
+  "catch": "Capacity is capped: the published Standard pod is 84 shared hours a month for $3,099 (as of 23 Dec 2026), so a big launch week still needs planning. Unused hours carry forward for only 30 days, and the lower quarterly or annual rate is only shown on a call.",
   "best": "Marketing teams and agencies with steady, recurring creative volume (ads, social, video edits) that want predictable flat-fee capacity instead of freelancer wrangling."
  },
  "folk": {
@@ -3540,9 +3534,9 @@
    ]
   ],
   "price": "$8",
-  "price_note": "from · per seat per month billed annually (read 25 November 2026)",
-  "verified": "2026-11-25",
-  "catch": "This is employee-monitoring software, so weigh the culture cost, not just the price: the published Analytics and Insights prices are per seat (read 25 November 2026), security features like insider-threat detection are a paid add-on, and monitoring tools can damage trust if rolled out without transparency.",
+  "price_note": "from · per seat per month billed annually (read 23 December 2026)",
+  "verified": "2026-12-23",
+  "catch": "This is employee-monitoring software, so weigh the culture cost, not just the price: only the Analytics price is published, per seat (read 23 December 2026), security features like insider-threat detection are a paid add-on, and monitoring tools can damage trust if rolled out without transparency.",
   "best": "COOs, CFOs and operations leaders who want a work intelligence platform rather than a time clock: workforce analytics plus AI process capture (where the hours go."
  },
  "Instapage": {
@@ -4149,10 +4143,10 @@
     "usage_metered"
    ]
   ],
-  "price": "$29.99",
-  "price_note": "from · per user per month (the page also serves $49.99/mo for 5,000 credits)",
-  "verified": "2026-11-08",
-  "catch": "Cost tracks headcount as well as output: every colleague who so much as @mentions Lindy in Slack takes a seat, and a seat you remove runs to the end of the cycle with no mid-cycle proration.",
+  "price": "$49.99",
+  "price_note": "from · per active user a month, 5,000 credits",
+  "verified": "2026-12-23",
+  "catch": "Cost tracks headcount as well as output: every active user in your workspace is billed, and a seat you remove runs to the end of the cycle with no mid-cycle proration.",
   "best": "Teams that live in Slack and want one shared teammate that sits in their meetings, runs scheduled routines and drafts replies inside the tools they already use.",
   "pw": "plans rebuilt Sep 2026",
   "pw_soort": "restructure"
@@ -7887,10 +7881,10 @@
     "addons_extra"
    ]
   ],
-  "price": "$30",
-  "price_note": "from · a month (single account), includes $30/mo usage credit",
-  "verified": "2026-11-18",
-  "catch": "The meter is honest and only half of it is printed: every phone number, call minute, text, form, chat, appointment, email, event and transaction is charged against a monthly credit.",
+  "price": "$40",
+  "price_note": "from · a month (single account, $480 billed annually), includes $30/mo usage credit",
+  "verified": "2026-12-23",
+  "catch": "The meter is the other half of the price: every phone number, call minute, text, form, chat, appointment, email, event and transaction is charged against a monthly credit.",
   "best": "Agencies and lead-gen businesses that want every lead (calls, forms, chats) attributed to its source and campaign without enterprise-suite prices."
  },
  "Wholesale Gorilla": {
@@ -8772,8 +8766,8 @@
    ]
   ],
   "price": "$19",
-  "price_note": "Premium · per month, 3-day free trial",
-  "verified": "2026-11-17",
+  "price_note": "Premium · per month, 100 image scans included, as of 23 Dec 2026",
+  "verified": "2026-12-23",
   "catch": "The copy protection cannot stop screenshots, developer tools or automated scrapers, which is how stores actually get cloned; the real work is detection and takedown.",
   "best": "Shopify merchants with their own product photography and a brand worth copying, especially those whose store has already been cloned."
  },
@@ -8954,7 +8948,7 @@
   ],
   "price": "$0.13",
   "price_note": "Scale · per member, per month",
-  "verified": "2026-11-26",
+  "verified": "2026-12-23",
   "catch": "You pay $0.13 a month for every member beyond the first 10, so a large free loyalty tier can cost more than the paid tiers earn; the listing does not say whether free members count.",
   "best": "Shopify stores that want a paid or free membership with store credit, member pricing, free shipping, gated products and checkout."
  },
@@ -9951,9 +9945,9 @@
    ]
   ],
   "price": "$9.90",
-  "price_note": "Starter · flat monthly price for up to 5 users, 500 records and 5,000 AI credits",
-  "verified": "2026-10-23",
-  "catch": "Record caps of 500 and 5,000 on the cheaper plans; fees non-refundable.",
+  "price_note": "Starter · flat monthly price for up to 5 users, 5,000 records and 5,000 AI credits",
+  "verified": "2026-12-23",
+  "catch": "Record caps of 5,000 and 10,000 on the cheaper plans; fees non-refundable.",
   "best": "Small teams in e-commerce, insurance or services that want a simple CRM with pipelines and follow-up automation for one flat team price instead of per-seat billing."
  },
  "Rewarx Studio AI": {
@@ -10459,10 +10453,10 @@
     "annual_lock"
    ]
   ],
-  "price": "$10",
-  "price_note": "Pro · Pro billed monthly per user, excluding taxes",
-  "verified": "2026-11-05",
-  "catch": "AI usage runs on credits; no confirmed free AI allowance.",
+  "price": "$20",
+  "price_note": "Basic · Basic billed monthly per user, excluding taxes",
+  "verified": "2026-12-23",
+  "catch": "On Basic, AI usage runs on credits; no confirmed free AI allowance.",
   "best": "Small teams without a data analyst who want to ask their own database questions in plain English and turn the answers into dashboards and scheduled alerts."
  },
  "WPForms": {
@@ -11079,8 +11073,8 @@
  },
  "AI Autocomplete": {
   "price": "$10",
-  "price_note": "Starter · per monthly, Starter is $10 a month with 20,000 predictions…",
-  "verified": "2026-11-13",
+  "price_note": "Starter · per monthly, Starter is $10 a month with 7,000 predictions…",
+  "verified": "2026-12-23",
   "catch": "Filter suggestions as shoppers type; from $10 a month plus usage, 30-day trial.",
   "best": "Shopify store owners with large catalogues who want filter suggestions to appear as shoppers type in the search box."
  },
@@ -11775,10 +11769,10 @@
   "best": "Shopify stores that run discount codes and want to see where they leak and lock a code to a protected link."
  },
  "Section Store": {
-  "price": "$15",
-  "price_note": "Section Store Plus · Plus $15 a month on the Shopify App Store listing, read 25 November 2026",
-  "verified": "2026-11-25",
-  "catch": "Shopify app with 51 free theme sections you add from the editor; premium sections cost about $9 each, Plus is $15 a month.",
+  "price": "$20",
+  "price_note": "Section Store Plus · Plus $20 a month on the Shopify App Store listing, read 23 December 2026",
+  "verified": "2026-12-23",
+  "catch": "Shopify app with 51 free theme sections you add from the editor; premium sections cost about $9 each, Plus is $20 a month as of 23 Dec 2026.",
   "best": "Shopify stores that want free ready made theme sections without writing code."
  },
  "Sledge": {
