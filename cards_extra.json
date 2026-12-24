@@ -868,7 +868,7 @@
   ],
   "price": "$49",
   "price_note": "from · per user per month",
-  "verified": "2026-10-30",
+  "verified": "2026-12-24",
   "catch": "Per-user pricing plus per-transaction fees means the real cost depends on team size and payment volume: it's built for finance teams with genuine AP workflows and is overkill if you pay a handful of bills a month.",
   "best": "Growing companies with real accounts-payable volume and approval chains that want to automate bill pay and sync to accounting."
  },
@@ -1017,7 +1017,7 @@
    "code": "BB25OFF20",
    "label": "25% off 20 rides"
   },
-  "best": "Companies with European/African travel footprints that want employee rides centrally billed, policy-controlled and expense-integrated: at zero platform cost."
+  "best": "Companies with European/African travel footprints that want employee rides centrally billed, policy-controlled and expense-integrated: with no subscription."
  },
  "BookX": {
   "flags": [
@@ -1274,6 +1274,11 @@
     "🧮",
     "Usage-metered",
     "usage_metered"
+   ],
+   [
+    "🆓",
+    "Free tier",
+    "free_tier"
    ]
   ],
   "price": "$79",
@@ -1771,9 +1776,9 @@
     "free_tier"
    ]
   ],
-  "price": "$14.99",
+  "price": "$9.99",
   "price_note": "from · per month",
-  "verified": "2026-10-31",
+  "verified": "2026-12-24",
   "catch": "Read the free plan's number twice, because the word doing the work is 'lifetime': it is 500 codes in total, not 500 a month.",
   "best": "Shopify stores that already run email or SMS campaigns and need thousands of unique, single-use codes generated out of one existing discount and handed over as a CSV."
  },
@@ -2218,7 +2223,7 @@
   "price": "$6.99",
   "price_note": "Pro · per month for the chat button and messages you send by hand",
   "verified": "2026-11-17",
-  "catch": "The free plan is a chat button.",
+  "catch": "The free plan is a chat button, plus 10 abandoned-cart and 10 order-confirmation messages a month that you send by hand.",
   "best": "Shopify stores whose customers already live in WhatsApp (much of Europe, Latin America, the Middle East and Asia) that want cart recovery."
  },
  "doola": {
@@ -2538,6 +2543,11 @@
     "🧮",
     "Usage-metered",
     "usage_metered"
+   ],
+   [
+    "📅",
+    "Annual commit",
+    "annual_lock"
    ]
   ],
   "price": "$362",
@@ -2808,7 +2818,7 @@
   ],
   "price": "$25",
   "price_note": "from · per month billed monthly or $17/mo billed yearly ($204/yr)",
-  "verified": "2026-10-30",
+  "verified": "2026-12-24",
   "catch": "The monthly response caps are the business model: 20 on free, 500 on Essentials, 2,000 on Premium and 25,000 on Enterprise -- one viral quiz or one big exam cohort and you're shopping a tier up.",
   "best": "Educators, trainers and small teams that want professional graded quizzes, exams and simple courses (with certificates, timed tests."
  },
@@ -3709,7 +3719,7 @@
     "annual_lock"
    ]
   ],
-  "verified": "2026-10-30",
+  "verified": "2026-12-24",
   "catch": "There is no public price above Free any more.",
   "best": "Product makers and small manufacturers who need live inventory, production scheduling and multi-channel order sync in one cloud platform.",
   "pw": "rates withdrawn Nov 2026",
@@ -4699,9 +4709,9 @@
     "usage_metered"
    ]
   ],
-  "price": "$9.90",
-  "price_note": "from · per month or $79.21/yr",
-  "verified": "2026-11-17",
+  "price": "$19.90",
+  "price_note": "from · per month or $191.04/yr",
+  "verified": "2026-12-24",
   "catch": "It does one job (turning out-of-stock moments into recovered sales via back-in-stock and pre-order alerts) and its value is entirely tied to how often you actually sell out.",
   "best": "Shopify stores that regularly sell out of popular products and want to recover that lost demand with back-in-stock notifications, pre-orders and wishlists."
  },
@@ -8394,7 +8404,7 @@
   ],
   "price": "$9",
   "price_note": "Starter · per month, flat, unlimited orders and campaigns",
-  "verified": "2026-10-30",
+  "verified": "2026-12-24",
   "catch": "The pricing changed under this review in October 2026, and the vendor's own page has not caught up.",
   "best": "Shopify stores that want bundles, add-ons, cart funnels and post-purchase offers out of one app on a flat fee that never takes a share of upsell revenue: small stores can test on the free plan, and Shopify Plus stores get checkout upsells from $29 a month.",
   "pw": "plans rebuilt Nov 2026",
@@ -9853,7 +9863,7 @@
   "price": "$25",
   "price_note": "Creator · billed monthly",
   "verified": "2026-12-05",
-  "catch": "Usage billed per input character; unused credits forfeit on cancel.",
+  "catch": "Usage billed per input character; subscription credits expire after 3 months.",
   "best": "Developers and product teams building consumer apps with realtime voice, who want text-to-speech."
  },
  "Doba": {
@@ -10394,9 +10404,9 @@
     "annual_lock"
    ]
   ],
-  "price": "€29.99",
-  "price_note": "Start · billed monthly, prices shown in EUR for Germany with tax added…",
-  "verified": "2026-11-04",
+  "price": "$49",
+  "price_note": "Start · billed monthly, tax added at checkout",
+  "verified": "2026-12-24",
   "catch": "Prices changed between reads; usage limits given as multiples, not numbers.",
   "coupon": {
    "code": "4D7JPCY6YR52",
@@ -10496,7 +10506,7 @@
   "price": "$49",
   "price_note": "Basic · Basic billed monthly, shown with a dollar sign…",
   "verified": "2026-11-14",
-  "catch": "Refund page contradicts the 30-day guarantee.",
+  "catch": "No money-back guarantee: payments are non-refundable.",
   "best": "Small businesses, freelancers and agencies that want rank tracking, site crawling and competitor reports in one SEO tool with a no-card trial."
  },
  "DataHawk": {
@@ -10514,7 +10524,7 @@
   ],
   "price_state": "quote-only",
   "verified": "2026-11-05",
-  "catch": "No public price; annual terms with two months' notice.",
+  "catch": "From $299 a month; annual plans need two months' notice.",
   "best": "Amazon and Walmart brands and agencies that want sales, advertising, search and inventory data in one analytics platform with daily alerts."
  },
  "SocialDesk": {
@@ -10809,9 +10819,9 @@
    ]
   ],
   "price": "$9",
-  "price_note": "from · a month, $49 a year (3-day trial) or $99 once",
+  "price_note": "from · a month, $49 a year (1-day trial) or $99 once",
   "verified": "2026-11-10",
-  "catch": "Free Pinterest stats in your browser; the pricing page disagrees with itself.",
+  "catch": "Free Pinterest stats in your browser; the yearly plan has only a 1-day trial.",
   "best": "Pinterest bloggers, Etsy and Shopify sellers and social media managers who want to see which pins perform before they create their own."
  },
  "Cherry Servers": {
@@ -10968,10 +10978,10 @@
     "free_tier"
    ]
   ],
-  "price": "$24",
-  "price_note": "Rail · Rail $24 one-time",
+  "price": "$39",
+  "price_note": "SwitchStation · SwitchStation $39 one-time lifts the Workspace limits",
   "verified": "2026-11-12",
-  "catch": "Mac rail for Claude Code and Codex sessions; free plan, one-time licences.",
+  "catch": "Mac rail for Claude Code and Codex sessions; Rail is free, Workspace has a one-time licence.",
   "best": "Mac users who run several Claude Code or Codex sessions at once and want to see which one is waiting for them, then jump to the right window in one click."
  },
  "ChristianSteven": {
@@ -11275,7 +11285,7 @@
   ],
   "price": "$14.50",
   "price_note": "Basic · per month billed yearly ($174 a year) for 100 clips a month",
-  "verified": "2026-11-17",
+  "verified": "2026-12-24",
   "catch": "Turns long videos into short clips; free on 1 video, paid from $14.50.",
   "coupon": {
    "code": "UMAYPTTB",
@@ -11445,9 +11455,9 @@
     "free_tier"
    ]
   ],
-  "price": "$10.59",
+  "price": "$16",
   "price_note": "Core · monthly billing at 10,000 credits",
-  "verified": "2026-12-07",
+  "verified": "2026-12-24",
   "catch": "Visual automation for connecting apps. The Free plan includes 1,000 credits a month.",
   "best": "Small and mid-sized teams that want to connect several apps and AI steps in a visual builder, with branching logic, and are happy to watch a credit meter."
  },

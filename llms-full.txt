@@ -297,7 +297,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Vanity Number
 - Review: https://zerotouchsupport.com/vanity-number-review.html
 - Hands-on: tested by us on 2026-11-18. Measured 2026-11-18: Text we checked: "(603) DENTIST, Hinsdale, New Hampshire, $3,000.00". What we saw: A local search for DENTIST gave one number, (603) DENTIST in Hinsdale, New Hampshire, at $3,000.00, a one-time price. Our…
-- Verdict: Vanity Number: Double-repeater VIP numbers were listed at $2,000 to $3,000. Refunds are not possible, and not every carrier accepts every number.
+- Verdict: Vanity Number: Double-repeater VIP numbers were listed at $2,000 to $3,000. The sale is final once the number is active on your carrier account.
 - Price: (price re-verified 2026-12-02 on the vanitynumber.com home page: numbers from $99.99, the price bands, on-sale listings at $199.99 and $200, VIP listings at $2,000 to $3,000 and the 30% off banner unchanged; the FAQ page was not re-opened) (read 2026-10-11 on vanitynumber.com and its FAQ page, USD) VanityNumber.com sells memorable North American local and toll-free phone numbers as a one-time purchase, not phone…
 
 ## Vida AI
