@@ -1930,8 +1930,8 @@
   "price": "$399",
   "price_note": "from · a month, or $299 a month billed annually ($3,588/yr)",
   "verified": "2026-11-26",
-  "catch": "The meter is tested users, and it keeps running: blow past your monthly allowance and overuse blocks land at $399-699 unless you switch overuse off, and even then usage above 120% of the quota is billed, and every extra custom domain is $1,000 a year.",
-  "best": "CRO teams running serious A/B and multivariate testing who want a privacy-first, GDPR-friendly alternative to the big experimentation suites."
+  "catch": "The meter is tested users, and it keeps running: blow past your monthly allowance and overuse blocks land at $399-699 unless you switch overuse off, and even then usage above 120% of the quota is billed, and custom domains only start on Pro, at $1,000 a year for each one beyond the first.",
+  "best": "CRO teams running serious A/B testing (multivariate tests start on Pro) who want a privacy-first, GDPR-friendly alternative to the big experimentation suites."
  },
  "CrankWheel": {
   "flags": [
@@ -10542,8 +10542,8 @@
     "addons_extra"
    ]
   ],
-  "verified": "2026-11-06",
-  "catch": "Priced in CHF; only a 3-day trial.",
+  "verified": "2026-12-24",
+  "catch": "Only a 3-day trial, with rank tracking locked.",
   "best": "Site owners and small agencies that want AI-written SEO articles, rank tracking and AI-search visibility reports in one subscription with auto-publishing."
  },
  "SendHQ": {
@@ -11326,8 +11326,8 @@
    ]
   ],
   "price": "$14",
-  "price_note": "Advanced · per month, 7-day free trial",
-  "verified": "2026-11-17",
+  "price_note": "Pro · per month, 7-day free trial",
+  "verified": "2026-12-24",
   "catch": "Video stories for Shopify stores; free for 10 videos, paid from $14.",
   "best": "Small Shopify stores with product videos that want Instagram-style stories, shoppable clips and a lead form without custom code."
  },
