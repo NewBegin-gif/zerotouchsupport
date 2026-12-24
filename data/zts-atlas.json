@@ -4,7 +4,7 @@
   "source": "https://aibuildermarketplace.com/data/",
   "license": "CC BY 4.0",
   "tools": 59,
-  "flags": 128,
+  "flags": 127,
   "note": "A slice of the AIBuilder Marketplace open dataset: the tools covered on zerotouchsupport.com. Every flag carries the dossier sentence it rests on."
  },
  "tools": [
@@ -321,43 +321,43 @@
    "entry_price": "€25",
    "entry_price_terms": "Starter · per user per month on annual billing",
    "pricing_status": "public",
-   "price_note": "Starter €25, Essential €29 and Expert €49 per user/mo on annual billing, or €34, €39 and €69 billed monthly, and Expert needs at least 3 licences (re-verified 2026-10-06 and 2026-11-11). The Lite plan we listed earlier (€19 annual, €27 monthly) no longer appears on the pricing page on 11 November 2026. Customers billed in the United States or Canada also pay a Compliance and Administrative Cost Recovery Fee of 11% of the software subscription (Canada from 2 December 2026). The toggle promises 'save 3+ months (≈ 30% off)'; on those figures annual billing saves 25.6% on Essential, 26.5% on Starter and 29.0% on Expert, between three and four months of the monthly fee. The add-ons are where the bill grows: Power Dialer €15 per user/mo (already included in Expert), Parallel Dialer €39 per user/mo, AI Conversation Intelligence €9 per user/mo. AI voice agents are separate subscriptions: the add-on card lists them from €99/mo with 200 minutes (on 6 October 2026 the AI Receptionist card itself showed €0 with 50 minutes free in the first month), AI Specialist €349/mo with 1,000 minutes, and above 10,000 minutes a month custom pricing CloudTalk advertises as low as €0.15 per minute. There is a 14-day trial that includes 50 AI voice agent minutes. Note the page quotes us in euros from an EU address while the same page carries a $99 figure for the same AI bundle. CloudTalk told us on 31 August 2026 that this is deliberate rather than a display error: they hold the same number in both currencies instead of converting at the exchange rate, so €99 and $99 buy the same bundle. Confirm the currency at your own checkout.",
+   "price_note": "Starter €25, Essential €29 and Expert €49 per user/mo on annual billing, or €34, €39 and €69 billed monthly, and Expert needs at least 3 licences (re-verified 2026-12-23). The Lite plan we listed earlier (€19 annual, €27 monthly) no longer appears on the pricing page (missing on 11 November 2026 and on 23 December 2026). Customers billed in the United States or Canada also pay a Compliance and Administrative Cost Recovery Fee of 11% of the software subscription (Canada from 2 December 2026). The toggle promises 'save 3+ months (≈ 30% off)'; on those figures annual billing saves 25.6% on Essential, 26.5% on Starter and 29.0% on Expert, between three and four months of the monthly fee. The add-ons are where the bill grows: Power Dialer €15 per user/mo (already included in Expert), Parallel Dialer €39 per user/mo, AI Conversation Intelligence from €9 per user/mo. AI voice agents are separate subscriptions: the add-on card lists them from €99/mo with 200 minutes (on 6 October 2026 the AI Receptionist card itself showed €0 with 50 minutes free in the first month), AI Specialist from €399/mo billed annually (€499 monthly) with 1,500 minutes (read 23 December 2026), and above 10,000 minutes a month custom pricing CloudTalk advertises as low as €0.15 per minute. There is a 14-day trial, and the AI Receptionist comes with 50 free minutes once. Note the page quotes us in euros from an EU address while the same page carries a $99 figure for the same AI bundle. CloudTalk told us on 31 August 2026 that this is deliberate rather than a display error: they hold the same number in both currencies instead of converting at the exchange rate, so €99 and $99 buy the same bundle. Confirm the currency at your own checkout.",
    "flags": [
     {
      "flag": "per_seat",
-     "evidence": "Starter €25, Essential €29 and Expert €49 per user/mo on annual billing, or €34, €39 and €69 billed monthly, and Expert needs at least 3 licences (re-verified 2026-10-06 and 2026-11-11).",
+     "evidence": "Starter €25, Essential €29 and Expert €49 per user/mo on annual billing, or €34, €39 and €69 billed monthly, and Expert needs at least 3 licences (re-verified 2026-12-23).",
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-11"
+     "verified_at": "2026-12-23"
     },
     {
      "flag": "usage_metered",
-     "evidence": "AI voice agents are separate subscriptions: the add-on card lists them from €99/mo with 200 minutes (on 6 October 2026 the AI Receptionist card itself showed €0 with 50 minutes free in the first month), AI Specialist €349/mo with 1,000 minutes, and above 10,000 minutes a month custom pricing CloudTalk advertises as low as €0.15 per minute.",
+     "evidence": "AI voice agents are separate subscriptions: the add-on card lists them from €99/mo with 200 minutes (on 6 October 2026 the AI Receptionist card itself showed €0 with 50 minutes free in the first month), AI Specialist from €399/mo billed annually (€499 monthly) with 1,500 minutes (read 23 December 2026), and above 10,000 minutes a month custom pricing CloudTalk advertises as low as €0.15 per minute.",
      "evidence_excerpt": "AI voice agents are separate subscriptions: the add-on card lists them from €99/mo with 200 minutes (on 6 October 2026 the AI Receptionist card itself showed €0 with 50 minutes free in the first mont…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-11"
+     "verified_at": "2026-12-23"
     },
     {
      "flag": "addons_extra",
-     "evidence": "AI voice agents are separate subscriptions: the add-on card lists them from €99/mo with 200 minutes (on 6 October 2026 the AI Receptionist card itself showed €0 with 50 minutes free in the first month), AI Specialist €349/mo with 1,000 minutes, and above 10,000 minutes a month custom pricing CloudTalk advertises as low as €0.15 per minute.",
+     "evidence": "AI voice agents are separate subscriptions: the add-on card lists them from €99/mo with 200 minutes (on 6 October 2026 the AI Receptionist card itself showed €0 with 50 minutes free in the first month), AI Specialist from €399/mo billed annually (€499 monthly) with 1,500 minutes (read 23 December 2026), and above 10,000 minutes a month custom pricing CloudTalk advertises as low as €0.15 per minute.",
      "evidence_excerpt": "AI voice agents are separate subscriptions: the add-on card lists them from €99/mo with 200 minutes (on 6 October 2026 the AI Receptionist card itself showed €0 with 50 minutes free in the first mont…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-11"
+     "verified_at": "2026-12-23"
     },
     {
      "flag": "annual_lock",
-     "evidence": "Starter €25, Essential €29 and Expert €49 per user/mo on annual billing, or €34, €39 and €69 billed monthly, and Expert needs at least 3 licences (re-verified 2026-10-06 and 2026-11-11).",
+     "evidence": "Starter €25, Essential €29 and Expert €49 per user/mo on annual billing, or €34, €39 and €69 billed monthly, and Expert needs at least 3 licences (re-verified 2026-12-23).",
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-11"
+     "verified_at": "2026-12-23"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-11",
+   "price_verified_at": "2026-12-23",
    "first_observed_at": null
   },
   {
@@ -625,7 +625,7 @@
    "entry_price": "$19",
    "entry_price_terms": "per agent a month billed annually ($23 monthly)",
    "pricing_status": "public",
-   "price_note": "Read 1 Sep 2026 and re-read 16 Oct 2026 and 17 Nov 2026 on freshworks.com/live-chat-software/pricing/ (USD, both the Annually and Monthly views). Free is $0 for up to 10 agents. Per agent per month: Growth $19 billed annually or $23 monthly, Pro $49 or $59, Enterprise $79 or $95. Freddy AI is a separate bill, and both rates are published: the Freddy AI Copilot add-on is $29/agent/mo billed annually ($35 monthly), and Freddy AI Agent sessions cost $49 per 100 sessions beyond the 500 complimentary sessions each paid account receives once. Other add-ons on the same page: Freshcaller at $15/$39/$69 per agent per month annually ($18/$47/$83 monthly) on Growth/Pro/Enterprise, campaign contacts at $100, connector app tasks at $80, and day passes at $2/$7/$12.",
+   "price_note": "Re-read 23 December 2026 on freshworks.com/live-chat-software/pricing/ (USD): the plan list shows Growth, Pro and Enterprise. A free plan is not in that list, while the page description and the FAQ data still mention one. Per agent per month: Growth $19 billed annually or $23 monthly, Pro $49 or $59, Enterprise $79 or $95. Freddy AI is a separate bill, and both rates are published: the Freddy AI Copilot add-on is $29/agent/mo billed annually ($35 monthly), and Freddy AI Agent sessions cost $49 per 100 sessions beyond the 500 complimentary sessions each paid account receives once. Other add-ons on the same page: Freshcaller at $15/$39/$69 per agent per month annually ($18/$47/$83 monthly) on Growth/Pro/Enterprise, campaign contacts at $100, connector app tasks at $80, and day passes at $2/$7/$12.",
    "flags": [
     {
      "flag": "per_seat",
@@ -633,7 +633,7 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-17"
+     "verified_at": "2026-12-23"
     },
     {
      "flag": "addons_extra",
@@ -641,19 +641,11 @@
      "evidence_excerpt": "Freddy AI is a separate bill, and both rates are published: the Freddy AI Copilot add-on is $29/agent/mo billed annually ($35 monthly), and Freddy AI Agent sessions cost $49 per 100 sessions beyond t…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-17"
-    },
-    {
-     "flag": "free_tier",
-     "evidence": "Free is $0 for up to 10 agents.",
-     "evidence_excerpt": null,
-     "source_url": null,
-     "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-17"
+     "verified_at": "2026-12-23"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-17",
+   "price_verified_at": "2026-12-23",
    "first_observed_at": null
   },
   {
