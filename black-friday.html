@@ -301,7 +301,7 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
   var search=document.getElementById('dealsearch'),sel=document.getElementById('dealcat');
   var status=document.getElementById('dealstatus'),reset=document.getElementById('dealreset'),empty=document.getElementById('dealempty');
   var st={q:'',g:'',cat:''};
-  // Een aanbod met een harde einddatum verdwijnt op het tijdstip zelf, ook als de pagina niet opnieuw gebouwd is.
+  // An offer with a fixed end date disappears at that moment, even if the page has not been rebuilt.
   var nu=Date.now();
   cards.forEach(function(c){var e=c.getAttribute('data-expires');if(e&&Date.parse(e)<nu){c.setAttribute('data-verlopen','1');}});
   function past(c,g){
