@@ -171,7 +171,7 @@
     "annual_lock"
    ]
   ],
-  "price": "€7.25",
+  "price": "€7.95",
   "price_note": "from · a month billed yearly",
   "verified": "2026-12-17",
   "catch": "AhaSlides runs regional pricing: the number on the pricing page depends on where you browse from, so any review quoting one price (including ours) may not match yours.",
@@ -7572,7 +7572,7 @@
    ]
   ],
   "price": "$30",
-  "price_note": "from · per user a month, or $25 billed annually",
+  "price_note": "from · per user per month",
   "verified": "2026-11-15",
   "catch": "The pitch is unusually bold: an AI that learns your business the way a great employee would, finds the constraint keeping you stuck, and helps you solve it.",
   "best": "Hands-on entrepreneurs and small-business owners buried in operational detail who want AI that learns their specific business and helps surface what's actually holding it back: explicitly not enterprise software.",
@@ -8961,7 +8961,7 @@
   "price": "$0.13",
   "price_note": "Scale · per member, per month",
   "verified": "2026-12-23",
-  "catch": "You pay $0.13 a month for every member beyond the first 10, so a large free loyalty tier can cost more than the paid tiers earn; the listing does not say whether free members count.",
+  "catch": "You pay $0.13 a month for every member beyond the first 10, so a large free loyalty tier can cost more than the paid tiers earn: free members count too.",
   "best": "Shopify stores that want a paid or free membership with store credit, member pricing, free shipping, gated products and checkout."
  },
  "Bold Upsell": {
@@ -10527,8 +10527,8 @@
   "price": "$19",
   "price_note": "Starter · Starter billed monthly, shown with a dollar sign…",
   "verified": "2026-11-06",
-  "catch": "Yearly prices not published; no currency named.",
-  "best": "Solo creators, small brands and agencies that want scheduling, a shared DMs and comments inbox and AI auto-replies across six platforms for under $100 a month."
+  "catch": "Yearly prices only shown in the app; no currency named.",
+  "best": "Solo creators, small brands and agencies that want scheduling, a shared DMs and comments inbox and AI auto-replies across seven platforms for under $100 a month."
  },
  "RankBolt": {
   "flags": [
@@ -10890,7 +10890,7 @@
   "price": "$19.99",
   "price_note": "Starter · Standard monthly prices",
   "verified": "2026-11-11",
-  "catch": "Local-first prospecting desktop app; early access, from $19.99 a month.",
+  "catch": "Site showed only Coming Soon on 25 Dec 2026; no plan to buy that day.",
   "best": "Owner-operators and small teams who want a local-first desktop tool for finding prospects, tracking outreach and moving them through a pipeline."
  },
  "RankSlide": {
@@ -11474,9 +11474,9 @@
     "per_seat"
    ],
    [
-    "📅",
-    "Annual commit",
-    "annual_lock"
+    "🧩",
+    "Add-ons extra",
+    "addons_extra"
    ],
    [
     "🆓",
@@ -11484,8 +11484,8 @@
     "free_tier"
    ]
   ],
-  "price": "$4.99",
-  "price_note": "Solo · per month",
+  "price": "$8",
+  "price_note": "Blue · per month for 2 devices",
   "verified": "2026-11-18",
   "catch": "Local guard for AI coding agents; free tier, paid cloud plans from $4.99.",
   "best": "Developers and small teams who run coding agents such as Claude Code, Codex or Cursor on their own machines and want risky actions paused before they run."
@@ -11839,17 +11839,10 @@
   "best": "Small teams that run many automations and want to pay per external task instead of per step, with free internal steps."
  },
  "Reviewers.com": {
-  "flags": [
-   [
-    "🆓",
-    "Free tier",
-    "free_tier"
-   ]
-  ],
-  "price": "$150",
-  "price_note": "One campaign · per month, One campaign of up to 10 items $150 on reviewers.com, read 28 November…",
+  "price": "$200",
+  "price_note": "One campaign · paid once for one campaign of up to 10 items, no subscription",
   "verified": "2026-11-28",
-  "catch": "Shopify app that gets video reviews from real buyers; the first campaign of up to 10 videos is free, then $150 a month.",
+  "catch": "Shopify app that gets video reviews from real buyers; the first campaign of up to 10 videos is free, then $200 once per campaign.",
   "best": "Shopify brands that want video reviews from US shoppers and are ready to give the product away."
  },
  "Guideflow": {
