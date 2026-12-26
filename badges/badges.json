@@ -36,14 +36,15 @@
   "badge_svg": "https://zerotouchsupport.com/badges/cloudtalk.svg",
   "badge_page": "https://zerotouchsupport.com/badges/#cloudtalk",
   "tested_on": "2026-10-24",
-  "signup_blocked": false,
+  "signup_blocked": true,
   "lines": [
+   "Stopped at sign-up; details in the review",
    "Vendor claims checked: 2",
    "1 confirmed · 1 contradicted",
    "Data export: route checked, file not opened"
   ],
-  "alt": "CloudTalk hands-on test by ZeroTouch Support, 24 Oct 2026: Vendor claims checked 2; 1 confirmed · 1 contradicted; Data export: route checked, file not opened",
-  "snippet": "<a href=\"https://zerotouchsupport.com/cloudtalk-review.html\"><img src=\"https://zerotouchsupport.com/badges/cloudtalk.svg\" width=\"340\" height=\"115\" alt=\"CloudTalk hands-on test by ZeroTouch Support, 24 Oct 2026: Vendor claims checked 2; 1 confirmed · 1 contradicted; Data export: route checked, file not opened\"></a>"
+  "alt": "CloudTalk sign-up attempt by ZeroTouch Support, 24 Oct 2026: Stopped at sign-up; details in the review; Vendor claims checked 2; 1 confirmed · 1 contradicted; Data export: route checked, file not opened",
+  "snippet": "<a href=\"https://zerotouchsupport.com/cloudtalk-review.html\"><img src=\"https://zerotouchsupport.com/badges/cloudtalk.svg\" width=\"340\" height=\"132\" alt=\"CloudTalk sign-up attempt by ZeroTouch Support, 24 Oct 2026: Stopped at sign-up; details in the review; Vendor claims checked 2; 1 confirmed · 1 contradicted; Data export: route checked, file not opened\"></a>"
  },
  {
   "slug": "cloze",
@@ -68,12 +69,12 @@
   "badge_svg": "https://zerotouchsupport.com/badges/cometchat.svg",
   "badge_page": "https://zerotouchsupport.com/badges/#cometchat",
   "tested_on": "2026-10-23",
-  "signup_blocked": false,
+  "signup_blocked": true,
   "lines": [
-   "No claim or export checks recorded"
+   "Stopped at sign-up; details in the review"
   ],
-  "alt": "CometChat hands-on test by ZeroTouch Support, 23 Oct 2026: No claim or export checks recorded",
-  "snippet": "<a href=\"https://zerotouchsupport.com/cometchat-review.html\"><img src=\"https://zerotouchsupport.com/badges/cometchat.svg\" width=\"340\" height=\"81\" alt=\"CometChat hands-on test by ZeroTouch Support, 23 Oct 2026: No claim or export checks recorded\"></a>"
+  "alt": "CometChat sign-up attempt by ZeroTouch Support, 23 Oct 2026: Stopped at sign-up; details in the review",
+  "snippet": "<a href=\"https://zerotouchsupport.com/cometchat-review.html\"><img src=\"https://zerotouchsupport.com/badges/cometchat.svg\" width=\"340\" height=\"81\" alt=\"CometChat sign-up attempt by ZeroTouch Support, 23 Oct 2026: Stopped at sign-up; details in the review\"></a>"
  },
  {
   "slug": "eazychat",
@@ -113,14 +114,15 @@
   "badge_svg": "https://zerotouchsupport.com/badges/gorgias.svg",
   "badge_page": "https://zerotouchsupport.com/badges/#gorgias",
   "tested_on": "2026-11-17",
-  "signup_blocked": false,
+  "signup_blocked": true,
   "lines": [
+   "Stopped at sign-up; details in the review",
    "Vendor claims checked: 4",
    "2 confirmed · 2 not testable",
    "Data export: route checked, file not opened"
   ],
-  "alt": "Gorgias hands-on test by ZeroTouch Support, 17 Nov 2026: Vendor claims checked 4; 2 confirmed · 2 not testable; Data export: route checked, file not opened",
-  "snippet": "<a href=\"https://zerotouchsupport.com/gorgias-review.html\"><img src=\"https://zerotouchsupport.com/badges/gorgias.svg\" width=\"340\" height=\"115\" alt=\"Gorgias hands-on test by ZeroTouch Support, 17 Nov 2026: Vendor claims checked 4; 2 confirmed · 2 not testable; Data export: route checked, file not opened\"></a>"
+  "alt": "Gorgias sign-up attempt by ZeroTouch Support, 17 Nov 2026: Stopped at sign-up; details in the review; Vendor claims checked 4; 2 confirmed · 2 not testable; Data export: route checked, file not opened",
+  "snippet": "<a href=\"https://zerotouchsupport.com/gorgias-review.html\"><img src=\"https://zerotouchsupport.com/badges/gorgias.svg\" width=\"340\" height=\"132\" alt=\"Gorgias sign-up attempt by ZeroTouch Support, 17 Nov 2026: Stopped at sign-up; details in the review; Vendor claims checked 4; 2 confirmed · 2 not testable; Data export: route checked, file not opened\"></a>"
  },
  {
   "slug": "help-scout",
@@ -143,14 +145,15 @@
   "badge_svg": "https://zerotouchsupport.com/badges/helpcenter.svg",
   "badge_page": "https://zerotouchsupport.com/badges/#helpcenter",
   "tested_on": "2026-11-17",
-  "signup_blocked": false,
+  "signup_blocked": true,
   "lines": [
+   "Stopped at sign-up; details in the review",
    "Vendor claims checked: 6",
    "3 confirmed · 3 not testable",
    "Data export: route checked, file not opened"
   ],
-  "alt": "HelpCenter hands-on test by ZeroTouch Support, 17 Nov 2026: Vendor claims checked 6; 3 confirmed · 3 not testable; Data export: route checked, file not opened",
-  "snippet": "<a href=\"https://zerotouchsupport.com/helpcenter-review.html\"><img src=\"https://zerotouchsupport.com/badges/helpcenter.svg\" width=\"340\" height=\"115\" alt=\"HelpCenter hands-on test by ZeroTouch Support, 17 Nov 2026: Vendor claims checked 6; 3 confirmed · 3 not testable; Data export: route checked, file not opened\"></a>"
+  "alt": "HelpCenter sign-up attempt by ZeroTouch Support, 17 Nov 2026: Stopped at sign-up; details in the review; Vendor claims checked 6; 3 confirmed · 3 not testable; Data export: route checked, file not opened",
+  "snippet": "<a href=\"https://zerotouchsupport.com/helpcenter-review.html\"><img src=\"https://zerotouchsupport.com/badges/helpcenter.svg\" width=\"340\" height=\"132\" alt=\"HelpCenter sign-up attempt by ZeroTouch Support, 17 Nov 2026: Stopped at sign-up; details in the review; Vendor claims checked 6; 3 confirmed · 3 not testable; Data export: route checked, file not opened\"></a>"
  },
  {
   "slug": "intercom",
@@ -223,14 +226,15 @@
   "badge_svg": "https://zerotouchsupport.com/badges/orateur.svg",
   "badge_page": "https://zerotouchsupport.com/badges/#orateur",
   "tested_on": "2026-11-17",
-  "signup_blocked": false,
+  "signup_blocked": true,
   "lines": [
+   "Stopped at sign-up; details in the review",
    "Vendor claims checked: 6",
    "3 confirmed · 1 contradicted · 2 not comparable",
    "Data export: route checked, file not opened"
   ],
-  "alt": "Orateur hands-on test by ZeroTouch Support, 17 Nov 2026: Vendor claims checked 6; 3 confirmed · 1 contradicted · 2 not comparable; Data export: route checked, file not opened",
-  "snippet": "<a href=\"https://zerotouchsupport.com/orateur-review.html\"><img src=\"https://zerotouchsupport.com/badges/orateur.svg\" width=\"340\" height=\"115\" alt=\"Orateur hands-on test by ZeroTouch Support, 17 Nov 2026: Vendor claims checked 6; 3 confirmed · 1 contradicted · 2 not comparable; Data export: route checked, file not opened\"></a>"
+  "alt": "Orateur sign-up attempt by ZeroTouch Support, 17 Nov 2026: Stopped at sign-up; details in the review; Vendor claims checked 6; 3 confirmed · 1 contradicted · 2 not comparable; Data export: route checked, file not opened",
+  "snippet": "<a href=\"https://zerotouchsupport.com/orateur-review.html\"><img src=\"https://zerotouchsupport.com/badges/orateur.svg\" width=\"340\" height=\"132\" alt=\"Orateur sign-up attempt by ZeroTouch Support, 17 Nov 2026: Stopped at sign-up; details in the review; Vendor claims checked 6; 3 confirmed · 1 contradicted · 2 not comparable; Data export: route checked, file not opened\"></a>"
  },
  {
   "slug": "quo",
@@ -239,14 +243,15 @@
   "badge_svg": "https://zerotouchsupport.com/badges/quo.svg",
   "badge_page": "https://zerotouchsupport.com/badges/#quo",
   "tested_on": "2026-11-19",
-  "signup_blocked": false,
+  "signup_blocked": true,
   "lines": [
+   "Stopped at sign-up; details in the review",
    "Vendor claims checked: 4",
    "3 confirmed · 1 not testable",
    "Data export: route checked, file not opened"
   ],
-  "alt": "Quo hands-on test by ZeroTouch Support, 19 Nov 2026: Vendor claims checked 4; 3 confirmed · 1 not testable; Data export: route checked, file not opened",
-  "snippet": "<a href=\"https://zerotouchsupport.com/quo-review.html\"><img src=\"https://zerotouchsupport.com/badges/quo.svg\" width=\"340\" height=\"115\" alt=\"Quo hands-on test by ZeroTouch Support, 19 Nov 2026: Vendor claims checked 4; 3 confirmed · 1 not testable; Data export: route checked, file not opened\"></a>"
+  "alt": "Quo sign-up attempt by ZeroTouch Support, 19 Nov 2026: Stopped at sign-up; details in the review; Vendor claims checked 4; 3 confirmed · 1 not testable; Data export: route checked, file not opened",
+  "snippet": "<a href=\"https://zerotouchsupport.com/quo-review.html\"><img src=\"https://zerotouchsupport.com/badges/quo.svg\" width=\"340\" height=\"132\" alt=\"Quo sign-up attempt by ZeroTouch Support, 19 Nov 2026: Stopped at sign-up; details in the review; Vendor claims checked 4; 3 confirmed · 1 not testable; Data export: route checked, file not opened\"></a>"
  },
  {
   "slug": "respond-io",
@@ -255,14 +260,15 @@
   "badge_svg": "https://zerotouchsupport.com/badges/respond-io.svg",
   "badge_page": "https://zerotouchsupport.com/badges/#respond-io",
   "tested_on": "2026-10-31",
-  "signup_blocked": false,
+  "signup_blocked": true,
   "lines": [
+   "Stopped at sign-up; details in the review",
    "Vendor claims checked: 3",
    "2 confirmed · 1 not testable",
    "Data export: file opened, re-import not tested"
   ],
-  "alt": "respond.io hands-on test by ZeroTouch Support, 31 Oct 2026: Vendor claims checked 3; 2 confirmed · 1 not testable; Data export: file opened, re-import not tested",
-  "snippet": "<a href=\"https://zerotouchsupport.com/respond-io-review.html\"><img src=\"https://zerotouchsupport.com/badges/respond-io.svg\" width=\"340\" height=\"115\" alt=\"respond.io hands-on test by ZeroTouch Support, 31 Oct 2026: Vendor claims checked 3; 2 confirmed · 1 not testable; Data export: file opened, re-import not tested\"></a>"
+  "alt": "respond.io sign-up attempt by ZeroTouch Support, 31 Oct 2026: Stopped at sign-up; details in the review; Vendor claims checked 3; 2 confirmed · 1 not testable; Data export: file opened, re-import not tested",
+  "snippet": "<a href=\"https://zerotouchsupport.com/respond-io-review.html\"><img src=\"https://zerotouchsupport.com/badges/respond-io.svg\" width=\"340\" height=\"132\" alt=\"respond.io sign-up attempt by ZeroTouch Support, 31 Oct 2026: Stopped at sign-up; details in the review; Vendor claims checked 3; 2 confirmed · 1 not testable; Data export: file opened, re-import not tested\"></a>"
  },
  {
   "slug": "salesmessage",
