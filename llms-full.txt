@@ -262,7 +262,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://zerotouchsupport.com/textline-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Textline: Add-on message credits $0.03 each, bought in advance; backup message credits $0.04 each. Two costs are easy to miss and both are monthly.
-- Price: (price re-verified 2026-08-31 against the vendor's own pricing page, read from a European exit) Amounts unchanged since 2026-08-01. Add-on message credits $0.03 each, bought in advance; backup message credits $0.04 each, Textline's automatic fallback when you run out mid-conversation.
+- Price: (price re-verified 2026-08-31 against the vendor's own pricing page, read from a European exit) Amounts unchanged since 2026-08-01. Add-on message credits $0.03 each, bought in advance; backup message credits $0.04 each, bought automatically when your balance dips below the minimum threshold you set (read 26 December 2026).
 
 ## Tidio
 - Review: https://zerotouchsupport.com/tidio-review.html
