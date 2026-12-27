@@ -8503,7 +8503,7 @@
   ],
   "price": "$29",
   "price_note": "Pro · per month for the automated AI fixes, rank tracking and the enrichment…",
-  "verified": "2026-11-11",
+  "verified": "2026-12-27",
   "catch": "The budget behind the AI fixes is not published.",
   "best": "Shopify merchants who want to know how complete their catalogue data is for AI shopping agents and are willing to test an early tool."
  },
@@ -10821,7 +10821,7 @@
   ],
   "price": "$9",
   "price_note": "from · a month, $49 a year (1-day trial) or $99 once",
-  "verified": "2026-11-10",
+  "verified": "2026-12-27",
   "catch": "Free Pinterest stats in your browser; the yearly plan has only a 1-day trial.",
   "best": "Pinterest bloggers, Etsy and Shopify sellers and social media managers who want to see which pins perform before they create their own."
  },
@@ -10833,12 +10833,12 @@
     "addons_extra"
    ]
   ],
-  "verified": "2026-11-10",
+  "verified": "2026-12-27",
   "catch": "Hourly bare metal and VPS; spot servers have no SLA.",
   "best": "Developers and small teams who want a single-tenant bare-metal or KVM server billed by the hour, with root access, in European data centres."
  },
  "LocalTry": {
-  "verified": "2026-11-10",
+  "verified": "2026-12-27",
   "catch": "CRM with AI; card needed for the trial.",
   "best": "Small service businesses and agencies that want customers, jobs, invoices, reviews and marketing in one CRM and would like to connect their own AI tool."
  },
@@ -10871,7 +10871,7 @@
   ],
   "price": "$19",
   "price_note": "Pro monthly · Pro billed monthly, cancel any time",
-  "verified": "2026-11-10",
+  "verified": "2026-12-27",
   "catch": "After Effects plugin for UI animation; free plan, Pro $19 a month.",
   "best": "Motion designers and product designers who animate interface screens in After Effects and want to bring Figma frames in and let Claude help build the scenes."
  },
@@ -12500,5 +12500,24 @@
   "verified": "2026-12-26",
   "catch": "Shopify app that collects birthdays and sends a birthday email with a discount code; from $10 a month with a 28 day free trial.",
   "best": "Small Shopify stores that want an automated birthday email with a discount code and are happy to start a 28 day trial to see it."
+ },
+ "Hagl": {
+  "flags": [
+   [
+    "🆓",
+    "Free tier",
+    "free_tier"
+   ]
+  ],
+  "verified": "2026-12-27",
+  "catch": "Shopify app that adds a Make an Offer button with counter offers above a hidden minimum price; no monthly fee, 1% of each sale.",
+  "best": "Shopify stores with higher prices or one off items, where shoppers already ask for a deal and you would rather counter than send one coupon to everyone."
+ },
+ "CS Export Product Images": {
+  "price": "$29",
+  "price_note": "Starter · per month on the Shopify App Store listing, read 27 December…",
+  "verified": "2026-12-27",
+  "catch": "Shopify app that exports all product images as one zip with filters and file naming; free for up to 100 images, then from $29 a month.",
+  "best": "Shopify stores that need all their product photos in one download, for a platform move, a backup of the images or a set for a marketplace or an agency."
  }
 }
