@@ -167,11 +167,12 @@ var __AIBM_GROEN = (location.pathname.indexOf('/marketplace/') === 0) ? '#10b981
           bar.id = 'aibm-cta-bar';
           var common = 'position:fixed;z-index:9998;font-family:system-ui,-apple-system,sans-serif;box-shadow:0 6px 24px rgba(0,0,0,.45)';
           if (isMobile) {
-            bar.style.cssText = common + ';left:0;right:0;bottom:0;background:#0b0f17;border-top:1px solid #2a2f3a;padding:10px 14px;display:flex;align-items:center;gap:10px;transform:translateY(110%);transition:transform .35s ease';
+            bar.style.cssText = common + ';left:0;right:0;bottom:0;background:#FFFFFF;border-top:1px solid #E4E6DF;padding:6px 14px;display:flex;align-items:center;gap:10px;transform:translateY(110%);transition:transform .35s ease';
+            /* 27 dec 2026 (F-782): lange namen knepen de tekstkolom tot 50px; nu de partnerzin boven en de knop eronder */
             bar.innerHTML =
-              '<div style="flex:1;color:#e5e7eb;font-size:12.5px;line-height:1.3"><strong>' + (ALT ? 'Not for you? See ' + tool : tool) + '</strong><br><span style="opacity:.65">Via our partner link · check current pricing</span></div>' +
-              '<a href="' + ctaLink + '" target="_blank" rel="nofollow sponsored noopener" id="aibm-cta-btn" data-loc="sticky" style="background:'+__AIBM_GROEN+';color:#fff;padding:11px 16px;border-radius:8px;text-decoration:none;font-weight:700;font-size:13px;white-space:nowrap">' + btnTxt + '</a>' +
-              '<button id="aibm-cta-x" aria-label="Close" style="background:none;border:none;color:#94a3b8;font-size:24px;line-height:1;min-width:44px;min-height:44px;padding:0;margin-right:-8px;cursor:pointer">×</button>';
+              '<div style="flex:1;min-width:0;color:#0E1A17;font-size:11.5px;line-height:1.3"><span style="opacity:.75">' + (ALT ? 'Not for you? ' : '') + 'Via our partner link · current pricing</span>' +
+              '<a href="' + ctaLink + '" target="_blank" rel="nofollow sponsored noopener" id="aibm-cta-btn" data-loc="sticky" style="display:block;margin-top:3px;text-align:center;background:'+__AIBM_GROEN+';color:#fff;padding:8px 12px;border-radius:8px;text-decoration:none;font-weight:700;font-size:13px;line-height:1.25">' + btnTxt + '</a></div>' +
+              '<button id="aibm-cta-x" aria-label="Close" style="flex:none;background:none;border:none;color:#33403C;font-size:24px;line-height:1;min-width:44px;min-height:44px;padding:0;margin-right:-8px;cursor:pointer">×</button>';
           } else {
             bar.style.cssText = common + ';right:22px;bottom:22px;max-width:330px;background:#0b0f17;border:1px solid #2a2f3a;border-radius:14px;padding:14px 16px;transform:translateY(140%);transition:transform .4s ease';
             bar.innerHTML =
