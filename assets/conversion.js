@@ -171,17 +171,17 @@ var __AIBM_GROEN = (location.pathname.indexOf('/marketplace/') === 0) ? '#10b981
             /* 27 dec 2026 (F-782): lange namen knepen de tekstkolom tot 50px; nu de partnerzin boven en de knop eronder */
             bar.innerHTML =
               '<div style="flex:1;min-width:0;color:#0E1A17;font-size:11.5px;line-height:1.3"><span style="opacity:.75">' + (ALT ? 'Not for you? ' : '') + 'Via our partner link · current pricing</span>' +
-              '<a href="' + ctaLink + '" target="_blank" rel="nofollow sponsored noopener" id="aibm-cta-btn" data-loc="sticky" style="display:block;margin-top:3px;text-align:center;background:'+__AIBM_GROEN+';color:#fff;padding:8px 12px;border-radius:8px;text-decoration:none;font-weight:700;font-size:13px;line-height:1.25">' + btnTxt + '</a></div>' +
+              '<a href="' + ctaLink + '" target="_blank" rel="nofollow sponsored noopener" id="aibm-cta-btn" data-loc="sticky" style="display:flex;align-items:center;justify-content:center;min-height:44px;box-sizing:border-box;margin-top:3px;text-align:center;background:'+__AIBM_GROEN+';color:#fff;padding:8px 12px;border-radius:8px;text-decoration:none;font-weight:700;font-size:13px;line-height:1.25">' + btnTxt + '</a></div>' +
               '<button id="aibm-cta-x" aria-label="Close" style="flex:none;background:none;border:none;color:#33403C;font-size:24px;line-height:1;min-width:44px;min-height:44px;padding:0;margin-right:-8px;cursor:pointer">×</button>';
           } else {
             bar.style.cssText = common + ';right:22px;bottom:22px;max-width:330px;background:#0b0f17;border:1px solid #2a2f3a;border-radius:14px;padding:14px 16px;transform:translateY(140%);transition:transform .4s ease';
             bar.innerHTML =
               '<button id="aibm-cta-x" aria-label="Dismiss" style="position:absolute;top:6px;right:9px;background:none;border:none;color:#64748b;font-size:18px;line-height:1;cursor:pointer">×</button>' +
               '<div style="color:#e5e7eb;font-size:13px;line-height:1.4;margin-bottom:10px">' + (ALT ? '<strong>Not for you?</strong> See ' + tool + ' instead.' : '<strong>' + tool + '</strong> — ready to try it?') + '<br><span style="opacity:.6;font-size:12px">Our partner link · see current pricing</span></div>' +
-              '<a href="' + ctaLink + '" target="_blank" rel="nofollow sponsored noopener" id="aibm-cta-btn" data-loc="sticky" style="display:block;text-align:center;background:'+__AIBM_GROEN+';color:#fff;padding:11px 16px;border-radius:9px;text-decoration:none;font-weight:700;font-size:13.5px">' + btnTxt + '</a>';
+              '<a href="' + ctaLink + '" target="_blank" rel="nofollow sponsored noopener" id="aibm-cta-btn" data-loc="sticky" style="display:flex;align-items:center;justify-content:center;min-height:44px;box-sizing:border-box;text-align:center;background:'+__AIBM_GROEN+';color:#fff;padding:11px 16px;border-radius:9px;text-decoration:none;font-weight:700;font-size:13.5px">' + btnTxt + '</a>';
           }
           document.body.appendChild(bar);
-          if (isMobile) document.body.style.paddingBottom = '78px';
+          if (isMobile) document.body.style.paddingBottom = '90px';
           // Inschuiven nadat de bezoeker iets gelezen heeft (scroll of korte delay)
           var shown = false;
           function reveal(){ if (shown) return; shown = true; bar.style.transform = 'translateY(0)'; }
