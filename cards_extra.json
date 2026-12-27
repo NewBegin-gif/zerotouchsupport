@@ -107,8 +107,8 @@
   ],
   "price": "$49",
   "price_note": "from · per month (read 26 December 2026)",
-  "verified": "2026-12-03",
-  "catch": "The honest math is 10% of the ad spend Adwisely manages, with the monthly minimum as a floor rather than a fee on top: on Self-Serve you pay $49 up to $500 of spend, $499 at $5,000, and never more than $3,049 a month (read 25 December 2026).",
+  "verified": "2026-12-26",
+  "catch": "The honest math on Self-Serve is $49 a month, which covers the first $500 of ad spend, plus 10% of everything above it: $49 up to $500 of spend, $499 at $5,000, and never more than $3,049 a month (read 26 December 2026).",
   "best": "E-commerce stores (Shopify, WooCommerce, BigCommerce) that want automated, largely hands-off retargeting and prospecting ads on Meta and Google."
  },
  "AfterSell": {
@@ -1306,7 +1306,7 @@
   ],
   "price": "$79",
   "price_note": "from · per seat a month (500 credits/mo, billed monthly)",
-  "verified": "2026-11-07",
+  "verified": "2026-12-26",
   "catch": "Two meters run at once: seats AND credits: the seat price includes a credit allowance (500 a month on Core, 5,000 on AI Employee, read 7 November 2026), and real outbound volume means credit packages on top, so budget past the sticker.",
   "best": "GTM teams that want AI to run outbound end-to-end: prompt-driven prospecting of intent-ready buyers.",
   "pw": "rates withdrawn Nov 2026",
@@ -3900,7 +3900,7 @@
   "price": "$7.99",
   "price_note": "from · per month (10 charts, no watermark)",
   "verified": "2026-11-04",
-  "catch": "The real limit of the free plan is the Kiwi watermark on your storefront; removing it is what the $7.99 buys, and Plus and Ultimate add order-volume charges the listing never quantifies.",
+  "catch": "The real limit of the free plan is the Kiwi watermark on your storefront; removing it is what the $7.99 buys, and Plus and Ultimate add order-volume charges, listed on kiwisizing.com/pricing.",
   "best": "Apparel and accessory stores where sizing drives returns, and that want charts plus an AI fit recommender without building either: 4.7 stars from 1,216 reviews on 19 September 2026 is a strong base, though the recent ones read differently from the aggregate."
  },
  "Kixie": {
@@ -9810,7 +9810,7 @@
   "price": "$29.99",
   "price_note": "Essentials · per month, billed every 30 days through Shopify in USD",
   "verified": "2026-12-05",
-  "catch": "No free plan; the volume ladder above 200 orders is unpublished.",
+  "catch": "No free plan; the price climbs with orders, up to $199.99 on Essentials.",
   "best": "Shopify stores that want a designed cart drawer with one-click add-ons, a reward bar and in-cart upsells."
  },
  "eBillity": {
@@ -10488,7 +10488,7 @@
   ],
   "price": "$49.50",
   "price_note": "Basic · per year, Basic introductory price for the first year, 1 site",
-  "verified": "2026-11-05",
+  "verified": "2026-12-26",
   "catch": "Intro prices renew at double; free version adds 3% payment fee.",
   "best": "WordPress site owners and small agencies that want a drag-and-drop form builder with templates, integrations and payment forms, with no WPForms fee on the higher plans."
  },
@@ -10526,9 +10526,9 @@
  },
  "SocialDesk": {
   "price": "$19",
-  "price_note": "Starter · Starter billed monthly, shown with a dollar sign…",
-  "verified": "2026-11-06",
-  "catch": "Yearly prices only shown in the app; no currency named.",
+  "price_note": "Starter · Starter billed monthly, shown with a dollar sign",
+  "verified": "2026-12-26",
+  "catch": "Yearly prices sit behind the Yearly toggle; the plan cards name no currency.",
   "best": "Solo creators, small brands and agencies that want scheduling across seven platforms, a shared DMs and comments inbox."
  },
  "RankBolt": {
@@ -10721,6 +10721,11 @@
     "renewal_jump"
    ],
    [
+    "🧩",
+    "Add-ons extra",
+    "addons_extra"
+   ],
+   [
     "🆓",
     "Free tier",
     "free_tier"
@@ -10728,7 +10733,7 @@
   ],
   "price": "$2",
   "price_note": "from · per month",
-  "verified": "2026-11-08",
+  "verified": "2026-12-26",
   "catch": "Introductory prices apply to the first period only; renewals bill at the standard rate.",
   "best": "Bloggers, course creators and small publishers whose videos already live on YouTube and who want a branded embed without the YouTube title, logo and suggested videos."
  },
@@ -10797,7 +10802,7 @@
   "best": "Solo creators and small teams who want a desktop video editor with one-click AI subtitles, background removal and noise reduction, without a heavy learning curve."
  },
  "Remote CoWorker": {
-  "verified": "2026-11-09",
+  "verified": "2026-12-26",
   "catch": "Dedicated virtual assistants, quote on request.",
   "best": "Small businesses that want a dedicated remote assistant for admin, support or bookkeeping and are happy to get a quote from a specialist first."
  },
