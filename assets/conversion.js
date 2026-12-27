@@ -350,7 +350,7 @@ var __AIBM_GROEN = (location.pathname.indexOf('/marketplace/') === 0) ? '#10b981
     b.id='aibm-consent';
     var bot=(window.innerWidth<=768&&!document.querySelector('.rv-kaart'))?'92px':'14px';
     b.style.cssText='position:fixed;left:14px;bottom:'+bot+';z-index:10001;max-width:320px;background:#0b0f17;border:1px solid #2a2f3a;border-radius:12px;padding:14px 16px;font-family:system-ui,-apple-system,sans-serif;box-shadow:0 6px 24px rgba(0,0,0,.45)';
-    b.innerHTML='<div style="color:#e5e7eb;font-size:12.5px;line-height:1.5;margin-bottom:10px">We use one analytics cookie to see what helps readers. No ads, no data resale.</div>'+
+    b.innerHTML='<div style="color:#e5e7eb;font-size:14px;line-height:1.5;margin-bottom:10px">We use one analytics cookie to see what helps readers. No ads, no data resale.</div>'+
       '<div style="display:flex;gap:8px"><button id="aibm-c-ok" style="flex:1;background:'+__AIBM_GROEN+';color:#fff;border:none;border-radius:8px;padding:9px 0;font-weight:700;cursor:pointer">OK</button>'+
       '<button id="aibm-c-no" style="flex:1;background:none;color:#94a3b8;border:1px solid #2a2f3a;border-radius:8px;padding:9px 0;cursor:pointer">Decline</button></div>';
     /* 15 nov 2026 (review): op de telefoon lag de balk over de eerste koopknop. Daar nu bovenaan in de paginastroom
