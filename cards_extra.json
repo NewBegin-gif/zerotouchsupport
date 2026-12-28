@@ -10653,6 +10653,10 @@
   "price_note": "Starter · Starter billed monthly, for one business or a few clients",
   "verified": "2026-12-03",
   "catch": "Usage and add-on fees come on top of the plan.",
+  "coupon": {
+   "code": "",
+   "label": "via our link: 50% off your first 3 monthly payments on every plan"
+  },
   "best": "Marketing agencies and consultants who manage several clients and want CRM, funnels, texting, email and automation in one white-label platform."
  },
  "Upwork": {
@@ -12506,13 +12510,6 @@
   "best": "Small Shopify stores that want an automated birthday email with a discount code and are happy to start a 28 day trial to see it."
  },
  "Hagl": {
-  "flags": [
-   [
-    "🆓",
-    "Free tier",
-    "free_tier"
-   ]
-  ],
   "verified": "2026-12-27",
   "catch": "Shopify app that adds a Make an Offer button with counter offers above a hidden minimum price; no monthly fee, 1% of each sale.",
   "best": "Shopify stores with higher prices or one off items, where shoppers already ask for a deal and you would rather counter than send one coupon to everyone."
