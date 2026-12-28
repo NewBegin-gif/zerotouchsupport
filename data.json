@@ -225,7 +225,7 @@
   "name": "Aspire",
   "category": "Financial Operations",
   "domain": "aspireapp.com",
-  "desc": "Finance stack for global businesses: multi-currency accounts (30+ currencies), corporate cards with 1.2% cashback, expense management, bill pay, payments and payroll, with AI fraud detection and multi-admin approval workflows.",
+  "desc": "Finance stack for global businesses: multi-currency accounts (30+ currencies), corporate cards with 1% cashback on the Scale and Max plans, expense management, bill pay, payments and payroll, with AI fraud detection and multi-admin approval workflows.",
   "link": "https://aibuildermarketplace.com/b2b/aspire-review/"
  },
  {
@@ -535,7 +535,7 @@
   "name": "BrowserAct",
   "category": "Developer Tools",
   "domain": "browseract.com",
-  "desc": "No-code web scraper and browser-automation bots from one prompt, with managed browsers, residential proxies and CAPTCHA solving in one credit pool. Monthly billing costs 20 to 25 percent more than yearly.",
+  "desc": "No-code web scraper and browser-automation bots from one prompt, with managed browsers, proxies and CAPTCHA solving in one credit pool. Its paid plans could not be bought when we checked on 23 December 2026.",
   "link": "https://aibuildermarketplace.com/b2b/browseract-review/"
  },
  {
@@ -676,7 +676,7 @@
   "name": "Clay",
   "category": "Growth & Revenue",
   "domain": "clay.com",
-  "desc": "Waterfall enrichment and custom research workflows for go-to-market teams. It enriches rather than sends, so you still need a separate email tool.",
+  "desc": "Waterfall enrichment and custom research workflows for go-to-market teams. It is mainly an enrichment engine, with its own cold email Sequencer.",
   "link": "https://aibuildermarketplace.com/b2b/clay-review/",
   "replaces": "ZoomInfo"
  },
@@ -723,7 +723,7 @@
   "name": "CloudTask",
   "category": "HR & People",
   "domain": "cloudtask.com",
-  "desc": "Managed marketplace for LATAM go-to-market hires (SDRs, BDRs and similar), with payroll and compliance handled. Direct Hire instead costs 30% of first-year salary.",
+  "desc": "Managed marketplace for LATAM go-to-market hires (SDRs, BDRs and similar), with payroll and compliance handled. Direct Hire instead costs a one-time 20% to 30% of first-year base salary.",
   "link": "https://aibuildermarketplace.com/b2b/cloudtask-review/"
  },
  {
@@ -818,7 +818,7 @@
   "name": "CrankWheel",
   "category": "Communication & Voice",
   "domain": "crankwheel.com",
-  "desc": "No-download screen sharing for sales calls: a prospect clicks a link and sees your screen on any device. Deliberately narrow, with no video conferencing, webinars or collaboration.",
+  "desc": "No-download screen sharing for sales calls: a prospect clicks a link and sees your screen on any device. Deliberately narrow, with only small-group video calls and no webinars.",
   "link": "https://zerotouchsupport.com/crankwheel-review.html"
  },
  {
@@ -833,7 +833,7 @@
   "name": "Credit Repair Cloud",
   "category": "Financial Operations",
   "domain": "creditrepaircloud.com",
-  "desc": "Software for running a credit-repair business: client management, dispute automation and letter workflows. It is not a tool for repairing your own credit.",
+  "desc": "Software for running a credit-repair business: client management, dispute automation and letter workflows, with a separate Personal plan for repairing your own credit.",
   "link": "https://aibuildermarketplace.com/b2b/credit-repair-cloud-review/"
  },
  {
@@ -1077,7 +1077,7 @@
   "name": "Evey Events",
   "category": "E-commerce",
   "domain": "evey.io",
-  "desc": "Sell event tickets straight from your Shopify store: unlimited events and ticket types, QR check-in, attendee data at checkout.",
+  "desc": "Sell event tickets straight from your Shopify store: unlimited events, QR check-in, attendee data at checkout.",
   "link": "https://aibuildermarketplace.com/b2b/evey-events-review/"
  },
  {
@@ -1193,7 +1193,7 @@
   "name": "Flocksy",
   "category": "Growth & Revenue",
   "domain": "flocksy.com",
-  "desc": "A dedicated creative team for one flat monthly fee. Graphic design, video editing, motion graphics and illustration from one creative pod with a set number of hours a month, led by an Art Director.",
+  "desc": "A dedicated creative team for one flat monthly fee. Graphic design, video editing, motion graphics and web design, within a set number of hours a month.",
   "link": "https://aibuildermarketplace.com/b2b/flocksy-review/"
  },
  {
@@ -1776,7 +1776,7 @@
   "name": "Meeri",
   "domain": "meeritech.com",
   "category": "Marketing",
-  "desc": "Shopify app that recovers abandoned carts with AI-written web push notifications instead of email or SMS. No address or phone is needed to subscribe, and there is no commission on recovered revenue.",
+  "desc": "Shopify app that recovers abandoned carts with AI-written web push notifications, with an email allowance beside them. No address or phone is needed to subscribe to push, and there is no commission on recovered revenue.",
   "link": "https://aibuildermarketplace.com/b2b/meeri-review/",
   "platform": "shopify"
  },
@@ -1837,7 +1837,7 @@
   "name": "Modge",
   "category": "HR & People",
   "domain": "modge.com",
-  "desc": "Desktop time tracking and workforce analytics for remote and hybrid teams: automatic hours, app and URL classification, shift adherence, leave, payroll-ready timesheets and Stripe invoicing. 14-day trial, no card.",
+  "desc": "Desktop time tracking and workforce analytics for remote and hybrid teams: automatic hours, app and URL classification, shift adherence, leave, payroll-ready timesheets and Stripe invoicing. 14-day trial; a card is asked at sign-up and charged from day 15.",
   "link": "https://aibuildermarketplace.com/b2b/modge-review/"
  },
  {
@@ -2050,13 +2050,13 @@
   "domain": "partnerstack.com",
   "link": "https://aibuildermarketplace.com/b2b/partnerstack-review/",
   "category": "Marketing",
-  "desc": "The partner platform we run our own 58 programmes on: affiliate tracking, lead and deal registration, partner payments and a marketplace where B2B partners find you. Quote-only at every tier."
+  "desc": "The partner platform we run our own 58 programmes on: affiliate tracking, lead and deal registration, partner payments and a marketplace where B2B partners find you. Quote-only on the main plans, alongside a self-serve Spark option with no monthly base fee and a percentage fee on commissions."
  },
  {
   "name": "Passpack",
   "category": "IT & Productivity",
   "domain": "passpack.com",
-  "desc": "Team password manager for small businesses and MSPs. Store, share and organize credentials with zero-knowledge encryption, role-based access, MFA, device registration, full audit trails and shared team vaults, at a low per-user price. An iOS app arrived in August 2026; Android is announced but not yet out.",
+  "desc": "Team password manager for small businesses and MSPs. Store, share and organize credentials with zero-knowledge encryption, role-based access, MFA, device registration, full audit trails and shared team vaults, at a low per-user price. An iOS app arrived in August 2026 and an Android app was on Google Play by November 2026.",
   "link": "https://aibuildermarketplace.com/b2b/passpack-review/",
   "replaces": "1Password"
  },
@@ -2080,7 +2080,7 @@
   "domain": "pecan.ai",
   "link": "https://aibuildermarketplace.com/b2b/pecan-ai-review/",
   "category": "Growth & Revenue",
-  "desc": "Predictive AI that builds churn, LTV and demand models from your own data and delivers the results into your warehouse or CRM. Priced by prediction batches rather than seats, and quote-only at every tier."
+  "desc": "Predictive AI that builds churn, LTV and demand models from your own data and delivers the results into your warehouse or CRM. Priced by prediction batches rather than seats, without a public price list."
  },
  {
   "name": "Piktochart",
@@ -2129,7 +2129,7 @@
   "name": "Plansom",
   "category": "Operations & Workflow",
   "domain": "plansom.com",
-  "desc": "AI-assisted planning for tasks, goals and team collaboration. A smaller player next to Asana and ClickUp, with fewer integrations and less third-party support around it. No public price: plans show only after signing in.",
+  "desc": "AI-assisted planning for tasks, goals and team collaboration. A smaller player next to Asana and ClickUp, with fewer integrations and less third-party support around it; the free plan has no AI.",
   "link": "https://aibuildermarketplace.com/b2b/plansom-review/",
   "replaces": "Asana"
  },
@@ -2313,7 +2313,7 @@
   "name": "Reclaim.ai",
   "category": "Operations & Workflow",
   "domain": "reclaim.ai",
-  "desc": "Auto-schedules tasks, habits and meetings around your stated priorities. Google Calendar-first, so Outlook-heavy teams are out, and the free tier is limited.",
+  "desc": "Auto-schedules habits and meetings around your stated priorities, and suggests tasks during your free Focus Time. Google Calendar-first, so Outlook-heavy teams are out, and the free tier is limited.",
   "link": "https://aibuildermarketplace.com/b2b/reclaim-ai-review/"
  },
  {
@@ -2446,7 +2446,7 @@
   "name": "Scrolly",
   "category": "E-commerce",
   "domain": "effectify.io",
-  "desc": "Free Shopify app from Effectify that adds a customizable floating back-to-top button and, optionally, infinite scroll on collection pages, with no code and no paid tier. The button is a safe convenience; the infinite scroll replaces the paginated collection URLs crawlers use, so it is a merchandising decision rather than a styling one.",
+  "desc": "Free Shopify app from Effectify that adds a customizable floating back-to-top button and, optionally, infinite scroll on collection pages, with no code. Infinite scroll is on the paid Unlimited plan. The button is a safe convenience; the infinite scroll replaces the paginated collection URLs crawlers use, so it is a merchandising decision rather than a styling one.",
   "link": "https://aibuildermarketplace.com/b2b/scrolly-review/",
   "platform": "shopify"
  },
@@ -2454,7 +2454,7 @@
   "name": "Seamless.ai",
   "category": "Growth & Revenue",
   "domain": "seamless.ai",
-  "desc": "B2B contact database with AI list-building, plus an MCP server so Claude or ChatGPT can run the searching and enrichment. Nothing above the free plan (1 user, 50 credits) carries a published price; the only quantity their FAQ names is a Pro floor of 10,000 annual credits. Independent tests put deliverability near 74%, and contracts auto-renew with 30-60 days' notice to cancel.",
+  "desc": "B2B contact database with AI list-building, plus an MCP server so Claude or ChatGPT can run the searching and enrichment. Nothing above the free plan (1 user, 50 credits) carries a published price; its help centre states 250 credits a month on Basic and 10,000 on Pro. Independent tests put deliverability near 74%, and the help centre asks contract accounts for 60 days' notice to cancel.",
   "link": "https://aibuildermarketplace.com/b2b/seamless-ai-review/",
   "replaces": "ZoomInfo"
  },
@@ -2471,7 +2471,7 @@
   "category": "E-commerce",
   "domain": "securification.ai",
   "link": "https://aibuildermarketplace.com/b2b/securify-review/",
-  "desc": "Country blocker and fraud filter for Shopify: blocks countries, IP ranges, bots, VPNs and risky emails at checkout, and holds suspicious orders automatically.",
+  "desc": "Country blocker and fraud filter for Shopify: blocks countries, IP ranges, bots, VPNs and risky emails at checkout, and flags suspicious orders, which you then hold or cancel yourself.",
   "platform": "shopify"
  },
  {
@@ -2532,7 +2532,7 @@
   "domain": "seospace.co",
   "link": "https://aibuildermarketplace.com/b2b/seo-space-review/",
   "category": "Marketing",
-  "desc": "SEO tool built exclusively for Squarespace, delivered as a Chrome extension paired with a web dashboard. The extension runs inside the Squarespace editor and on live pages, scoring each page and saying in plain language what to change and where the setting lives; the dashboard adds site-wide audits, keyword rank tracking, backlink and competitor data, local SEO tools and scheduled white-label PDF client reports. Pricing is keyed to the number of websites rather than seats, which is why it suits freelancers and studios managing client sites."
+  "desc": "SEO tool built exclusively for Squarespace, delivered as a Chrome extension paired with a web dashboard. The extension runs inside the Squarespace editor and on live pages, scoring each page and saying in plain language what to change and where the setting lives; the dashboard adds site-wide audits, keyword rank tracking, backlink and competitor data, local SEO tools and scheduled PDF client reports. Pricing is keyed to the number of websites rather than seats, which is why it suits freelancers and studios managing client sites."
  },
  {
   "name": "SEOmatic",
@@ -2615,7 +2615,7 @@
   "domain": "signalhouse.io",
   "link": "https://zerotouchsupport.com/signal-house-review.html",
   "category": "Communication & Voice",
-  "desc": "SMS and Voice API positioned as a Twilio alternative. A2P 10DLC fees are published; voice rates are not."
+  "desc": "SMS and Voice API positioned as a Twilio alternative. A2P 10DLC fees and voice rates are both published."
  },
  {
   "name": "Signeasy",
@@ -2673,7 +2673,7 @@
   "category": "E-commerce",
   "domain": "neezon.com",
   "link": "https://aibuildermarketplace.com/b2b/smarty-discounts-review/",
-  "desc": "Shopify discount engine for the rules the native one cannot express: capped and fixed-amount discounts that hold up across currencies, tiers by quantity, subtotal or weight, BXGY, gifts and mix-and-match, targeted by product, customer, cart, market, country or company. Each tier includes two discounts at the level above. Launched January 2025, six reviews as of 4 Sep 2026.",
+  "desc": "Shopify discount engine for the rules the native one cannot express: capped and fixed-amount discounts that hold up across currencies, tiers by quantity, subtotal or weight, BXGY, gifts and mix-and-match, targeted by product, customer, cart, market, country or company. Launched January 2025, six reviews as of 4 Sep 2026.",
   "platform": "shopify"
  },
  {
@@ -2861,7 +2861,7 @@
   "name": "Synthesia",
   "category": "Operations & Workflow",
   "domain": "synthesia.io",
-  "desc": "AI avatar video for training, explainers and onboarding: type a script, no camera or actors needed. Re-generating an edit spends the minutes again.",
+  "desc": "AI avatar video for training, explainers and onboarding: type a script, no camera or actors needed. An edit is charged for the new seconds only.",
   "link": "https://aibuildermarketplace.com/b2b/synthesia-review/",
   "replaces": "HeyGen"
  },
@@ -2994,7 +2994,7 @@
   "name": "Tidio",
   "category": "Customer Support",
   "domain": "tidio.com",
-  "desc": "Live chat, ticketing and the Lyro AI agent in one platform: AI answers routine questions from your own data, hands the rest to the team with context, and Flows chase leads proactively. Lyro also plugs into Zendesk, Intercom, Salesforce and 20+ platforms without migration, but only on Premium.",
+  "desc": "Live chat, ticketing and the Lyro AI agent in one platform: AI answers routine questions from your own data, hands the rest to the team with context, and Flows chase leads proactively. Lyro also plugs into Zendesk, Intercom, Salesforce and 20+ platforms without migration, on the Plus and Premium plans.",
   "link": "https://zerotouchsupport.com/tidio-review.html"
  },
  {
@@ -3203,7 +3203,7 @@
   "name": "Voye",
   "category": "Communication & Voice",
   "domain": "voyedatapool.com",
-  "desc": "Pooled eSIM data for travelling teams, billed on actual usage rather than prepaid bundles, with per-user spend controls. Coverage and speed vary by country and carrier partner, so pilot your heaviest routes first; the vendor's roaming-savings figures stay claims until your invoice confirms them.",
+  "desc": "Pooled eSIM data for travelling teams, shared across the team, with per-user spend controls. Coverage and speed vary by country and carrier partner, so pilot your heaviest routes first; the vendor's roaming-savings figures stay claims until your invoice confirms them.",
   "link": "https://zerotouchsupport.com/voye-review.html"
  },
  {
@@ -3269,7 +3269,7 @@
   "domain": "wegic.ai",
   "link": "https://aibuildermarketplace.com/b2b/wegic-review/",
   "category": "Design & Content",
-  "desc": "AI website builder that generates and hosts sites from a conversation, credit-based, with custom domains and code export on higher tiers. Wegic's own help center documents images only by upload or external URL; the built-in image generation the vendor promotes, including a product-photo-to-product-page pass, is not in that documentation, and our visitor-mode test on 5 November 2026 did not cover it. A one-click optimize pass audits a published site for SEO and site-health problems and applies the fixes itself. It was vendor-announced in July 2026, and we have not tested it."
+  "desc": "AI website builder that generates and hosts sites from a conversation, credit-based, with custom domains and code export on higher tiers. It can generate images for sections of the site, such as hero banners and backgrounds, according to its help center; our visitor-mode test on 5 November 2026 did not cover that. A one-click optimize pass audits a published site for SEO and site-health problems and applies the fixes itself. It was vendor-announced in July 2026, and we have not tested it."
  },
  {
   "name": "WhatConverts",
@@ -3312,7 +3312,7 @@
   "domain": "woodpecker.co",
   "link": "https://aibuildermarketplace.com/b2b/woodpecker-review/",
   "category": "Sales & CRM",
-  "desc": "Cold email and LinkedIn outreach platform priced by contacted prospects, with unlimited team seats and email accounts, built-in warm-ups, deliverability tooling and a lead finder."
+  "desc": "Cold email and LinkedIn outreach platform priced by emails sent, with unlimited team seats and email accounts, built-in warm-ups, deliverability tooling and a lead finder."
  },
  {
   "name": "World Businesses for Sale",
@@ -3437,7 +3437,7 @@
   "name": "Dynasort",
   "category": "E-commerce",
   "domain": "dynasort.io",
-  "desc": "Shopify app that re-sorts collections, variant lists, search results and upsell blocks automatically, using recipes built from 60+ signals such as sales, margin, inventory and reviews.",
+  "desc": "Shopify app that re-sorts collections, variant lists, search results and upsell blocks automatically, using recipes built from 40+ signals such as sales, margin, inventory and reviews.",
   "link": "https://aibuildermarketplace.com/b2b/dynasort-review/",
   "platform": "shopify"
  },
@@ -3491,14 +3491,14 @@
   "name": "TestDriver.ai",
   "category": "Developer Tools",
   "domain": "testdriver.ai",
-  "desc": "AI QA engineer that lives in GitHub: mention @testdriverai in a pull request or issue and it starts a real desktop sandbox, runs your application, writes and runs an end-to-end UI test, posts a recording, and commits the test file to your repository, then reruns it on every pull request that touches the same ground. Tests are written against behaviour rather than selectors (find “signup button”, assert “dashboard is visible”). Covers web apps, Chrome and VSCode extensions, Windows desktop and Linux; Mac, iOS and Android are Enterprise-only and marked coming soon. By Haxor Inc.",
+  "desc": "AI QA engineer that lives in GitHub: mention @testdriverai in a pull request or issue and it starts a real desktop sandbox, runs your application, writes and runs an end-to-end UI test, posts a recording, and commits the test file to your repository, then reruns it on every pull request that touches the same ground. Tests are written against behaviour rather than selectors (find “signup button”, assert “dashboard is visible”). Covers web apps, Chrome and VSCode extensions on Linux; Windows and Mac desktop apps need Enterprise. By Haxor Inc.",
   "link": "https://aibuildermarketplace.com/b2b/testdriver-ai-review/"
  },
  {
   "name": "Influencer Hero",
   "category": "Marketing",
   "domain": "influencer-hero.com",
-  "desc": "Influencer marketing platform combining AI creator discovery, automated outreach, an influencer CRM, UGC tracking and affiliate management on one record per creator, with 45-plus native integrations and payouts run through bank debit at 0.1-0.4% rather than 2-3% card fees. Every plan carries the full toolset; the ladder is gated on quota and seats. A reach-out is counted once when a new influencer is first contacted, and all later messaging with that creator is unlimited. Three-month minimum on every plan and no free trial.",
+  "desc": "Influencer marketing platform combining AI creator discovery, automated outreach, an influencer CRM, UGC tracking and affiliate management on one record per creator, with 45-plus native integrations and payouts run through bank debit at 0.1-0.4% rather than 2-3% card fees. The ladder is gated mainly on quota and seats; invitation forms and combined campaign reporting start at Pro. A reach-out is counted once when a new influencer is first contacted, and all later messaging with that creator is unlimited. Three-month minimum on every plan and no free trial.",
   "link": "https://aibuildermarketplace.com/b2b/influencer-hero-review/"
  },
  {
@@ -3512,14 +3512,14 @@
   "name": "Poptin",
   "category": "Growth & Revenue",
   "domain": "poptin.com",
-  "desc": "Popups, forms and coupons with a drag-and-drop editor, exit-intent and cart triggers, A/B testing, 70-plus native integrations and an email-marketing side with campaigns, automations and segments. Metered on unique monthly visitors, counted once per browser per 30 days. Sold two ways: a popup-only product priced by visitors, or Emails & Poptins priced by the size of your email list.",
+  "desc": "Popups, forms and coupons with a drag-and-drop editor, exit-intent and cart triggers, A/B testing, 70-plus native integrations and an email-marketing side with campaigns, automations and segments. Metered on unique monthly visitors, counted once per browser per 30 days. Sold as Emails & Poptins, priced by the size of your email list; the popup-only plans are no longer on the pricing page (read 21 December 2026).",
   "link": "https://aibuildermarketplace.com/b2b/poptin-review/"
  },
  {
   "name": "rePete",
   "category": "E-commerce",
   "domain": "repete.me",
-  "desc": "Shopify app by Bold that predicts when each customer is due to reorder and nudges them at that moment by email, SMS, WhatsApp or on-site, with a one-click Smart Cart and tiered loyalty discounts instead of a subscription. Priced purely on results: free to install, then 3% of reorders completed within 24 hours of a nudge, 1% within seven days, and 5% on anything added beyond the reorder product, with no SMS, email, per-contact, push or app fees and no minimum. There is no ceiling and no volume discount either, so the bill scales with the result indefinitely. Launched 4 July 2025, with nine reviews.",
+  "desc": "Shopify app by Bold that predicts when each customer is due to reorder and nudges them at that moment by email, SMS, WhatsApp or on-site, with a one-click Smart Cart and tiered loyalty discounts instead of a subscription. Priced purely on results: free to install, then 3% of reorders completed within 24 hours of a nudge, 1% within seven days, and 5% on anything added beyond the reorder product, with no SMS, email, per-contact, push or app fees and no minimum. There is no volume discount either, and the bill scales with the result up to a monthly cap. Launched 4 July 2025, with nine reviews.",
   "link": "https://aibuildermarketplace.com/b2b/repete-review/",
   "platform": "shopify"
  },
@@ -3699,7 +3699,7 @@
   "name": "SalesTarget.ai",
   "category": "Sales & CRM",
   "domain": "salestarget.ai",
-  "desc": "B2B outbound platform combining a lead database of 840M+ professional profiles with credit-based enrichment, cold email with no stated cap on connected inboxes (warmup covers 5 on the entry plan), LinkedIn automation, and a built-in CRM and dialer. Sold as separate modules or one bundle per team.",
+  "desc": "B2B outbound platform combining a lead database of 840M+ professional profiles with credit-based enrichment, cold email with up to 100 connected inboxes per workspace (warmup covers 5 on the entry plan), LinkedIn automation, and a built-in CRM and dialer. Sold as separate modules or one bundle per team.",
   "link": "https://aibuildermarketplace.com/b2b/salestarget-ai-review/"
  },
  {
@@ -4274,7 +4274,7 @@
   "domain": "roverlead.com",
   "link": "https://aibuildermarketplace.com/b2b/roverlead-review/",
   "category": "Sales & CRM",
-  "desc": "Buyer-signal outbound for LinkedIn with a human in the loop: finds leads from buying signals such as funding rounds and new roles, writes personalised openers and follow-ups, and drafts inbox replies, with approval before anything is sent."
+  "desc": "Buyer-signal outbound for LinkedIn with a human in the loop: finds leads from buying signals such as job changes and engagement with relevant posts, writes personalised openers and follow-ups, and drafts inbox replies, with approval before anything is sent."
  },
  {
   "name": "Brandify",
@@ -4295,7 +4295,7 @@
   "name": "CrossLoop",
   "category": "Video & Audio",
   "domain": "crossloop.ai",
-  "desc": "Turns a public web page into a narrated launch video in three formats (16:9, 9:16, 4:5) with captions and suggested social copy, sold as one-time credit packs instead of a subscription.",
+  "desc": "Turns a public web page into a narrated launch video, vertical (9:16) on the smallest pack and also 16:9 on the larger ones, sold as one-time credit packs instead of a subscription.",
   "link": "https://aibuildermarketplace.com/b2b/crossloop-review/"
  },
  {
@@ -4332,7 +4332,7 @@
   "name": "Netart",
   "category": "IT & Productivity",
   "domain": "netart.com",
-  "desc": "Cloud hosting provider (NetArt Group) with CloudHosting plans that include a CDN, PHP, Node.js and several database engines, plus domains, business email, VPS, backup and SSL services.",
+  "desc": "Cloud hosting provider (NetArt Group) with CloudHosting plans that include PHP, Node.js and several database engines, a paid CDN option, plus domains, business email, VPS, backup and SSL services.",
   "link": "https://aibuildermarketplace.com/b2b/netart-review/"
  },
  {
@@ -4397,7 +4397,7 @@
   "name": "Slasify",
   "category": "HR & People",
   "domain": "slasify.com",
-  "desc": "Employer of record, global contractor payments and global payroll for companies hiring in countries where they have no entity, sold through a quote with a dedicated account manager.",
+  "desc": "Employer of record and contractor payments for companies hiring in countries where they have no entity, plus global payroll for countries where they do, sold through a quote with a dedicated account manager.",
   "link": "https://aibuildermarketplace.com/b2b/slasify-review/"
  },
  {
@@ -5097,7 +5097,7 @@
   "name": "Vibe",
   "category": "Marketing",
   "domain": "vibe.co",
-  "desc": "Self-serve streaming and connected TV advertising platform with a built-in video ad generator, no contract and a minimum daily spend.",
+  "desc": "Self-serve streaming and connected TV advertising platform with a built-in video ad generator and no contract.",
   "link": "https://aibuildermarketplace.com/b2b/vibe-review/"
  },
  {
@@ -5239,7 +5239,7 @@
   "name": "AIIPWorld",
   "category": "IT & Productivity",
   "domain": "aiipworld.com",
-  "desc": "Render service that turns HTML or a URL into a PDF, a screenshot or Markdown from a web dashboard or an API, with a free plan of 100 credits a month and credit based paid plans.",
+  "desc": "Render service that turns HTML or a URL into a PDF or a screenshot from a web dashboard or an API (its URL to Markdown converter works in the web tool only), with a free plan of 100 credits a month and credit based paid plans.",
   "link": "https://aibuildermarketplace.com/b2b/aiipworld-review/"
  },
  {
@@ -5493,7 +5493,7 @@
   "category": "Productivity",
   "domain": "helprange.com",
   "desc": "Data room and document sharing service from Poland that stores files in the EU and shows who opened which page.",
-  "link": "https://helprange.com/"
+  "link": "https://aibuildermarketplace.com/b2b/helprange-review/"
  },
  {
   "name": "Cartie: Cart Drawer & Upsell",
@@ -5544,6 +5544,59 @@
   "domain": "platmart.io",
   "desc": "Shopify app for bulk price edits, scheduled sales and price rollback, store-wide or by collection, tag, product or variant.",
   "link": "https://aibuildermarketplace.com/b2b/platmart-bulk-price-editor-review/",
+  "platform": "shopify"
+ },
+ {
+  "name": "Calcurates",
+  "category": "E-commerce",
+  "domain": "calcurates.com",
+  "desc": "Shopify shipping rate calculator: table rates by weight, size or postcode, live carrier rates and shipping rules.",
+  "link": "https://aibuildermarketplace.com/b2b/calcurates-review/"
+ },
+ {
+  "name": "Happy Birthday Discounts",
+  "category": "E-commerce",
+  "domain": "unionworks.co.uk",
+  "desc": "Shopify app that collects customer birthdays and sends an automated birthday email with a discount code, with revenue tracking and age groups.",
+  "link": "https://aibuildermarketplace.com/b2b/happy-birthday-discounts-review/",
+  "platform": "shopify"
+ },
+ {
+  "name": "Hagl",
+  "category": "E-commerce",
+  "domain": "hagl.ai",
+  "desc": "Shopify app that adds a Make an Offer button to product pages: the shopper names a price and the app accepts, declines or counters, above a hidden minimum you set per product.",
+  "link": "https://aibuildermarketplace.com/b2b/hagl-review/",
+  "platform": "shopify"
+ },
+ {
+  "name": "CS Export Product Images",
+  "category": "E-commerce",
+  "domain": "storemediaexporter.com",
+  "desc": "Shopify app that downloads the product photos in your store as one zip file, with filters by status, collection, vendor or date and options for file and folder names.",
+  "link": "https://aibuildermarketplace.com/b2b/cs-export-product-images-review/",
+  "platform": "shopify"
+ },
+ {
+  "name": "Bavn",
+  "category": "Security",
+  "domain": "bavnscan.com",
+  "desc": "Self-serve security scanner for websites, code, containers and networks, built on ten open-source engines, with a free plan for two websites.",
+  "link": "https://aibuildermarketplace.com/b2b/bavn-review/"
+ },
+ {
+  "name": "Upfluence",
+  "category": "Marketing",
+  "domain": "upfluence.com",
+  "desc": "Influencer marketing platform to find creators in a 15M+ database, run outreach, track creator sales and pay creators.",
+  "link": "https://aibuildermarketplace.com/b2b/upfluence-review/"
+ },
+ {
+  "name": "Ymq Product Options",
+  "category": "E-commerce",
+  "domain": "ymq.cool",
+  "desc": "Shopify app that adds custom fields to product pages, such as a text box for a name to print, with the shopper's input carried into the cart and checkout; free and paid plans available.",
+  "link": "https://aibuildermarketplace.com/b2b/ymq-product-options-review/",
   "platform": "shopify"
  }
 ]
