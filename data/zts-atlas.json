@@ -4,7 +4,7 @@
   "source": "https://aibuildermarketplace.com/data/",
   "license": "CC BY 4.0",
   "tools": 59,
-  "flags": 128,
+  "flags": 129,
   "note": "A slice of the AIBuilder Marketplace open dataset: the tools covered on zerotouchsupport.com. Every flag carries the dossier sentence it rests on."
  },
  "tools": [
@@ -41,7 +41,7 @@
    "entry_price": "$30",
    "entry_price_terms": "Essentials, per licence · per licence per month on annual billing, minimum 3 licences",
    "pricing_status": "public",
-   "price_note": "(read 2026-10-10 and re-verified 2026-11-21 on aircall.io/pricing in a live browser, with Aircall's own country selector on United States) Essentials is $30 per license a month and Professional $50, both on annual billing, which the page marks as 25% off monthly. Flip that toggle and the monthly rates read $40 and $70 per license. The discount is not uniform either: Essentials really is 25% off, but Professional lands closer to 29%, so price the plan you will actually buy rather than trusting the badge. The comparison table sets a minimum of 3 users on Essentials and Professional, so the smallest Essentials bill is $90 a month on annual billing. Enterprise is custom pricing from 25 users. Both paid plans now say they include AI Voice Agents: Essentials lists 50 min AI Voice Agents per month, and Professional is everything in Essentials plus AI call summary and conversation intelligence, smart routing, Power Dialer and outbound campaigns; on the US storefront both list unlimited calls within US & Canada. Read again on 12 November 2026, the AI Voice Agent pricing had changed. Bought on their own, without the phone system, they start from a $99 monthly minimum on annual billing, or $120 when billed monthly (read 21 November 2026). Minutes beyond the 50 included each month cost $0.29 a minute pay-as-you-go, or come in monthly bundles: $250 for 1,000 minutes, $805 for 3,500 and $1,900 for 10,000, with custom pricing from $0.12 a minute above 50,000. New accounts get 100 extra minutes at sign-up. On 10 October 2026 the page read a $100 monthly minimum on annual billing ($125 monthly), $0.49 a minute pay-as-you-go ($0.39 above 2,500) and bundles of $175 for 500 minutes, $725 for 2,500 and $1,900 for 10,000. Add-ons, per seat a month: AI Assist Pro $49, WhatsApp $10 plus WhatsApp's own messaging rates, Analytics+ $15 and Aircall for Salesforce Voice $30. AI Messaging Agents are $0.15 to $0.35 per conversation and branded caller ID $0.08 per call, so the licence fee is a floor rather than the bill. The separate AI Assist add-on at $9 that we read on 27 September is no longer in the add-on list; the comparison table (read 12 November 2026) marks call summaries, key topic recognition, talk-to-listen ratios, trending topics and call scoring as 'AI Assist add-on' on Essentials and as included on Professional and Enterprise. The Netherlands storefront shows the same numerals in euros (EUR 30 and EUR 50), not an amount converted at the exchange rate. Re-read 21 November 2026 on aircall.io/pricing (dollar storefront): Essentials $30 and Professional $50 per licence a month on annual billing ('Save 25% by paying annually'), a minimum of 3 users, Enterprise from 25, the AI Voice Agent rates and the add-ons above all unchanged. The comparison table also lists $6 a month for each additional number, and the add-on list a $0.03 reputation check next to branded caller ID. The monthly toggle did not render in our reader, so $40 and $70 date from 10 October 2026. Re-read 24 November 2026 on aircall.io/pricing: Essentials $30 and Professional $50 per license a month, AI Voice Agents standalone from $99 a month, $0.29 a minute pay as you go and bundles of $250, $805 and $1,900, add-ons and the $6 extra number unchanged. Re-read 30 November 2026 on aircall.io/pricing: Essentials $30 and Professional $50 per licence on annual billing, the minimum of 3 users, AI Voice Agents on their own from $99 a month, $0.29 a minute and the $250, $805 and $1,900 bundles, the add-ons and the $6 extra number are all unchanged. A footnote under the bundle table says the bundles are billed monthly with an annual commitment, and the FAQ calls the trial 'free access', with 100 AI Voice Agent minutes for new accounts on top of the 50 included every month. Re-read 8 December 2026 on aircall.io/pricing: Essentials $30 and Professional $50 per license a month on annual billing, AI Voice Agents on their own from $99 a month, $0.29 a minute pay-as-you-go and bundles of $250 for 1,000 minutes, $805 for 3,500 and $1,900 for 10,000; unchanged. Re-read 14 December 2026 on aircall.io/pricing: Essentials $30 and Professional $50 per license a month on annual billing, a minimum of 3 users on both and 25 on Enterprise, 50 min AI Voice Agents a month on Essentials, the standalone AI Voice Agents from a $99 monthly minimum, and minutes at $0.29 pay-as-you-go or $250 / $805 / $1,900 for 1,000 / 3,500 / 10,000 minutes; unchanged. The monthly-billing toggle is not in the served page, so the $40 and $70 monthly rates are as last read on 21 November. Re-read 21 December 2026 on aircall.io/pricing: Essentials $30 and Professional $50 per license a month on annual billing, AI Voice Agents on their own from a $99 monthly minimum, $0.29 a minute pay-as-you-go or $250 / $805 / $1,900 for 1,000 / 3,500 / 10,000 minutes, $6 per extra number, and the add-ons (AI Assist Pro $49, WhatsApp $10, Analytics+ $15, Salesforce Voice $30 per seat, AI Messaging Agents $0.15 to $0.35 per conversation); unchanged.",
+   "price_note": "(read 2026-10-10 and re-verified 2026-11-21 on aircall.io/pricing in a live browser, with Aircall's own country selector on United States) Essentials is $30 per license a month and Professional $50, both on annual billing, which the page marks as 25% off monthly. Flip that toggle and the monthly rates read $40 and $70 per license. The discount is not uniform either: Essentials really is 25% off, but Professional lands closer to 29%, so price the plan you will actually buy rather than trusting the badge. The comparison table sets a minimum of 3 users on Essentials and Professional, so the smallest Essentials bill is $90 a month on annual billing. Enterprise is custom pricing from 25 users. Both paid plans now say they include AI Voice Agents: Essentials lists 50 min AI Voice Agents per month, and Professional is everything in Essentials plus AI call summary and conversation intelligence, smart routing, Power Dialer and outbound campaigns; on the US storefront both list unlimited calls within US & Canada. Read again on 12 November 2026, the AI Voice Agent pricing had changed. Bought on their own, without the phone system, they start from a $99 monthly minimum on annual billing, or $120 when billed monthly (read 21 November 2026). Minutes beyond the 50 included each month cost $0.29 a minute pay-as-you-go, or come in monthly bundles: $250 for 1,000 minutes, $805 for 3,500 and $1,900 for 10,000, with custom pricing from $0.12 a minute above 50,000. New accounts get 100 extra minutes at sign-up. On 10 October 2026 the page read a $100 monthly minimum on annual billing ($125 monthly), $0.49 a minute pay-as-you-go ($0.39 above 2,500) and bundles of $175 for 500 minutes, $725 for 2,500 and $1,900 for 10,000. Add-ons, per seat a month: AI Assist Pro $49, WhatsApp $10 plus WhatsApp's own messaging rates, Analytics+ $15 and Aircall for Salesforce Voice $30. AI Messaging Agents are $0.15 to $0.35 per conversation and branded caller ID $0.08 per call, so the licence fee is a floor rather than the bill. The separate AI Assist add-on at $9 that we read on 27 September is no longer in the add-on list; the comparison table (read 12 November 2026) marks call summaries, key topic recognition, talk-to-listen ratios, trending topics and call scoring as 'AI Assist add-on' on Essentials and as included on Professional and Enterprise. The Netherlands storefront shows the same numerals in euros (EUR 30 and EUR 50), not an amount converted at the exchange rate. Re-read 21 November 2026 on aircall.io/pricing (dollar storefront): Essentials $30 and Professional $50 per licence a month on annual billing ('Save 25% by paying annually'), a minimum of 3 users, Enterprise from 25, the AI Voice Agent rates and the add-ons above all unchanged. The comparison table also lists $6 a month for each additional number, and the add-on list a $0.03 reputation check next to branded caller ID. The monthly toggle did not render in our reader, so $40 and $70 date from 10 October 2026. Re-read 24 November 2026 on aircall.io/pricing: Essentials $30 and Professional $50 per license a month, AI Voice Agents standalone from $99 a month, $0.29 a minute pay as you go and bundles of $250, $805 and $1,900, add-ons and the $6 extra number unchanged. Re-read 30 November 2026 on aircall.io/pricing: Essentials $30 and Professional $50 per licence on annual billing, the minimum of 3 users, AI Voice Agents on their own from $99 a month, $0.29 a minute and the $250, $805 and $1,900 bundles, the add-ons and the $6 extra number are all unchanged. A footnote under the bundle table says the bundles are billed monthly with an annual commitment, and the FAQ calls the trial 'free access', with 100 AI Voice Agent minutes for new accounts on top of the 50 included every month. Re-read 8 December 2026 on aircall.io/pricing: Essentials $30 and Professional $50 per license a month on annual billing, AI Voice Agents on their own from $99 a month, $0.29 a minute pay-as-you-go and bundles of $250 for 1,000 minutes, $805 for 3,500 and $1,900 for 10,000; unchanged. Re-read 14 December 2026 on aircall.io/pricing: Essentials $30 and Professional $50 per license a month on annual billing, a minimum of 3 users on both and 25 on Enterprise, 50 min AI Voice Agents a month on Essentials, the standalone AI Voice Agents from a $99 monthly minimum, and minutes at $0.29 pay-as-you-go or $250 / $805 / $1,900 for 1,000 / 3,500 / 10,000 minutes; unchanged. The monthly-billing toggle is not in the served page, so the $40 and $70 monthly rates are as last read on 21 November. Re-read 21 December 2026 on aircall.io/pricing: Essentials $30 and Professional $50 per license a month on annual billing, AI Voice Agents on their own from a $99 monthly minimum, $0.29 a minute pay-as-you-go or $250 / $805 / $1,900 for 1,000 / 3,500 / 10,000 minutes, $6 per extra number, and the add-ons (AI Assist Pro $49, WhatsApp $10, Analytics+ $15, Salesforce Voice $30 per seat, AI Messaging Agents $0.15 to $0.35 per conversation); unchanged. Re-read 28 December 2026 on aircall.io/pricing (US storefront): Essentials $30 and Professional $50 per license a month on annual billing, a minimum of 3 licenses and 25 on Enterprise, AI Voice Agents on their own from a $99 monthly minimum, $0.29 a minute or $250 / $805 / $1,900 for 1,000 / 3,500 / 10,000 minutes, $6 per extra number, the add-ons, $0.03 per reputation check and $0.08 per branded call; unchanged.",
    "flags": [
     {
      "flag": "per_seat",
@@ -49,7 +49,7 @@
      "evidence_excerpt": "(read 2026-10-10 and re-verified 2026-11-21 on aircall.io/pricing in a live browser, with Aircall's own country selector on United States) Essentials is $30 per license a month and Professional $50, …",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-21"
+     "verified_at": "2026-12-28"
     },
     {
      "flag": "addons_extra",
@@ -57,7 +57,7 @@
      "evidence_excerpt": "The separate AI Assist add-on at $9 that we read on 27 September is no longer in the add-on list; the comparison table (read 12 November 2026) marks call summaries, key topic recognition, talk-to-lis…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-21"
+     "verified_at": "2026-12-28"
     },
     {
      "flag": "annual_lock",
@@ -65,11 +65,11 @@
      "evidence_excerpt": "(read 2026-10-10 and re-verified 2026-11-21 on aircall.io/pricing in a live browser, with Aircall's own country selector on United States) Essentials is $30 per license a month and Professional $50, …",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-21"
+     "verified_at": "2026-12-28"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-12-21",
+   "price_verified_at": "2026-12-28",
    "first_observed_at": "2026-10-10"
   },
   {
@@ -857,12 +857,20 @@
    "entry_price": "$29",
    "entry_price_terms": "Essential · per seat per month",
    "pricing_status": "public",
-   "price_note": "(re-read 2026-12-03 on intercom.com/pricing, US dollars per seat per month, billed annually) Essential $29 (new customers $19, 35% off), Advanced $85, Expert $132; billed monthly $39, $99 and $139 per seat, per Intercom's help article 'Fin and Intercom plans explained' read the same day; every plan includes the Fin AI Agent, charged at $0.99 per outcome over chat and email and $1.99 per Fin Voice outcome (read 26 December 2026). Fin alone for an existing helpdesk: $0.99 per outcome, no seats, minimum monthly commitment. Early Stage programme for startups under $10M raised with a small team: 96% off on the pricing page, 93% off in year 1 on the Early Stage page (read 26 December 2026). Free trial of 14 days, no credit card required, with Fin and the Pro, Proactive Support Plus and Copilot add-ons included during the trial. We have not paid for a plan.",
+   "price_note": "(re-read 2026-12-03 on intercom.com/pricing, US dollars per seat per month, billed annually) Essential $29 (new customers $19, 35% off), Advanced $85, Expert $132; billed monthly $39, $99 and $139 per seat, per Intercom's help article 'Fin and Intercom plans explained' read the same day; every plan includes the Fin AI Agent, charged at $0.99 per outcome over chat and email and $1.99 per Fin Voice outcome (read 26 December 2026). Fin alone for an existing helpdesk: $0.99 per outcome, no seats, minimum monthly commitment. Early Stage programme for startups under $10M raised with a small team: 96% off on the pricing page with monthly billing selected, 93% off with annual billing selected and in year 1 on the Early Stage page (read 28 December 2026). Free trial of 14 days, no credit card required, with Fin and the Pro, Proactive Support Plus and Copilot add-ons included during the trial. We have not paid for a plan.",
    "flags": [
     {
      "flag": "per_seat",
      "evidence": "(re-read 2026-12-03 on intercom.com/pricing, US dollars per seat per month, billed annually) Essential $29 (new customers $19, 35% off), Advanced $85, Expert $132; billed monthly $39, $99 and $139 per seat, per Intercom's help article 'Fin and Intercom plans explained' read the same day; every plan includes the Fin AI Agent, charged at $0.99 per outcome over chat and email and $1.99 per Fin Voice outcome (read 26 December 2026).",
      "evidence_excerpt": "(re-read 2026-12-03 on intercom.com/pricing, US dollars per seat per month, billed annually) Essential $29 (new customers $19, 35% off), Advanced $85, Expert $132; billed monthly $39, $99 and $139 pe…",
+     "source_url": "https://www.intercom.com/pricing",
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-12-03"
+    },
+    {
+     "flag": "annual_lock",
+     "evidence": "Early Stage programme for startups under $10M raised with a small team: 96% off on the pricing page with monthly billing selected, 93% off with annual billing selected and in year 1 on the Early Stage page (read 28 December 2026).",
+     "evidence_excerpt": "Early Stage programme for startups under $10M raised with a small team: 96% off on the pricing page with monthly billing selected, 93% off with annual billing selected and in year 1 on the Early Stag…",
      "source_url": "https://www.intercom.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
      "verified_at": "2026-12-03"
@@ -1065,7 +1073,7 @@
    "entry_price": "$139",
    "entry_price_terms": "Starter · per month for up to 250 AI-handled calls, with a 14-day free trial",
    "pricing_status": "public",
-   "price_note": "(re-verified 2026-11-09 on lucrovox.com/#pricing in a real browser; the phone-agent prices dropped since our 30 October reading; lucrovox.com/lucrochat re-read 2026-11-10 and still showing $29, $59 and $199) The phone agent has three published tiers. Starter is $139 a month for up to 250 AI-handled calls. Pro is $349 for up to 600 calls with CRM integration and advanced lead qualification, and Enterprise $999 for up to 2,000 calls with white-label branding and multi-location support. Higher volume is quote-only. The two lower tiers got cheaper and larger at once, since our 30 October reading had Starter at $199 for 100 calls and Pro at $499 for 500 calls; Enterprise did not move. Starter and Pro carry a 14-day trial, Enterprise 30 days. Paying up front goes through Stripe checkout with a card, but Starter and Pro now also offer “Start Free — No Credit Card” with the line “We build your agent first. Pay only if you keep it.” The FAQ further down still says “all plans include a 14-day free trial”, which undersells the 30 days the Enterprise card shows. On our 17 August reading the pricing page opened with a missed-call ROI calculator and the tier list could not be retrieved at all; the plan table on this site comes and goes, and the calculator's outputs ($500 average job value producing $750 a week and $39,000 a year of lost revenue) are illustrations rather than prices.\n\nLucroChat, the website chat product from the same vendor, sits on lucrovox.com/lucrochat with its own table metered on monthly conversations rather than calls: Starter $29 for up to 1,000 conversations on one website, Growth $59 for up to 3,000 conversations on up to three websites, Professional $199 for up to 10,000 conversations on unlimited websites, each with a 14-day trial and no card required. Its own FAQ agrees, describing pricing as starting at $29 a month for 1,000 conversations. One number on that page does not agree with the rest: the ROI calculator above the table reports its result “Based on Growth plan ($99/mo)” while the table prices Growth at $59. Read the plan table, not the calculator. When we read the page again on 24 December 2026 the table still printed $29, $59 and $199, the FAQ still said pricing starts at $29, and the calculator still said “Based on Growth plan ($99/mo)”. If checkout quotes you another amount, ask the vendor which one applies before you pay. Two products, two meters, one domain — price them separately.",
+   "price_note": "(re-verified 2026-12-28 on lucrovox.com/#pricing in a real browser, unchanged since 9 November, when the phone-agent prices had dropped from our 30 October reading; lucrovox.com/lucrochat re-read 2026-11-10 and still showing $29, $59 and $199) The phone agent has three published tiers. Starter is $139 a month for up to 250 AI-handled calls. Pro is $349 for up to 600 calls with CRM integration and advanced lead qualification, and Enterprise $999 for up to 2,000 calls with white-label branding and multi-location support. Higher volume is quote-only. The two lower tiers got cheaper and larger at once, since our 30 October reading had Starter at $199 for 100 calls and Pro at $499 for 500 calls; Enterprise did not move. Starter and Pro carry a 14-day trial, Enterprise 30 days. Paying up front goes through Stripe checkout with a card, but Starter and Pro now also offer “Start Free — No Credit Card” with the line “We build your agent first. Pay only if you keep it.” The FAQ further down still says “all plans include a 14-day free trial”, which undersells the 30 days the Enterprise card shows. On our 17 August reading the pricing page opened with a missed-call ROI calculator and the tier list could not be retrieved at all; the plan table on this site comes and goes, and the calculator's outputs ($500 average job value producing $750 a week and $39,000 a year of lost revenue) are illustrations rather than prices.\n\nLucroChat, the website chat product from the same vendor, sits on lucrovox.com/lucrochat with its own table metered on monthly conversations rather than calls: Starter $29 for up to 1,000 conversations on one website, Growth $59 for up to 3,000 conversations on up to three websites, Professional $199 for up to 10,000 conversations on unlimited websites, each with a 14-day trial and no card required. Its own FAQ agrees, describing pricing as starting at $29 a month for 1,000 conversations. One number on that page does not agree with the rest: the ROI calculator above the table reports its result “Based on Growth plan ($99/mo)” while the table prices Growth at $59. Read the plan table, not the calculator. When we read the page again on 24 December 2026 the table still printed $29, $59 and $199, the FAQ still said pricing starts at $29, and the calculator still said “Based on Growth plan ($99/mo)”. If checkout quotes you another amount, ask the vendor which one applies before you pay. Two products, two meters, one domain — price them separately.",
    "flags": [
     {
      "flag": "usage_metered",
@@ -1073,12 +1081,12 @@
      "evidence_excerpt": "LucroChat, the website chat product from the same vendor, sits on lucrovox.com/lucrochat with its own table metered on monthly conversations rather than calls: Starter $29 for up to 1,000 conversatio…",
      "source_url": "https://lucrovox.com/#pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-09"
+     "verified_at": "2026-12-28"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-09",
-   "first_observed_at": "2026-11-09"
+   "price_verified_at": "2026-12-28",
+   "first_observed_at": "2026-12-28"
   },
   {
    "name": "MK Website Assistant",
@@ -1290,11 +1298,11 @@
    "category": "Communication & Voice",
    "domain": "ruby.com",
    "review_url": "https://aibuildermarketplace.com/b2b/ruby-review/",
-   "from_price_usd_mo": 250.0,
-   "entry_price": "$250",
+   "from_price_usd_mo": 255.0,
+   "entry_price": "$255",
    "entry_price_terms": "Virtual receptionist… · per month as published",
    "pricing_status": "public",
-   "price_note": "Read on their own plans-and-pricing page, 6 September 2026, and unchanged on 6 October and 19 November 2026. Virtual receptionist plans are sold by monthly minutes: 50 minutes $250, 100 minutes $395, 200 minutes $720, 500 minutes $1,725 — $5.00 a minute at the bottom, $3.45 at the top. Live chat is sold by monthly chats: 10 chats $143, 30 chats $335, 50 chats $520. Add chat to a receptionist plan and those become $115, $268 and $416 — the 20% the page advertises, exact at the two larger tiers and rounded up from $114.40 at the smallest. Larger volumes are quoted. Ruby states there are no extra fees for activation, onboarding, setup, customisation or out-of-hours coverage, and every feature is included at every tier — the plans differ only in the number of minutes or chats. No rate is published for minutes used beyond your plan.",
+   "price_note": "Read on their own plans-and-pricing page, 28 December 2026. Virtual receptionist plans are sold by monthly minutes: 50 minutes $255, 100 minutes $405, 200 minutes $740, 500 minutes $1,770, which is $5.10 a minute at the bottom and $3.54 at the top. That is up from $250, $395, $720 and $1,725 on 19 November 2026; a narrower view of the same page still showed the older $250 to $1,725, so check the figure at signup. Live chat is sold by monthly chats: 10 chats $143, 30 chats $335, 50 chats $520. Add chat to a receptionist plan and those become $115, $268 and $416 — the 20% the page advertises, exact at the two larger tiers and rounded up from $114.40 at the smallest. Larger volumes are quoted. Ruby states there are no extra fees for activation, onboarding, setup, customisation or out-of-hours coverage, and every feature is included at every tier — the plans differ only in the number of minutes or chats. No rate is published for minutes used beyond your plan.",
    "flags": [
     {
      "flag": "usage_metered",
@@ -1302,11 +1310,11 @@
      "evidence_excerpt": "You're paying premium rates for real human receptionists billed per minute: worth it when a missed call is a lost client, but expensive if your call volume is low or an AI answering service would do …",
      "source_url": "https://www.ruby.com/plans-and-pricing/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-19"
+     "verified_at": "2026-12-28"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-19",
+   "price_verified_at": "2026-12-28",
    "first_observed_at": null
   },
   {
@@ -1485,15 +1493,15 @@
    "entry_price": null,
    "entry_price_terms": null,
    "pricing_status": "quote_only",
-   "price_note": "(vendor answer, 23 October 2026; pricing page re-read 6 November 2026 shows no amounts) SupportYourApp does not publish prices: its pricing page says to get custom pricing. In a message to us on 23 October 2026 the company said its Pay-Per-Seat model starts from $1,200 a month and that this model is being reviewed, so treat the figure as a starting point, not a quote. It did not say whether the figure is per seat or for a team. Round-the-clock coverage needs at least 5 seats. Language mix and ticket volume change the price. In a message to us on 24 November 2026 the company said there are now no lock-in contracts and no long-term obligations, so new clients are no longer tied to a 3-, 6- or 12-month term, and that it now points clients to pay-per-resolution billing rather than the older Pay-As-You-Go model; it gave no amount for pay-per-resolution. You can scale up or down within 30 days (vendor answer, 23 October 2026). New clients pay a one-time setup fee, quoted per project; the vendor says existing clients who add a new solution later do not pay it again (24 November 2026). The pricing page also names a Pay-As-You-Go billing model. AI text agents are priced per resolution and AI voice agents per minute and per resolution. SupportCRM, the vendor's inbox, is free alongside another service, or $45 per seat with 1,000 AI responses on its own.",
+   "price_note": "(vendor answer, 23 October 2026; pricing page re-read 28 December 2026 shows no amounts) SupportYourApp does not publish prices: its pricing page says to get custom pricing. In a message to us on 23 October 2026 the company said its Pay-Per-Seat model starts from $1,200 a month and that this model is being reviewed, so treat the figure as a starting point, not a quote. It did not say whether the figure is per seat or for a team. Round-the-clock coverage needs at least 5 seats. Language mix and ticket volume change the price. In a message to us on 24 November 2026 the company said there are now no lock-in contracts and no long-term obligations, so new clients are no longer tied to a 3-, 6- or 12-month term, and that it now points clients to pay-per-resolution billing rather than the older Pay-As-You-Go model; it gave no amount for pay-per-resolution. You can scale up or down within 30 days (vendor answer, 23 October 2026). New clients pay a one-time setup fee, quoted per project; the vendor says existing clients who add a new solution later do not pay it again (24 November 2026). On 28 December 2026 the pricing page sorts the service into three paths (Human Team, AI & Human Agents, AI & Systems) and names the billing models per path: Pay-Per-Seat or Pay-As-You-Go for Human Team and for AI & Systems, and Pay-As-You-Go priced by conversation volume for AI & Human Agents. Older reading (6 November 2026): the pricing page then also said AI text agents are priced per resolution and AI voice agents per minute and per resolution, and that SupportCRM, the vendor's inbox, is free alongside another service or $45 per seat with 1,000 AI responses on its own. Those lines were not on the pricing page on 28 December 2026, and the SupportCRM page could not be read by script that day, so they are not confirmed as current.",
    "flags": [
     {
      "flag": "quote_only",
-     "evidence": "(vendor answer, 23 October 2026; pricing page re-read 6 November 2026 shows no amounts) SupportYourApp does not publish prices: its pricing page says to get custom pricing.",
+     "evidence": "(vendor answer, 23 October 2026; pricing page re-read 28 December 2026 shows no amounts) SupportYourApp does not publish prices: its pricing page says to get custom pricing.",
      "evidence_excerpt": null,
      "source_url": "https://supportyourapp.com/pricing/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-23"
+     "verified_at": "2026-12-28"
     },
     {
      "flag": "per_seat",
@@ -1501,19 +1509,19 @@
      "evidence_excerpt": null,
      "source_url": "https://supportyourapp.com/pricing/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-23"
+     "verified_at": "2026-12-28"
     },
     {
      "flag": "usage_metered",
-     "evidence": "AI text agents are priced per resolution and AI voice agents per minute and per resolution.",
-     "evidence_excerpt": null,
+     "evidence": "Older reading (6 November 2026): the pricing page then also said AI text agents are priced per resolution and AI voice agents per minute and per resolution, and that SupportCRM, the vendor's inbox, is free alongside another service or $45 per seat with 1,000 AI responses on its own.",
+     "evidence_excerpt": "Older reading (6 November 2026): the pricing page then also said AI text agents are priced per resolution and AI voice agents per minute and per resolution, and that SupportCRM, the vendor's inbox, i…",
      "source_url": "https://supportyourapp.com/pricing/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-23"
+     "verified_at": "2026-12-28"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-23",
+   "price_verified_at": "2026-12-28",
    "first_observed_at": null
   },
   {

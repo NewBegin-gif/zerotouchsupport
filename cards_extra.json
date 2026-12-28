@@ -14,7 +14,7 @@
   ],
   "price": "$3.99",
   "price_note": "Individual · per month, regular rate billed annually",
-  "verified": "2026-12-21",
+  "verified": "2026-12-28",
   "catch": "It's the polished, category-leading pick, and it's priced like it: free and cheaper managers exist, so you're paying for the UX, integrations and business controls, not raw functionality.",
   "best": "Teams that want the most polished, secure password manager with solid admin controls and integrations."
  },
@@ -140,7 +140,7 @@
   ],
   "price": "$20",
   "price_note": "Core (per client) · per client per month billed annually",
-  "verified": "2026-10-26",
+  "verified": "2026-12-28",
   "catch": "Cost rises with every client you add, and the most-cited complaint is data connectors that disconnect without a clear warning.",
   "best": "Marketing agencies that need white-label client reports from 90+ integrations: automated, on-brand and hands-off."
  },
@@ -209,7 +209,7 @@
   ],
   "price": "$30",
   "price_note": "Essentials, per licence · per licence per month on annual billing, minimum 3 licences",
-  "verified": "2026-12-21",
+  "verified": "2026-12-28",
   "catch": "Two structural catches: the 3-seat minimum makes the real starting price triple the sticker, and the annual-vs-monthly gap is steep (Professional: $50 vs $70).",
   "best": "Sales and support teams (3+ seats) that want a polished cloud phone system embedded in their CRM/helpdesk, with call routing, analytics and 250+ integrations."
  },
@@ -515,6 +515,13 @@
   "best": "Sales teams that want prospecting data, enrichment and sequencing in one affordable platform."
  },
  "Arbor": {
+  "flags": [
+   [
+    "🆓",
+    "Free tier",
+    "free_tier"
+   ]
+  ],
   "verified": "2026-10-09",
   "catch": "The honest catches: it only exists in deregulated US states, and it only touches the supply rate, since delivery charges stay with your utility.",
   "best": "US households and renters in deregulated states who want set-and-forget savings on the electric bill without becoming rate-shopping hobbyists."
@@ -1787,6 +1794,13 @@
   "pw_soort": "held"
  },
  "Clutch": {
+  "flags": [
+   [
+    "🆓",
+    "Free tier",
+    "free_tier"
+   ]
+  ],
   "verified": "2026-10-06",
   "catch": "It's free to submit a brief, but be clear on what it is: a lead-generation marketplace, not a neutral directory.",
   "best": "Businesses that want to skip manual agency research and get matched quickly with vetted, best-fit service providers for a specific project."
@@ -1938,9 +1952,9 @@
   ],
   "price": "$49",
   "price_note": "Basic · per month billed annually for the whole company with 1 user",
-  "verified": "2026-11-20",
+  "verified": "2026-12-28",
   "catch": "Credit where it is due first: this is company pricing with unlimited projects and no per-user overage inside your tier, which is rare in construction software and cheaper than per-seat rivals for a crew.",
-  "best": "Small and mid-size contractors who want estimating, scheduling and daily logs in one place and can commit to a year: the company-wide fee makes it cheap per head once you have a crew."
+  "best": "Small and mid-size contractors who want estimating, scheduling and daily logs in one place, which takes the Plus plan."
  },
  "Convert": {
   "flags": [
@@ -2177,6 +2191,11 @@
     "🧮",
     "Usage-metered",
     "usage_metered"
+   ],
+   [
+    "🆓",
+    "Free tier",
+    "free_tier"
    ]
   ],
   "price": "$59",
@@ -2356,6 +2375,11 @@
     "🧮",
     "Usage-metered",
     "usage_metered"
+   ],
+   [
+    "🆓",
+    "Free tier",
+    "free_tier"
    ]
   ],
   "verified": "2026-11-17",
@@ -2604,6 +2628,13 @@
   "best": "Shopify stores with genuine repeat business that want a loyalty programme priced on the orders it influences rather than on total volume."
  },
  "Evey Events": {
+  "flags": [
+   [
+    "🆓",
+    "Free tier",
+    "free_tier"
+   ]
+  ],
   "price": "$19",
   "price_note": "Growth · Growth $19 a month plus $0.75 per ticket",
   "verified": "2026-11-26",
@@ -3506,7 +3537,7 @@
  "iContact": {
   "price": "$9",
   "price_note": "from · per month at 500 contacts",
-  "verified": "2026-09-29",
+  "verified": "2026-12-28",
   "catch": "Pricing feels a touch high for what you get, and the Standard plan's hard caps on automations and landing pages push growing teams to upgrade sooner than expected.",
   "best": "Small businesses and nonprofits who want a simple, reliable email tool with strong deliverability and a real marketing advisor included on every paid plan."
  },
@@ -3521,6 +3552,11 @@
     "📅",
     "Annual commit",
     "annual_lock"
+   ],
+   [
+    "🆓",
+    "Free tier",
+    "free_tier"
    ]
   ],
   "price": "$0.25",
@@ -3616,6 +3652,11 @@
     "🧮",
     "Usage-metered",
     "usage_metered"
+   ],
+   [
+    "🆓",
+    "Free tier",
+    "free_tier"
    ]
   ],
   "price": "$20",
@@ -3749,6 +3790,11 @@
     "📅",
     "Annual commit",
     "annual_lock"
+   ],
+   [
+    "🆓",
+    "Free tier",
+    "free_tier"
    ]
   ],
   "price": "$12,000",
@@ -3903,7 +3949,7 @@
   ],
   "price": "$7.99",
   "price_note": "from · per month (10 charts, no watermark)",
-  "verified": "2026-11-04",
+  "verified": "2026-12-28",
   "catch": "The real limit of the free plan is the Kiwi watermark on your storefront; removing it is what the $7.99 buys, and Plus and Ultimate add order-volume charges, listed on kiwisizing.com/pricing.",
   "best": "Apparel and accessory stores where sizing drives returns, and that want charts plus an AI fit recommender without building either: 4.7 stars from 1,216 reviews on 19 September 2026 is a strong base, though the recent ones read differently from the aggregate."
  },
@@ -3936,6 +3982,11 @@
     "🧮",
     "Usage-metered",
     "usage_metered"
+   ],
+   [
+    "🆓",
+    "Free tier",
+    "free_tier"
    ]
   ],
   "price": "$39",
@@ -4220,7 +4271,7 @@
   ],
   "price": "$139",
   "price_note": "Starter · per month for up to 250 AI-handled calls, with a 14-day free trial",
-  "verified": "2026-11-09",
+  "verified": "2026-12-28",
   "catch": "The meter is AI-handled calls: Starter’s 250 calls a month is about eight a day, and the jump from there is steep ($139 → $349 → $999).",
   "coupon": {
    "code": "AIBUILDER25",
@@ -4607,6 +4658,11 @@
     "🧮",
     "Usage-metered",
     "usage_metered"
+   ],
+   [
+    "🆓",
+    "Free tier",
+    "free_tier"
    ]
   ],
   "price": "$15",
@@ -4669,6 +4725,11 @@
     "📅",
     "Annual commit",
     "annual_lock"
+   ],
+   [
+    "🆓",
+    "Free tier",
+    "free_tier"
    ]
   ],
   "price": "$29",
@@ -4744,6 +4805,11 @@
     "🧮",
     "Usage-metered",
     "usage_metered"
+   ],
+   [
+    "🆓",
+    "Free tier",
+    "free_tier"
    ]
   ],
   "price": "$19.90",
@@ -4982,11 +5048,6 @@
     "🧩",
     "Add-ons extra",
     "addons_extra"
-   ],
-   [
-    "🆓",
-    "Free tier",
-    "free_tier"
    ]
   ],
   "price": "$29",
@@ -7292,7 +7353,7 @@
   ],
   "price": "$47",
   "price_note": "from · per user a month",
-  "verified": "2026-11-28",
+  "verified": "2026-12-28",
   "catch": "Per-user pricing is honest and simple, but it means the cost scales linearly with headcount: a ten-person crew is a real monthly number, not the single-seat sticker.",
   "coupon": {
    "code": "",
@@ -7311,6 +7372,11 @@
     "📅",
     "Annual commit",
     "annual_lock"
+   ],
+   [
+    "🆓",
+    "Free tier",
+    "free_tier"
    ]
   ],
   "price": "$9",
@@ -8117,11 +8183,6 @@
  "ZenZap": {
   "flags": [
    [
-    "🪑",
-    "Per-seat pricing",
-    "per_seat"
-   ],
-   [
     "🧮",
     "Usage-metered",
     "usage_metered"
@@ -8130,6 +8191,11 @@
     "🧩",
     "Add-ons extra",
     "addons_extra"
+   ],
+   [
+    "📅",
+    "Annual commit",
+    "annual_lock"
    ]
   ],
   "price": "$51",
@@ -8255,6 +8321,11 @@
     "🪑",
     "Per-seat pricing",
     "per_seat"
+   ],
+   [
+    "🆓",
+    "Free tier",
+    "free_tier"
    ]
   ],
   "price": "€1",
@@ -8297,6 +8368,13 @@
   "best": "People who want several image and video models behind one balance and one interface: switching between Nano Banana, GPT Image 2, Seedance, Kling."
  },
  "Skip To Checkout": {
+  "flags": [
+   [
+    "🆓",
+    "Free tier",
+    "free_tier"
+   ]
+  ],
   "verified": "2026-12-13",
   "catch": "The cart skip blinds the measurement you would use to judge it.",
   "best": "Shopify merchants who want a free sticky buy button, or who need to hide add-to-cart and express-payment buttons on products they list online but sell in person."
@@ -8410,6 +8488,13 @@
   "pw_soort": "restructure"
  },
  "Warn": {
+  "flags": [
+   [
+    "🆓",
+    "Free tier",
+    "free_tier"
+   ]
+  ],
   "price": "$6.99",
   "price_note": "from · per month for unlimited (non-Plus stores), $12.99/mo Plus Plan",
   "verified": "2026-12-05",
@@ -9032,7 +9117,7 @@
   ],
   "price": "€29",
   "price_note": "Starter · billed monthly",
-  "verified": "2026-10-28",
+  "verified": "2026-12-28",
   "catch": "Designing is free but downloading is paid, and once you download you lose the refund; the plan page shows no one-off logo price, though 1,000 Customer Club credits unlock a brand for good (read 24 December 2026).",
   "best": "Small businesses, solo founders and agencies that want a logo, a matching brand kit and on-brand social posts, bio pages and a simple website from one tool."
  },
@@ -9247,6 +9332,11 @@
     "🪑",
     "Per-seat pricing",
     "per_seat"
+   ],
+   [
+    "🆓",
+    "Free tier",
+    "free_tier"
    ]
   ],
   "price": "$3.25",
@@ -9313,6 +9403,11 @@
     "🧩",
     "Add-ons extra",
     "addons_extra"
+   ],
+   [
+    "🆓",
+    "Free tier",
+    "free_tier"
    ]
   ],
   "price": "$149",
@@ -9449,7 +9544,7 @@
   ],
   "price": "€2.49",
   "price_note": "from · per month (€1.99 yearly)",
-  "verified": "2026-10-28",
+  "verified": "2026-12-28",
   "catch": "No refunds once a payment is processed, and monthly AI credits reset to the plan allowance at renewal and fall to zero if you cancel.",
   "best": "People who edit photos and make quick social and marketing images in the browser and want a cheap ad-free editor, with optional AI image."
  },
@@ -9525,6 +9620,11 @@
     "🧮",
     "Usage-metered",
     "usage_metered"
+   ],
+   [
+    "🆓",
+    "Free tier",
+    "free_tier"
    ]
   ],
   "price": "$79",
@@ -9733,6 +9833,11 @@
     "📅",
     "Annual commit",
     "annual_lock"
+   ],
+   [
+    "🆓",
+    "Free tier",
+    "free_tier"
    ]
   ],
   "price": "$10",
@@ -10117,6 +10222,13 @@
   "best": "Recruitment and staffing agencies that want an applicant tracking system and a client CRM in one place, with a Chrome sourcing extension, a hiring manager portal."
  },
  "Froonze": {
+  "flags": [
+   [
+    "🆓",
+    "Free tier",
+    "free_tier"
+   ]
+  ],
   "verified": "2026-12-20",
   "catch": "Each plugin is billed separately by order volume, and the 14-day trial is spent once for the whole app.",
   "best": "Shopify stores that want loyalty points, VIP tiers, referrals and a wishlist with restock and price-drop alerts from one vendor, paying only for the modules they use."
@@ -10195,6 +10307,11 @@
     "📅",
     "Annual commit",
     "annual_lock"
+   ],
+   [
+    "🆓",
+    "Free tier",
+    "free_tier"
    ]
   ],
   "price": "$144",
@@ -10490,6 +10607,11 @@
     "📈",
     "Renewal jump",
     "renewal_jump"
+   ],
+   [
+    "🆓",
+    "Free tier",
+    "free_tier"
    ]
   ],
   "price": "$49.50",
@@ -11219,6 +11341,11 @@
  "Zapier": {
   "flags": [
    [
+    "🧮",
+    "Usage-metered",
+    "usage_metered"
+   ],
+   [
     "🆓",
     "Free tier",
     "free_tier"
@@ -11226,8 +11353,8 @@
   ],
   "price": "$19.99",
   "price_note": "Professional · Free $0 with 100 tasks a month and two-step Zaps",
-  "verified": "2026-11-16",
-  "catch": "Connects thousands of apps without code; free plan, paid from $19.99.",
+  "verified": "2026-12-28",
+  "catch": "Connects thousands of apps without code; free plan, paid from $19.99 a month billed yearly.",
   "best": "Small teams and founders who want to connect the apps they already use so data moves on its own, and are happy to pay per task as volume grows."
  },
  "Gymcatch": {
@@ -11405,6 +11532,11 @@
     "🧩",
     "Add-ons extra",
     "addons_extra"
+   ],
+   [
+    "🆓",
+    "Free tier",
+    "free_tier"
    ]
   ],
   "verified": "2026-11-18",
@@ -11551,6 +11683,13 @@
   "best": "Small sales teams and growing businesses that want a CRM with pipelines, plus helpdesk and invoicing, at a per seat price and a free plan to start."
  },
  "TrueMargin": {
+  "flags": [
+   [
+    "🆓",
+    "Free tier",
+    "free_tier"
+   ]
+  ],
   "verified": "2026-11-20",
   "catch": "Shopify app that shows profit per order from the cost per item on your products; free on its App Store page.",
   "best": "Small Shopify stores that want a margin per order from the cost per item they already keep in Shopify, at no cost for now."
@@ -11747,6 +11886,13 @@
   "best": "Small Shopify stores that want AI-drafted welcome, abandoned cart and winback emails with a 7 day free trial."
  },
  "BSS B2B Request a Quote": {
+  "flags": [
+   [
+    "🆓",
+    "Free tier",
+    "free_tier"
+   ]
+  ],
   "price": "$19",
   "price_note": "Growth · per month, Growth $19 / month, or $194.40/year, on the Shopify App Store listing…",
   "verified": "2026-12-12",
@@ -11768,6 +11914,13 @@
   "best": "Shopify stores that run discount codes and want to see where they leak and lock a code to a protected link."
  },
  "Section Store": {
+  "flags": [
+   [
+    "🆓",
+    "Free tier",
+    "free_tier"
+   ]
+  ],
   "price": "$20",
   "price_note": "Section Store Plus · Plus $20 a month on the Shopify App Store listing, read 23 December 2026",
   "verified": "2026-12-23",
@@ -11869,6 +12022,11 @@
     "🧩",
     "Add-ons extra",
     "addons_extra"
+   ],
+   [
+    "🆓",
+    "Free tier",
+    "free_tier"
    ]
   ],
   "price": "$9",
@@ -12414,6 +12572,13 @@
   "best": "Freelancers and consultants who book calls with new leads and want a booking chat that gives them a short brief before the call, starting on the Free plan."
  },
  "HelpRange": {
+  "flags": [
+   [
+    "🆓",
+    "Free tier",
+    "free_tier"
+   ]
+  ],
   "price": "$49",
   "price_note": "from · per month ($39 yearly)",
   "verified": "2026-12-23",
@@ -12508,6 +12673,13 @@
   "best": "Shopify stores with higher prices or one off items, where shoppers already ask for a deal and you would rather counter than send one coupon to everyone."
  },
  "CS Export Product Images": {
+  "flags": [
+   [
+    "🆓",
+    "Free tier",
+    "free_tier"
+   ]
+  ],
   "price": "$29",
   "price_note": "Starter · per month on the Shopify App Store listing, read 27 December…",
   "verified": "2026-12-27",
