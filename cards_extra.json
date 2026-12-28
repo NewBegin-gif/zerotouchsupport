@@ -1590,7 +1590,7 @@
   "price": "$17",
   "price_note": "from · a month billed annually ($200 upfront), or $20 a month billed monthly",
   "verified": "2026-12-18",
-  "catch": "The honest catch is usage limits: even on Pro you can hit a ceiling mid-session on a heavy day, and the step up to Max or Ultra is a real $100 or $200 a month: you're buying headroom, not extra features.",
+  "catch": "The honest catch is usage limits: even on Pro you can hit a ceiling mid-session on a heavy day, and the step up to Max or Ultra is a real $100 or $200 a month: you're buying mostly headroom, plus a monthly API credit of $100 on Max or $200 on Ultra (read 28 December 2026).",
   "best": "Developers, writers, analysts and researchers who want strong reasoning, coding and long-document work, and a model that's careful and direct rather than eager to please."
  },
  "Clay": {
@@ -7932,7 +7932,7 @@
   "price": "$79",
   "price_note": "Business · per month billed annually (Save 20% toggle)",
   "verified": "2026-12-13",
-  "catch": "Bandwidth is the meter that decides your bill, and it is the one number you cannot predict before you publish.",
+  "catch": "Bandwidth is the meter you cannot predict before you publish, and on Business storage past 250 GB is billed as well (read 28 December 2026).",
   "best": "Marketing teams who want video on their own site with real analytics and lead capture, and who care that the player does not recommend a competitor's video afterwards."
  },
  "Wiz Checkout Upsell": {
@@ -8247,7 +8247,7 @@
   ],
   "price": "$99",
   "price_note": "Basic · per month for 25 sorted collections and 100,000 serves",
-  "verified": "2026-11-17",
+  "verified": "2026-12-28",
   "catch": "The jump from free to paid is steep at $99 a month and buys mostly capacity: search, recommendations and post-purchase are already in the free tier, while Customers Also Bought recipes start on Basic.",
   "best": "Shopify stores with large or fast-changing catalogues where product order is a merchandising decision (seasonal ranges, frequent stock-outs."
  },
@@ -10033,7 +10033,7 @@
   "price_note": "Starter (per user) · per user per month, 5,000 credits",
   "verified": "2026-12-18",
   "catch": "Per user from $149 a month; credits not explained; fees non-refundable.",
-  "best": "B2B sales teams first, and founders who do their own selling second, who want leads chosen by a recent signal (a funding round, a new role."
+  "best": "B2B sales teams first, and founders who do their own selling second, who want leads chosen by a recent signal (a job change, engagement with their niche."
  },
  "Brandify": {
   "flags": [
@@ -10314,7 +10314,7 @@
   "price": "$7",
   "price_note": "Monthly · billed monthly, 2 devices",
   "verified": "2026-11-14",
-  "catch": "Data stays per device unless you pay extra for Cloud sync: +$3/mo on Monthly, +$28/yr on Yearly.",
+  "catch": "Data stays per device unless you pay extra for Cloud sync: +$3/mo on Monthly, +$28/yr on Yearly (checkout, 18 November 2026; the pricing page says +$3 a month on any plan, read 28 December 2026).",
   "best": "Small businesses that run an imprest petty cash float (shops, restaurants, site offices, clinics, schools) and want receipts."
  },
  "PrintSage": {
@@ -10516,7 +10516,7 @@
   "price": "$49",
   "price_note": "Basic · Basic billed monthly, shown with a dollar sign…",
   "verified": "2026-11-14",
-  "catch": "Refunds only within 24 hours of a new subscription; after that payments are non-refundable.",
+  "catch": "No refunds under any circumstances (read 28 December 2026).",
   "best": "Small businesses, freelancers and agencies that want rank tracking, site crawling and competitor reports in one SEO tool with a no-card trial."
  },
  "DataHawk": {
@@ -10653,10 +10653,6 @@
   "price_note": "Starter · Starter billed monthly, for one business or a few clients",
   "verified": "2026-12-03",
   "catch": "Usage and add-on fees come on top of the plan.",
-  "coupon": {
-   "code": "",
-   "label": "via our link: 50% off the first 3 months of the HighLevel Founder plan for…"
-  },
   "best": "Marketing agencies and consultants who manage several clients and want CRM, funnels, texting, email and automation in one white-label platform."
  },
  "Upwork": {
@@ -11843,7 +11839,7 @@
   "price": "$200",
   "price_note": "One campaign · paid once for one campaign of up to 10 items, no subscription",
   "verified": "2026-11-28",
-  "catch": "Shopify app that gets video reviews from real buyers; the first campaign of up to 10 videos is free, then $200 once per campaign.",
+  "catch": "Shopify app that gets video reviews from real buyers; the first campaign of up to 10 videos is free, then $200 once per campaign on reviewers.com, or $150 a month for 1 campaign on the Shopify listing (read 28 December 2026).",
   "best": "Shopify brands that want video reviews from US shoppers and are ready to give the product away."
  },
  "Guideflow": {
