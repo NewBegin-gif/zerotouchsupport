@@ -108,7 +108,7 @@
   "price": "$49",
   "price_note": "from · per month (read 26 December 2026)",
   "verified": "2026-12-26",
-  "catch": "The honest math on Self-Serve is $49 a month, which covers the first $500 of ad spend, plus 10% of everything above it: $49 up to $500 of spend, $499 at $5,000, and never more than $3,049 a month (read 26 December 2026).",
+  "catch": "The honest math on Self-Serve is $49 a month, which covers the first $500 of ad spend, plus 10% of everything above it: $49 up to $500 of spend, $499 at $5,000, and never more than $3,249 a month (read 28 December 2026).",
   "best": "E-commerce stores (Shopify, WooCommerce, BigCommerce) that want automated, largely hands-off retargeting and prospecting ads on Meta and Google."
  },
  "AfterSell": {
@@ -3299,7 +3299,7 @@
   "catch": "Two honest limits: it's pricier than alternatives with thin mid-tier options, and several users report slow customer service (sometimes a week or more to reply).",
   "coupon": {
    "code": "READYTOGROW",
-   "label": "40% off your first six months for new solo providers and new…"
+   "label": "40% off the Plus plan for your first 6 months with the code…"
   },
   "best": "Growing group practices (10+ clinicians) in health, wellness and nutrition that need multi-provider scheduling, telehealth and a real API to automate operations."
  },
@@ -4120,6 +4120,10 @@
   "price_note": "from · per month (or $44 annually) but with a $5 fee per paid enrollment",
   "verified": "2026-11-17",
   "catch": "The detail most people miss is Starter's $5-per-paid-enrollment fee: at any real sales volume it quietly makes Starter more expensive than the flat Pro Trainer plan, so the \"cheap\" tier often isn't.",
+  "coupon": {
+   "code": "",
+   "label": "via our link: 15% off a new monthly plan for 12 months"
+  },
   "best": "Course creators and training businesses that want a branded school with interactive video, assessments, certificates and a built-in checkout."
  },
  "Leavo": {
@@ -4247,7 +4251,7 @@
   "price": "$17",
   "price_note": "from · per month, or $14/mo billed annually, at 250 contacts",
   "verified": "2026-12-02",
-  "catch": "Without the paid AI add-on, flows are button-and-script based: type something unexpected and the bot falls back.",
+  "catch": "Without Manychat AI, flows are button-and-script based: type something unexpected and the bot falls back.",
   "best": "Creators and brands running comment-to-DM and multi-channel (Instagram, Messenger, WhatsApp) marketing funnels: its killer feature works reliably."
  },
  "MarketerHire": {
@@ -4411,16 +4415,10 @@
   "best": "Teams that think visually: brainstorms, flowcharts, retros, workshops and planning on an infinite shared canvas with strong templates and facilitation tools."
  },
  "Mktg.ai": {
-  "flags": [
-   [
-    "🔒",
-    "Hidden pricing",
-    "quote_only"
-   ]
-  ],
-  "price_state": "quote-only",
-  "verified": "2026-11-18",
-  "catch": "No readable price: the pricing page loads in the browser only, and the FAQ names the tiers but no figure.",
+  "price": "$99",
+  "price_note": "Starter · per month on monthly billing: one brand, one channel, 2 seats",
+  "verified": "2026-12-28",
+  "catch": "Starter covers one channel and one brand; more brands means Enterprise.",
   "best": "Marketing teams with real media spend across channels who want an always-on AI analyst: every ad and post tied to its own spend and results."
  },
  "Modelize": {
@@ -5831,9 +5829,9 @@
     "usage_metered"
    ]
   ],
-  "price": "$250",
+  "price": "$255",
   "price_note": "Virtual receptionist… · per month as published",
-  "verified": "2026-11-19",
+  "verified": "2026-12-28",
   "catch": "You're paying premium rates for real human receptionists billed per minute: worth it when a missed call is a lost client, but expensive if your call volume is low or an AI answering service would do the job for a fraction.",
   "best": "Client-driven service businesses (law, home services, clinics) where a live human answering every call directly wins business.",
   "pw": "price held",
@@ -6481,7 +6479,7 @@
   ],
   "price": "$29",
   "price_note": "from · per month, 5 profiles, 1 workspace, 1 user",
-  "verified": "2026-11-27",
+  "verified": "2026-12-28",
   "catch": "You are billed per social profile, not per person, and a profile is one brand account on one network.",
   "best": "Solo marketers and small agencies who post to several networks on a schedule and want evergreen recycling rather than a queue that empties."
  },
@@ -7962,9 +7960,9 @@
   "best": "Outbound teams that want cold email plus LinkedIn outreach, priced by emails sent, with unlimited seats and email accounts included instead of per-user fees."
  },
  "World Businesses for Sale": {
-  "price": "£49",
-  "price_note": "from · a month (£147 per six months), broker plans from £395",
-  "verified": "2026-11-15",
+  "price": "£39",
+  "price_note": "from · a month on monthly billing, broker plans from £295",
+  "verified": "2026-12-28",
   "catch": "On the broker plans you pay twice: a listing fee up front AND commission when it sells (3% on Basic, 2% on Standard, 1% on Premium) on contracts of 6, 9 and 12 months.",
   "best": "Owners selling established, often brick-and-mortar businesses (restaurants, shops, services."
  },
@@ -11502,17 +11500,12 @@
     "🪑",
     "Per-seat pricing",
     "per_seat"
-   ],
-   [
-    "🧩",
-    "Add-ons extra",
-    "addons_extra"
    ]
   ],
   "price": "$2",
   "price_note": "from · per employee per month",
-  "verified": "2026-11-18",
-  "catch": "Price only via G2 listing; no buyer reviews yet.",
+  "verified": "2026-12-28",
+  "catch": "Annual agreement required; no buyer reviews yet.",
   "best": "HR and people teams at employers of any size that want a giving or social-impact perk without payroll deductions, employee donations or a company-funded donation budget."
  },
  "DocHub": {
@@ -12424,7 +12417,7 @@
   "price": "$49",
   "price_note": "from · per month ($39 yearly)",
   "verified": "2026-12-23",
-  "catch": "Tracked links and data rooms with an NDA gate, priced per team; Free covers 100 views a month, paid plans start at $49 a month.",
+  "catch": "Tracked links and data rooms with an NDA gate, priced per team; Free covers 100 views a month (full viewer details for the first 30), paid plans start at $49 a month.",
   "coupon": {
    "code": "aibuilder",
    "label": "10% off the first year of a yearly plan"

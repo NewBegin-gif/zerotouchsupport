@@ -220,7 +220,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://zerotouchsupport.com/ruby-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Ruby: $5.00 a minute at the bottom, $3.45 at the top. You're paying premium rates for real human receptionists billed per minute.
-- Price: Read on their own plans-and-pricing page, 6 September 2026, and unchanged on 6 October and 19 November 2026. Virtual receptionist plans are sold by monthly minutes: 50 minutes $250, 100 minutes $395, 200 minutes $720, 500 minutes $1,725 — $5.00 a minute at the bottom, $3.45 at the top.
+- Price: Read on their own plans-and-pricing page, 28 December 2026. Virtual receptionist plans are sold by monthly minutes: 50 minutes $255, 100 minutes $405, 200 minutes $740, 500 minutes $1,770, which is $5.10 a minute at the bottom and $3.54 at the top.
 
 ## Salesmessage
 - Review: https://zerotouchsupport.com/salesmessage-review.html
