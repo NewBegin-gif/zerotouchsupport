@@ -1708,7 +1708,7 @@
   ],
   "price": "$19",
   "price_note": "Solo, per user · per month, billed month to month",
-  "verified": "2026-12-21",
+  "verified": "2026-12-29",
   "catch": "The built-in calling is the draw, but call and SMS credits stack on top of the seat price: a '$99' plan can effectively cost ~$160/user once a rep dials 50+ times a day.",
   "coupon": {
    "code": "STACK20",
@@ -4461,7 +4461,7 @@
   ],
   "price": "$8",
   "price_note": "from · per member a month, billed annually ($10 billed monthly)",
-  "verified": "2026-12-21",
+  "verified": "2026-12-29",
   "catch": "Per-member pricing charges for every member added to the workspace, so an org-wide rollout multiplies at full headcount, and the free plan's cap of 3 editable boards is workspace-wide, not per person.",
   "best": "Teams that think visually: brainstorms, flowcharts, retros, workshops and planning on an infinite shared canvas with strong templates and facilitation tools."
  },
@@ -6139,7 +6139,7 @@
   ],
   "price": "€28",
   "price_note": "Lite · billed monthly",
-  "verified": "2026-12-21",
+  "verified": "2026-12-29",
   "catch": "The pricing has layers: a per-label fee on top of the subscription, plus carrier surcharges that can land on invoices weeks later.",
   "best": "European e-commerce stores that want easy multi-carrier shipping (DHL, PostNL, Colissimo, GLS, DPD), branded tracking and a returns portal live in under 30 minutes."
  },
@@ -7937,8 +7937,8 @@
   "verified": "2026-11-20",
   "catch": "Everything is credits, and generating a site burns them fast: Wegic's own page notes a single generation can cost over $10 in credits, while the free plan gives 100 credits once.",
   "coupon": {
-   "code": "",
-   "label": "via our link: 10% off any Wegic plan"
+   "code": "NEWSTART15",
+   "label": "15% off all Wegic subscriptions until 12 January 2027 with the…"
   },
   "best": "Non-technical founders who want an AI to build and host a simple site fast, and are comfortable with usage-based credit pricing."
  },
@@ -7971,7 +7971,7 @@
  "Wing Assistant": {
   "price": "$699",
   "price_note": "General Virtual… · per month as published",
-  "verified": "2026-12-21",
+  "verified": "2026-12-29",
   "catch": "You're renting a person, not automating a task: a good VA is real leverage, but only if you already have documented, delegatable work.",
   "best": "Founders drowning in delegatable admin who have processes to hand off and want a managed VA without recruiting one themselves."
  },
