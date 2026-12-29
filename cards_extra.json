@@ -12624,6 +12624,25 @@
   "catch": "App you run on your computer that checks Meta's Ad Library in 28 European markets and says PASS, UNSURE or FAIL for a product; EUR 39 one time.",
   "best": "Sellers in Europe who test products with paid ads and want a quick yes or no from public Meta ad data before buying stock."
  },
+ "Staff Time Tracker": {
+  "flags": [
+   [
+    "🪑",
+    "Per-seat pricing",
+    "per_seat"
+   ],
+   [
+    "🆓",
+    "Free tier",
+    "free_tier"
+   ]
+  ],
+  "price": "$7",
+  "price_note": "Pro · per user per month with monthly billing, shown in the app after sign-up",
+  "verified": "2026-12-28",
+  "catch": "Clicking play in the browser does nothing.",
+  "best": "Small teams of up to 10 people that log their hours by hand and want a free timesheet per project."
+ },
  "Dashform": {
   "flags": [
    [
@@ -12735,5 +12754,26 @@
   "verified": "2026-12-28",
   "catch": "Shopify app that adds custom fields such as a text box to product pages and carries the input into the cart; free plan, paid from $9.99 a month.",
   "best": "Small Shopify stores that sell personalised or made to order products and need a text field or choice on the product page, carried into the order, without paying first."
+ },
+ "Market Sync": {
+  "price": "$9.99",
+  "price_note": "New Year Offer · per marketplace per month on the Shopify App Store listing, for new…",
+  "verified": "2026-12-28",
+  "catch": "We could not test the part you would buy it for.",
+  "best": "Shopify stores that already have seller accounts on bol, Amazon, eBay or another European marketplace and want orders and stock in one place."
+ },
+ "MBC Bundles": {
+  "flags": [
+   [
+    "🆓",
+    "Free tier",
+    "free_tier"
+   ]
+  ],
+  "price": "$15.99",
+  "price_note": "Tier-1 · per month on the Shopify App Store listing, up to 250 store orders",
+  "verified": "2026-12-28",
+  "catch": "We did not see the offer block on a product page, because we did not switch the app on in the theme.",
+  "best": "Shopify stores with up to 250 orders a month that want quantity discounts which work in the cart and at checkout."
  }
 }
