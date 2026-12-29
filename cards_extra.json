@@ -488,7 +488,7 @@
   "price_note": "Lite · billed monthly, as published for all three tiers",
   "verified": "2026-12-04",
   "catch": "The $39.50 headline is a three-month rate against a $79 list price, so the bill doubles in month four; users beyond the two included cost $20 a month each.",
-  "best": "Small nonprofits and faith-based organisations that need true fund accounting rather than general small-business bookkeeping: tracking restricted and unrestricted funds separately is the thing generic tools cannot do."
+  "best": "Small nonprofits and faith-based organisations that need true fund accounting rather than general small-business bookkeeping."
  },
  "Apollo": {
   "flags": [
@@ -1460,7 +1460,7 @@
  "Carbon6": {
   "verified": "2026-11-20",
   "catch": "Ownership has moved twice: SPS Commerce bought Carbon6 in February 2025, then on 30 June 2026 sold the 3P revenue-recovery business, which now runs under the Carbon6 name again.",
-  "best": "Amazon sellers who want reimbursements, advertising, inventory and sourcing tools from one vendor and are content to buy them tool by tool: the suite trades under the Carbon6 brand again since 30 Jun 2026, so there is a named counterparty on the contract."
+  "best": "Amazon sellers who want reimbursements, advertising, inventory and sourcing tools from one vendor and are content to buy them tool by tool."
  },
  "Castmagic": {
   "flags": [
@@ -2073,7 +2073,7 @@
   "price_state": "quote-only",
   "verified": "2026-11-20",
   "catch": "The pricing page shows no price and the demo form only says plans for small and mid-size businesses start at $30,000 a year, so the real number needs sales, and the entry plan is smaller than it looks: Professional covers 2 users and 1 integration.",
-  "best": "Excel-bound finance teams that have outgrown the spreadsheet plumbing but not the spreadsheets: consolidating several entities or data sources into one governed set of numbers, with planning, reporting and dashboards on top, while the models stay in Excel."
+  "best": "Excel-bound finance teams that have outgrown the spreadsheet plumbing but not the spreadsheets."
  },
  "Deel": {
   "flags": [
@@ -2644,14 +2644,15 @@
  "Evolve": {
   "flags": [
    [
-    "🔒",
-    "Hidden pricing",
-    "quote_only"
+    "🪑",
+    "Per-seat pricing",
+    "per_seat"
    ]
   ],
-  "price_state": "quote-only",
-  "verified": "2026-11-23",
-  "catch": "It's built for large organizations: the site claims 100+ enterprises deployed globally and 2.9M+ learners trained, with Danone among the named references, and the sales-led, quote-only motion reflects that: there is no self-serve tier to trial quietly, so smaller teams can't just kick the tires before procurement gets involved.",
+  "price": "$400",
+  "price_note": "Create courses… · Starting at $400 a month platform fee on evolveplatform.ai/pricing…",
+  "verified": "2026-12-29",
+  "catch": "Every amount on the pricing page is a starting price, and the per-employee plans count at least 100 licenses.",
   "best": "Enterprises and scale-ups that need structured, measurable training rolled out across hundreds of employees: branded academies, AI-generated courses."
  },
  "Expandi": {
@@ -2992,7 +2993,7 @@
   "price_note": "Lite · per month at the REGULAR rate",
   "verified": "2026-12-04",
   "catch": "Two things multiply the number you first see. The promotional rates end: on 4 December 2026 the page shows 80% off for three months (Lite $4.60, Plus $8.60, Premium $14 a month), after which you pay $23, $43 or $70.",
-  "best": "Freelancers and small service firms who bill time and want invoicing that chases payment for them: the client cap is generous enough at Plus for most one-person businesses."
+  "best": "Freelancers and small service firms who bill time and want invoicing that chases payment for them."
  },
  "Freshchat": {
   "flags": [
@@ -3059,7 +3060,7 @@
   "price_note": "Freshdesk Growth · per agent per month billed annually",
   "verified": "2026-11-20",
   "catch": "Freshworks is not a product, it is nine of them behind a pricing page that contains no price.",
-  "best": "Teams who want a support desk that is cheaper per agent than the category leaders and will use the annual commitment: Growth at $19 is real value if ticketing is all you need."
+  "best": "Teams who want a support desk that is cheaper per agent than the category leaders and will use the annual commitment."
  },
  "FullEnrich": {
   "flags": [
@@ -3951,7 +3952,7 @@
   "price_note": "from · per month (10 charts, no watermark)",
   "verified": "2026-12-28",
   "catch": "The real limit of the free plan is the Kiwi watermark on your storefront; removing it is what the $7.99 buys, and Plus and Ultimate add order-volume charges, listed on kiwisizing.com/pricing.",
-  "best": "Apparel and accessory stores where sizing drives returns, and that want charts plus an AI fit recommender without building either: 4.7 stars from 1,216 reviews on 19 September 2026 is a strong base, though the recent ones read differently from the aggregate."
+  "best": "Apparel and accessory stores where sizing drives returns, and that want charts plus an AI fit recommender without building either."
  },
  "Kixie": {
   "flags": [
@@ -4117,7 +4118,7 @@
   "price_note": "Discover · per month billed annually",
   "verified": "2026-12-22",
   "catch": "The price is set by how many companies Leadfeeder identifies a month: €79 covers up to 50 on Discover billed annually, and 501-1,000 companies cost €309 (€441 month to month).",
-  "best": "B2B teams with real website traffic and a sales team that will actually work the list: the free tier is enough to find out whether your traffic contains anyone worth calling.",
+  "best": "B2B teams with real website traffic and a sales team that will actually work the list.",
   "pw": "price up Aug 2026",
   "pw_soort": "increase"
  },
@@ -5542,7 +5543,7 @@
   "price_note": "from · per month (list, plus VAT) - a six-month 90% promo brings it to £1",
   "verified": "2026-11-27",
   "catch": "The 90% offer is the number to be careful with, because it is the one you will see everywhere and it is not what you will pay.",
-  "best": "UK sole traders and small businesses that need Making Tax Digital submissions handled and would rather their accountant worked in the same system they do: the accountant access on every tier is the practical reason most people land here."
+  "best": "UK sole traders and small businesses that need Making Tax Digital submissions handled and would rather their accountant worked in the same system they do."
  },
  "QuickSigner": {
   "flags": [
@@ -6086,7 +6087,7 @@
  "Seller Investigators": {
   "verified": "2026-10-11",
   "catch": "Contingency pricing is the honest kind, you pay only out of money that arrived, but 25% of a recovery is not the same as 25% of a profit, and there is one question that decides whether this is worth it for you.",
-  "best": "Established FBA sellers with enough inventory movement that discrepancies add up and nobody in-house has time to file case-by-case claims: the contingency model means an audit costs you nothing but the access you grant."
+  "best": "Established FBA sellers with enough inventory movement that discrepancies add up and nobody in-house has time to file case-by-case claims."
  },
  "Seller Snap": {
   "flags": [
@@ -6238,7 +6239,7 @@
   ],
   "verified": "2026-11-29",
   "catch": "Unlimited users on every paid tier is unusual in this category and worth saying first: put your whole crew in without the bill moving.",
-  "best": "Trades and service businesses with a crew, where per-user pricing elsewhere punishes you for having enough people: this is one of the few tools in the category that does not."
+  "best": "Trades and service businesses with a crew, where per-user pricing elsewhere punishes you for having enough people."
  },
  "Shiftie": {
   "flags": [
@@ -7787,7 +7788,7 @@
   "price_state": "quote-only",
   "verified": "2026-11-23",
   "catch": "Multivariate testing and complex targeting are not in Growth, and Pro has no public price, and the UI is dense with options.",
-  "best": "Teams that want an experience-optimisation platform (A/B testing + heatmaps + personalisation) with Bayesian statistics and a higher budget: the public page shows no prices, and our trial account showed Growth at $1,118 a month billed yearly for 100,000 tested users."
+  "best": "Teams that want an experience-optimisation platform (A/B testing + heatmaps + personalisation) with Bayesian statistics and a higher budget."
  },
  "Warmup Inbox": {
   "flags": [
@@ -7846,7 +7847,7 @@
   "price_note": "Basic Plan · per month for up to 50 store locations, or $67.10 a year",
   "verified": "2026-12-26",
   "catch": "The pricing page reads like a feature ladder and behaves like a counter.",
-  "best": "Retailers and brands with physical stockists who want a Google Maps locator on their Shopify storefront without setting up a Maps API key or paying Google directly: the app handles the key on every tier, including the free one, which removes the developer step."
+  "best": "Retailers and brands with physical stockists who want a Google Maps locator on their Shopify storefront without setting up a Maps API key or paying Google directly."
  },
  "Weave": {
   "price": "$199",
@@ -8135,7 +8136,7 @@
   "price_note": "from · a year and Worry-Free Compliance $199 a year",
   "verified": "2026-11-27",
   "catch": "The $0 is real for the filing service and it is also the whole commercial idea: what you sign up for at zero has an annual carry that is not shown next to it.",
-  "best": "First-time founders who want the paperwork handled and are willing to pay a yearly fee to keep it handled: the a-la-carte pricing means you can start at the state fee plus a registered agent and add only what you actually need."
+  "best": "First-time founders who want the paperwork handled and are willing to pay a yearly fee to keep it handled."
  },
  "Zendesk": {
   "flags": [
@@ -8273,7 +8274,7 @@
   "price_note": "from · per month or $96/yr (400 shipments/mo)",
   "verified": "2026-11-18",
   "catch": "The reviews are split rather than soft, 45 five-star and seven one-star of 56 on 12 September 2026, and the complaints name downtime on the page customers open when they are already worried about a parcel.",
-  "best": "Shopify stores shipping a few hundred to a few thousand parcels a month that want where-is-my-order traffic off the support desk: one branded tracking page across every carrier, estimated delivery dates, and proactive email, WhatsApp or US SMS updates, and that like the idea of tracking living in Apple and Google Wallet instead of in an email thread.",
+  "best": "Shopify stores shipping a few hundred to a few thousand parcels a month that want where-is-my-order traffic off the support desk.",
   "pw": "price held",
   "pw_soort": "held"
  },
@@ -8483,7 +8484,7 @@
   "price_note": "Starter · per month, flat, unlimited orders and campaigns",
   "verified": "2026-12-24",
   "catch": "The pricing changed under this review in October 2026, and the vendor's own page has not caught up.",
-  "best": "Shopify stores that want bundles, add-ons, cart funnels and post-purchase offers out of one app on a flat fee that never takes a share of upsell revenue: small stores can test on the free plan, and Shopify Plus stores get checkout upsells from $29 a month.",
+  "best": "Shopify stores that want bundles, add-ons, cart funnels and post-purchase offers out of one app on a flat fee that never takes a share of upsell revenue.",
   "pw": "plans rebuilt Nov 2026",
   "pw_soort": "restructure"
  },
@@ -8504,8 +8505,8 @@
  "Gushwork": {
   "price": "$900",
   "price_note": "from · a month, billed monthly",
-  "verified": "2026-12-05",
-  "catch": "One published number, and it is the floor. $900 a month is where Gushwork starts and the pricing page never says where it stops: the FAQ puts the final figure down to page volume, growth speed and paid support, confirmed on a call.",
+  "verified": "2026-12-29",
+  "catch": "One published number, and it is the floor. $900 a month is where Gushwork starts and the pricing page never says where it stops: it says your exact plan is set on a short call.",
   "best": "Sales-led B2B businesses with no marketer and no agency, that win work through quote requests and consultation calls, and want the research, writing."
  },
  "Loyalino": {
