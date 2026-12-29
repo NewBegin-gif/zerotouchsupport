@@ -1644,7 +1644,7 @@
   ],
   "price": "$9",
   "price_note": "Core, per user · per month, billed yearly",
-  "verified": "2026-12-22",
+  "verified": "2026-12-29",
   "catch": "The everything-app breadth is also the downside: it's feature-dense with a real learning curve, and teams can drown in options.",
   "best": "Teams that want one highly customizable app for tasks, docs, goals and reporting and will invest in setting it up.",
   "pw": "plans rebuilt Nov 2026",
@@ -1876,7 +1876,7 @@
   ],
   "price": "$16.95",
   "price_note": "from · per month billed yearly ($19.95 monthly)",
-  "verified": "2026-12-22",
+  "verified": "2026-12-29",
   "catch": "The pricing page prices two products, TIN matching and Death Master File checks, and the marketing sells about a dozen.",
   "best": "Finance, tax and HR teams with a steady monthly volume of US identity and business checks, who would rather buy TIN matching, KYB."
  },
@@ -2461,7 +2461,7 @@
   ],
   "price": "$45",
   "price_note": "Essential, per agent · per agent per month billed annually ($55 billed monthly)",
-  "verified": "2026-12-22",
+  "verified": "2026-12-29",
   "catch": "The per-agent price is the entry ticket, but the AI Agent charges $0.99 for every automated resolution on top, a variable line that scales with your ticket volume.",
   "best": "E-commerce and marketplace sellers who want one unified inbox across Amazon, eBay.",
   "pw": "price up Nov 2026",
@@ -2673,9 +2673,9 @@
     "annual_lock"
    ]
   ],
-  "price": "$99",
-  "price_note": "Solo… · per month, month-to-month per account",
-  "verified": "2026-12-22",
+  "price": "$49",
+  "price_note": "from · per month",
+  "verified": "2026-12-29",
   "catch": "There is no free tier and no cheap entry: Expandi starts at $99 a month per seat, and the friendlier $79 assumes annual commitment.",
   "best": "Sales teams and agencies running LinkedIn (and email) outreach at scale who want smart sending limits, warm-up and multi-account management."
  },
@@ -2925,7 +2925,7 @@
   ],
   "price": "$30",
   "price_note": "Standard, per member · billed monthly",
-  "verified": "2026-12-22",
+  "verified": "2026-12-29",
   "catch": "Zapier, Make and the REST API stay on Premium and Enterprise, enrichment is capped at 500 a month on Standard, and email sequences need at least Premium.",
   "best": "Small sales teams, agencies and VC/partnership teams who want a clean, fast-to-set-up CRM with a great LinkedIn enrichment extension."
  },
@@ -9109,11 +9109,6 @@
     "🧮",
     "Usage-metered",
     "usage_metered"
-   ],
-   [
-    "🆓",
-    "Free tier",
-    "free_tier"
    ]
   ],
   "price": "€29",
