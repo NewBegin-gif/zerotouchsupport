@@ -812,7 +812,7 @@
   "domain": "convert.com",
   "link": "https://aibuildermarketplace.com/b2b/convert-review/",
   "category": "Marketing",
-  "desc": "Privacy-first A/B testing platform: experiments, personalization and feature rollouts, priced by tested users. Via our link: an exclusive 30-day full-access trial (standard is 15 days)."
+  "desc": "Privacy-first A/B testing platform: experiments, personalization and feature rollouts, priced by tested users. Via our link: a 30-day full-access trial instead of the standard 15 days (last confirmed in July 2026)."
  },
  {
   "name": "CrankWheel",
@@ -957,7 +957,7 @@
   "name": "Dripshipper",
   "category": "E-commerce",
   "domain": "dripshipper.io",
-  "desc": "Private-label coffee and tea dropshipping for Shopify: they roast, bag and ship from their own US facilities within 3-5 business days, with your brand on the packaging.",
+  "desc": "Private-label coffee and tea dropshipping for Shopify: roasting partners prepare orders with your brand on the packaging in 1 to 5 business days, then US ground shipping takes another 1 to 5.",
   "link": "https://aibuildermarketplace.com/b2b/dripshipper-review/",
   "platform": "shopify"
  },
@@ -1665,7 +1665,7 @@
   "name": "Landingi",
   "category": "Growth & Revenue",
   "domain": "landingi.com",
-  "desc": "Landing page builder with 400+ templates and unlimited pages, capped by monthly visitors; A/B testing and pop-ups sit on a higher tier. Cheaper than Unbounce and Instapage, and the trade is no AI traffic routing, no real-time collaboration and thinner technical control.",
+  "desc": "Landing page builder with 400+ templates, capped by active pages and monthly visitors; A/B testing and pop-ups sit on a higher tier. Cheaper than Unbounce and Instapage, and the trade is no AI traffic routing, no real-time collaboration and thinner technical control.",
   "link": "https://aibuildermarketplace.com/b2b/landingi-review/",
   "replaces": "Unbounce"
  },
@@ -1822,7 +1822,7 @@
   "name": "Mktg.ai",
   "category": "Marketing",
   "domain": "mktg.ai",
-  "desc": "Always-on AI marketing analyst: unified creative visibility, live performance signals and plain-language questions over your own spend data. No public pricing, demo-first.",
+  "desc": "Always-on AI marketing analyst: unified creative visibility, live performance signals and plain-language questions over your own spend data.",
   "link": "https://aibuildermarketplace.com/b2b/mktg-ai-review/"
  },
  {
@@ -1903,7 +1903,7 @@
   "name": "NeuroAds",
   "category": "Customer Support",
   "domain": "neuroadsinc.com",
-  "desc": "AI chat widget for Shopify trained on your catalogue, orders and policy pages that replies in the shopper's own language, with rich product cards, discount codes, order tracking and add-to-cart inside the chat. Launched June 2026 with six App Store reviews.",
+  "desc": "AI chat widget for Shopify trained on your catalogue, orders and policy pages that replies in the shopper's own language, with rich product cards, discount codes, order tracking and add-to-cart inside the chat. Launched in June 2026; twelve App Store reviews on 9 October 2026.",
   "link": "https://zerotouchsupport.com/neuroads-review.html",
   "platform": "shopify"
  },
@@ -3369,7 +3369,7 @@
   "domain": "zenbusiness.com",
   "link": "https://aibuildermarketplace.com/b2b/zenbusiness-review/",
   "category": "Operations & Workflow",
-  "desc": "US business-formation service covering LLC, S corp and C corp filings with no service fee beyond the state's own. The money is in the recurring stack around it: registered agent, compliance service, operating agreement and EIN, each priced individually rather than bundled into tiers."
+  "desc": "US business-formation service covering LLC, S corp and C corp filings with no service fee beyond the state's own, plus optional registered agent service, annual compliance, EIN registration and an operating agreement template on paid plans."
  },
  {
   "category": "Customer Support",
@@ -3862,7 +3862,7 @@
   "name": "Zenind",
   "category": "Financial Operations",
   "domain": "zenind.com",
-  "desc": "Online US company formation for LLCs and corporations, with registered agent, EIN and BOI report preparation, compliance reminders and a company dashboard, aimed at founders inside and outside the US.",
+  "desc": "Online US company formation for LLCs and corporations, with registered agent, EIN preparation, compliance reminders and a company dashboard, aimed at founders inside and outside the US.",
   "link": "https://aibuildermarketplace.com/b2b/zenind-review/"
  },
  {
@@ -5597,6 +5597,22 @@
   "domain": "ymq.cool",
   "desc": "Shopify app that adds custom fields to product pages, such as a text box for a name to print, with the shopper's input carried into the cart and checkout; free and paid plans available.",
   "link": "https://aibuildermarketplace.com/b2b/ymq-product-options-review/",
+  "platform": "shopify"
+ },
+ {
+  "name": "Market Sync",
+  "category": "E-commerce",
+  "domain": "market-sync.app",
+  "desc": "Shopify app that brings marketplace orders into Shopify and sends stock levels and tracking numbers back.",
+  "link": "https://market-sync.app/",
+  "platform": "shopify"
+ },
+ {
+  "name": "MBC Bundles",
+  "category": "E-commerce",
+  "domain": "mbc-bundles.com",
+  "desc": "Shopify app for quantity discounts, mix-and-match packs and product bundles.",
+  "link": "https://mbc-bundles.com/",
   "platform": "shopify"
  }
 ]
