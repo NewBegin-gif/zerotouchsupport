@@ -2313,7 +2313,7 @@
   ],
   "price": "$59",
   "price_note": "Pro (per user) · per user per month billed annually",
-  "verified": "2026-11-13",
+  "verified": "2026-12-30",
   "catch": "Understand what you are buying before the price matters: LinkedIn prohibits this entire product category.",
   "best": "Sales teams that already run LinkedIn outreach, understand that automation breaches LinkedIn's terms.",
   "pw": "plans rebuilt Nov 2026",
@@ -2423,8 +2423,8 @@
     "annual_lock"
    ]
   ],
-  "price": "$35.99",
-  "price_note": "from · a month billed annually ($44.99 monthly) for 2 domains",
+  "price": "€35.99",
+  "price_note": "DMARC Plus · per month billed annually at the smallest volume bracket…",
   "verified": "2026-12-13",
   "catch": "You are buying domains, history and some features (EasySPF and AI agents need Premium), no longer seats, since every tier now lists unlimited users.",
   "best": "Anyone who sends email from their own domain and has not yet got DMARC to enforcement: the reporting is the part that makes that safe rather than guesswork."
@@ -5176,7 +5176,7 @@
   ],
   "price": "€14",
   "price_note": "Lite, per seat · per seat a month billed annually, one payment of EUR 168 per seat…",
-  "verified": "2026-12-22",
+  "verified": "2026-12-30",
   "catch": "Pipedrive manages what happens after a lead enters your pipeline: outbound prospecting needs the LeadBooster add-on on Lite and Growth, and it is not a marketing suite, so you may pair it with a separate marketing tool.",
   "best": "Sales teams that want a simple, visual pipeline they can use on day one, with a separate marketing tool already in place."
  },
@@ -5195,7 +5195,7 @@
   ],
   "price": "€87",
   "price_note": "Starter · per year on the yearly tab (list price EUR 145)",
-  "verified": "2026-12-22",
+  "verified": "2026-12-30",
   "catch": "The meter is credits per attempt, not per usable result, and buyer reviews centre on exactly that.",
   "best": "Solo founders and small teams that want a steady stream of product-marketing videos and posters generated from a product link, without filming anything."
  },
@@ -5383,7 +5383,7 @@
   ],
   "price": "$3.99",
   "price_note": "Mail Plus · Per month billed yearly at $47.88 for the first year and each renewal…",
-  "verified": "2026-12-22",
+  "verified": "2026-12-30",
   "catch": "Storage is the axis, and the jump from Drive Plus to Unlimited is not really about storage at all: you go from 200 GB to 500 GB, but you also start paying for Mail, Calendar, Pass and VPN whether or not you wanted them.",
   "best": "Teams and individuals for whom encryption is an actual requirement rather than a preference: handling client material, legal or medical files."
  },
@@ -5713,9 +5713,9 @@
   ],
   "price": "$199",
   "price_note": "EOR Select, per employee · Starting monthly service fee per employee",
-  "verified": "2026-12-22",
+  "verified": "2026-12-30",
   "catch": "Every rate is a 'from' price with no country-level figure, and recruitment fees charged as a share of salary can dwarf the subscription.",
-  "best": "Small and mid-size teams hiring a handful of people abroad, above all in the countries and salary ranges that EOR Select covers. Read on 12 November 2026.",
+  "best": "Small and mid-size teams hiring a handful of people abroad, above all where a hire qualifies for EOR Select. Read on 30 December 2026.",
   "pw": "plans rebuilt Nov 2026",
   "pw_soort": "restructure"
  },
@@ -5755,7 +5755,7 @@
   ],
   "price": "$49",
   "price_note": "Email Volume… · per user per month billed annually, by active contacts",
-  "verified": "2026-12-22",
+  "verified": "2026-12-30",
   "catch": "The $89 is the Multichannel track on annual billing, and it does include LinkedIn, calls, SMS and WhatsApp: $99 month to month.",
   "best": "Sales teams running structured multichannel outbound (email + LinkedIn + calls) who want sequences, warmup and a B2B database in one platform."
  },
@@ -11606,6 +11606,10 @@
   "price_note": "Blue · per month for 2 devices",
   "verified": "2026-11-18",
   "catch": "Local guard for AI coding agents; free tier, paid cloud plans from $8 a month.",
+  "coupon": {
+   "code": "GUARD25-13BCC529",
+   "label": "25% off your first payment for HOL Guard with the code…"
+  },
   "best": "Developers and small teams who run coding agents such as Claude Code, Codex or Cursor on their own machines and want risky actions paused before they run."
  },
  "ShopRaise Workplace Giving": {
@@ -11891,7 +11895,7 @@
   ],
   "price": "$49",
   "price_note": "Blocking Basic · Blocking Basic $49 a month on the Shopify App Store listing, read…",
-  "verified": "2026-12-30",
+  "verified": "2026-11-25",
   "catch": "Shopify app against coupon leaks: protected links and a monthly leak scan are free; blocking coupon extensions starts at $49 a month.",
   "best": "Shopify stores that run discount codes and want to see where they leak and lock a code to a protected link."
  },
