@@ -3034,7 +3034,7 @@
   ],
   "price": "$19",
   "price_note": "from · per agent a month, billed annually ($29 billed monthly)",
-  "verified": "2026-12-22",
+  "verified": "2026-12-30",
   "catch": "The ITSM features most IT teams buy for (change/problem management, deeper analytics) live at Pro, and so does Freddy AI Copilot, a $29-an-agent add-on.",
   "best": "IT teams that want proper ITSM (incidents, assets, changes, service catalog) running in weeks, without enterprise-suite implementation pain."
  },
@@ -3204,7 +3204,7 @@
   ],
   "price": "$19",
   "price_note": "from · per month billed yearly ($25 monthly)",
-  "verified": "2026-12-22",
+  "verified": "2026-12-30",
   "catch": "Glide meters updates, not just seats.",
   "best": "Teams that already run operations out of spreadsheets and want a real app on top (internal tools, field data capture, client portals) without hiring a developer."
  },
@@ -3244,7 +3244,7 @@
   ],
   "price": "$40",
   "price_note": "Starter · per month with the AI Agent included, monthly billing…",
-  "verified": "2026-12-22",
+  "verified": "2026-12-30",
   "catch": "Never priced per agent is a real advantage, but it starts one tier up: the comparison table caps Starter at 3 user seats, and only Basic and above open the inbox to 500.",
   "best": "Ecommerce support teams with seasonal or spiky volume, where per-agent pricing punishes you for having enough people on a busy week."
  },
@@ -3327,7 +3327,7 @@
   ],
   "price": "$49.99",
   "price_note": "Essentials · billed monthly; $45 is the yearly rate",
-  "verified": "2026-12-22",
+  "verified": "2026-12-30",
   "catch": "Two honest limits: it's pricier than alternatives with thin mid-tier options, and several users report slow customer service (sometimes a week or more to reply).",
   "coupon": {
    "code": "READYTOGROW",
@@ -3345,7 +3345,7 @@
   ],
   "price": "$139",
   "price_note": "from · a month, billed annually ($159 billed monthly)",
-  "verified": "2026-12-22",
+  "verified": "2026-12-30",
   "catch": "Mind the fine print between tiers: the entry plan does not include your annual tax filing (a $750 add-on on Lite), month-to-month billing costs $20 to $75 a month more than the annual rate (read 24 December 2026), and messy back-months cost extra as catch-up fees.",
   "best": "Therapists and health-and-wellness practice owners (SLPs, dieticians, chiropractors, audiologists, coaches, massage and physical therapists) who want books."
  },
