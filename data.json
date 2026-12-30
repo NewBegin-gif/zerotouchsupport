@@ -5612,7 +5612,23 @@
   "category": "E-commerce",
   "domain": "mbc-bundles.com",
   "desc": "Shopify app for quantity discounts, mix-and-match packs and product bundles.",
-  "link": "https://mbc-bundles.com/",
+  "link": "https://aibuildermarketplace.com/b2b/mbc-bundles-review/",
+  "platform": "shopify"
+ },
+ {
+  "name": "Live Product Options",
+  "category": "E-commerce",
+  "domain": "cloudlift.app",
+  "desc": "Shopify app for engraving, surcharges and extra fields, with a live preview of the text on the product photo.",
+  "link": "https://aibuildermarketplace.com/b2b/live-product-options-review/",
+  "platform": "shopify"
+ },
+ {
+  "name": "Platmart Color Swatches",
+  "category": "E-commerce",
+  "domain": "platmart.io",
+  "desc": "Shopify app that shows sizes and colors as buttons and can link separate products to each other.",
+  "link": "https://aibuildermarketplace.com/b2b/platmart-color-swatches-review/",
   "platform": "shopify"
  }
 ]
