@@ -12771,5 +12771,26 @@
   "verified": "2026-12-28",
   "catch": "We did not see the offer block on a product page, because we did not switch the app on in the theme.",
   "best": "Shopify stores with up to 250 orders a month that want quantity discounts which work in the cart and at checkout."
+ },
+ "Live Product Options": {
+  "flags": [
+   [
+    "🆓",
+    "Free tier",
+    "free_tier"
+   ]
+  ],
+  "price": "$9",
+  "price_note": "Startup · per month on the Shopify App Store listing, up to 100 orders a month",
+  "verified": "2026-12-28",
+  "catch": "Shoppers saw our surcharge twice in the menu, and the live preview stayed hidden until we changed a technical setting.",
+  "best": "Shopify stores that sell engraved or personalized products and want the text on the product photo."
+ },
+ "Platmart Color Swatches": {
+  "price": "$14.99",
+  "price_note": "Standard · per month on the Shopify App Store listing, 100 product groups…",
+  "verified": "2026-12-28",
+  "catch": "The app is called Color Swatches, and we only tested buttons for sizes.",
+  "best": "Shopify stores that want the same buttons for sizes and colors on every product."
  }
 }
