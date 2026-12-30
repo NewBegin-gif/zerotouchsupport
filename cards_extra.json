@@ -453,7 +453,7 @@
   ],
   "price": "$94",
   "price_note": "Plus (3 million events) · per month, from the bill estimator on the pricing page",
-  "verified": "2026-12-03",
+  "verified": "2026-12-30",
   "catch": "The cost lands on events instead of seats, and events are the thing you control least: an instrumentation change or a growth spurt moves your bill without anyone choosing to upgrade.",
   "best": "Product teams who want everyone looking at the same behavioural data: the free 2 million events a month is a real working tier, not a demo."
  },
@@ -2430,13 +2430,6 @@
   "best": "Anyone who sends email from their own domain and has not yet got DMARC to enforcement: the reporting is the part that makes that safe rather than guesswork."
  },
  "EcomXray": {
-  "flags": [
-   [
-    "🆓",
-    "Free tier",
-    "free_tier"
-   ]
-  ],
   "verified": "2026-12-22",
   "catch": "Start with what changed. On 22 December 2026 apps.shopify.com/ecomxray read “This app is not currently available on the Shopify App Store.",
   "best": "Nobody for now: we do not recommend EcomXray while its Shopify App Store listing is unavailable (checked 22 December 2026)."
@@ -4438,7 +4431,7 @@
   ],
   "price": "$20",
   "price_note": "from · a month plus usage ($16 billed yearly)",
-  "verified": "2026-11-29",
+  "verified": "2026-12-30",
   "catch": "Your real cost is subscription plus model spend, and an agent that loops or processes big documents burns provider credits invisibly until you set limits.",
   "best": "Operators and teams that want to build and deploy real AI agents and workflows visually, across many models, without engineering time."
  },
@@ -10484,7 +10477,7 @@
   "best": "YouTube creators and small production teams that juggle editors, scripts and review over spreadsheets and chat, and want one board from idea to scheduled upload."
  },
  "MK Website Assistant": {
-  "verified": "2026-11-21",
+  "verified": "2026-12-30",
   "catch": "Done-for-you service; \"from\" prices, set-up fee on top.",
   "best": "Small UK service businesses such as dental and physio practices, vets."
  },
