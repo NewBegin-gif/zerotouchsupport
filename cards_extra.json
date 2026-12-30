@@ -6683,7 +6683,7 @@
   ],
   "price": "$19.99",
   "price_note": "Lite · per month for 100 products, after a first month at $9.99",
-  "verified": "2026-12-24",
+  "verified": "2026-12-30",
   "catch": "It fixes the mechanical layer, meta tags, alt text, images and sitemaps, but none of that creates demand, and on 25 products the free tier already does most of it.",
   "best": "Shopify stores with a few hundred products and no in-house SEO help, who want metadata, schema, alt text and indexing handled in bulk and reported against Search Console."
  },
@@ -9538,18 +9538,11 @@
   "best": "People who edit photos and make quick social and marketing images in the browser and want a cheap ad-free editor, with optional AI image."
  },
  "PostOnce": {
-  "flags": [
-   [
-    "📅",
-    "Annual commit",
-    "annual_lock"
-   ]
-  ],
-  "price": "€15",
-  "price_note": "Solo · per month billed monthly, VAT included",
-  "verified": "2026-11-25",
-  "catch": "No trial and no refunds: billing starts when you subscribe, and the EU withdrawal right lapses once you use the service.",
-  "best": "Creators, small businesses and small agencies in Europe that post the same content to Instagram, TikTok, YouTube."
+  "price": "$49",
+  "price_note": "Creator · one-time, before tax: $49 for the first 10 purchases, $99 for the next…",
+  "verified": "2026-12-30",
+  "catch": "Pay once, but lifetime means as long as PostOnce runs Creator; no X, 10 profiles.",
+  "best": "Creators, small businesses and small agencies that post the same content to Instagram, TikTok, YouTube."
  },
  "Sender": {
   "flags": [
@@ -11898,7 +11891,7 @@
   ],
   "price": "$49",
   "price_note": "Blocking Basic · Blocking Basic $49 a month on the Shopify App Store listing, read…",
-  "verified": "2026-11-25",
+  "verified": "2026-12-30",
   "catch": "Shopify app against coupon leaks: protected links and a monthly leak scan are free; blocking coupon extensions starts at $49 a month.",
   "best": "Shopify stores that run discount codes and want to see where they leak and lock a code to a protected link."
  },
