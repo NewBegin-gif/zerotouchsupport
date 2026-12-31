@@ -211,7 +211,9 @@
   "price_note": "Essentials, per licence · per licence per month on annual billing, minimum 3 licences",
   "verified": "2026-12-28",
   "catch": "Two structural catches: the 3-seat minimum makes the real starting price triple the sticker, and the annual-vs-monthly gap is steep (Professional: $50 vs $70).",
-  "best": "Sales and support teams (3+ seats) that want a polished cloud phone system embedded in their CRM/helpdesk, with call routing, analytics and 250+ integrations."
+  "best": "Sales and support teams (3+ seats) that want a polished cloud phone system embedded in their CRM/helpdesk, with call routing, analytics and 250+ integrations.",
+  "pw": "price down Dec 2026",
+  "pw_soort": "decrease"
  },
  "Airia": {
   "flags": [
@@ -515,13 +517,6 @@
   "best": "Sales teams that want prospecting data, enrichment and sequencing in one affordable platform."
  },
  "Arbor": {
-  "flags": [
-   [
-    "🆓",
-    "Free tier",
-    "free_tier"
-   ]
-  ],
   "verified": "2026-10-09",
   "catch": "The honest catches: it only exists in deregulated US states, and it only touches the supply rate, since delivery charges stay with your utility.",
   "best": "US households and renters in deregulated states who want set-and-forget savings on the electric bill without becoming rate-shopping hobbyists."
@@ -1251,7 +1246,9 @@
   "price_note": "from · a month billed yearly ($29 monthly)",
   "verified": "2026-12-23",
   "catch": "You cannot buy it right now.",
-  "best": "Nobody new for now: we do not recommend BrowserAct while its paid plans cannot be bought (checked 23 December 2026)."
+  "best": "Nobody new for now: we do not recommend BrowserAct while its paid plans cannot be bought (checked 23 December 2026).",
+  "pw": "price up Dec 2026",
+  "pw_soort": "increase"
  },
  "BuddyPunch": {
   "flags": [
@@ -1373,7 +1370,7 @@
   "verified": "2026-10-14",
   "catch": "'Unlimited calling' is unlimited to the US and Canada: international minutes meter separately, so teams calling Europe or Asia should price their real destinations first.",
   "best": "Budget-conscious sales/support teams wanting virtual numbers in 50+ countries with a free entry point and CRM integrations.",
-  "pw": "price up Aug 2026",
+  "pw": "price up Dec 2026",
   "pw_soort": "increase"
  },
  "CallRail": {
@@ -1498,7 +1495,9 @@
   "price_note": "Basic · per month for 2,000 credits, billed in USD every 30 days",
   "verified": "2026-12-25",
   "catch": "'ChatGPT AI Product Description' described a category (the listing has since been renamed AI Product Description-ChatGPT), the app's own listing copy now calls itself Descrii AI Product Descriptions, and Shopify shows a different app by a different developer under a nearly identical name on the same page.",
-  "best": "Shopify stores with catalogues in the thousands that need descriptions, titles, meta tags and alt text written in bulk and in several languages."
+  "best": "Shopify stores with catalogues in the thousands that need descriptions, titles, meta tags and alt text written in bulk and in several languages.",
+  "pw": "price down Dec 2026",
+  "pw_soort": "decrease"
  },
  "Checkr": {
   "flags": [
@@ -1550,7 +1549,9 @@
   "price_note": "Professional · per month billed annually",
   "verified": "2026-12-29",
   "catch": "The sticker is only the entry: Circle keeps a commission on every sale on top of Stripe's processing fees, and email marketing is a separate add-on, so a monetized community's real bill runs meaningfully past the plan price.",
-  "best": "Creators and brands running a paid community: courses, memberships, events and discussions in one branded home."
+  "best": "Creators and brands running a paid community: courses, memberships, events and discussions in one branded home.",
+  "pw": "price down Dec 2026",
+  "pw_soort": "decrease"
  },
  "Claap": {
   "flags": [
@@ -2425,7 +2426,7 @@
   ],
   "price": "€35.99",
   "price_note": "DMARC Plus · per month billed annually at the smallest volume bracket…",
-  "verified": "2026-12-13",
+  "verified": "2026-12-31",
   "catch": "You are buying domains, history and some features (EasySPF and AI agents need Premium), no longer seats, since every tier now lists unlimited users.",
   "best": "Anyone who sends email from their own domain and has not yet got DMARC to enforcement: the reporting is the part that makes that safe rather than guesswork."
  },
@@ -2506,9 +2507,11 @@
     "usage_metered"
    ]
   ],
-  "verified": "2026-11-26",
+  "verified": "2026-12-31",
   "catch": "The €5 entry pack is the most expensive way to buy: €5.00 per 1,000 checks against €1.86 at 100,000 and €0.26 at ten million, a spread that rewards guessing your volume upfront.",
-  "best": "Teams cleaning real sending lists before campaigns: bulk verification at volume rates, with credits that never expire."
+  "best": "Teams cleaning real sending lists before campaigns: bulk verification at volume rates, with credits that never expire.",
+  "pw": "price down Dec 2026",
+  "pw_soort": "decrease"
  },
  "Emergent": {
   "flags": [
@@ -2556,7 +2559,9 @@
   "price_note": "HR Essentials · per employee per month excluding GST on the Australian pricing page…",
   "verified": "2026-11-20",
   "catch": "Every figure on the pricing page is AUD excluding GST with no US page, and HR, recruitment, chat and payroll are separate subscriptions with a minimum of ten users on the HR plans.",
-  "best": "Australian and New Zealand employers who want HR and payroll from one vendor and will use both, where the per-employee rate beats separate systems."
+  "best": "Australian and New Zealand employers who want HR and payroll from one vendor and will use both, where the per-employee rate beats separate systems.",
+  "pw": "price up Dec 2026",
+  "pw_soort": "increase"
  },
  "EngageBay": {
   "flags": [
@@ -5898,7 +5903,7 @@
   "verified": "2026-11-27",
   "catch": "H100 serverless at $5.89/hr costs about 2.04 times the $2.89/hr Secure Cloud H100 PCIe pod rate. A running pod bills even when it has no work.",
   "best": "Developers and ML teams that want cheap, per-second GPU compute for inference and experiments without committing to hyperscaler contracts.",
-  "pw": "price up Nov 2026",
+  "pw": "price up Dec 2026",
   "pw_soort": "increase"
  },
  "Salesflare": {
@@ -7246,8 +7251,8 @@
   "verified": "2026-11-20",
   "catch": "Tidio's homepage advertised 67% resolution and its pricing table guaranteed 50% on Premium (both read 24 August 2026).",
   "best": "Support teams that want an AI agent and a help desk from one vendor and can size the shared conversation quota against their own volume, and Shopify.",
-  "pw": "price held",
-  "pw_soort": "held"
+  "pw": "price up Dec 2026",
+  "pw_soort": "increase"
  },
  "TiXel": {
   "price": "$19.99",
@@ -7488,7 +7493,7 @@
   "price": "$3.44",
   "price_note": "from · per month on the 2-year term",
   "verified": "2026-11-28",
-  "catch": "It's the classic budget-host trade-off, with a renewal question to settle.",
+  "catch": "The sticker price is a term commitment: the page opens on the 2-year prices, and the 30/40/50% badges are measured from a crossed-out list price rather than from what monthly billing actually costs, so the real saving for prepaying two years is about 22% on Starter.",
   "coupon": {
    "code": "ultaad2RiM",
    "label": "10% off"
@@ -9764,7 +9769,9 @@
   "price_note": "Starter · per user per month billed annually, $25 billed monthly",
   "verified": "2026-12-05",
   "catch": "The 7-day trial needs a card and converts to paid; a third mailbox per user costs extra on every plan.",
-  "best": "Busy founders, executives and small teams on Gmail or Outlook who want their inbox sorted, replies drafted and newsletters cleared by AI."
+  "best": "Busy founders, executives and small teams on Gmail or Outlook who want their inbox sorted, replies drafted and newsletters cleared by AI.",
+  "pw": "price up Dec 2026",
+  "pw_soort": "increase"
  },
  "Pdfdodo": {
   "flags": [
@@ -10577,7 +10584,9 @@
   "price_note": "Basic · Basic billed monthly per user, excluding taxes",
   "verified": "2026-12-23",
   "catch": "On Basic, AI usage runs on credits; no confirmed free AI allowance.",
-  "best": "Small teams without a data analyst who want to ask their own database questions in plain English and turn the answers into dashboards and scheduled alerts."
+  "best": "Small teams without a data analyst who want to ask their own database questions in plain English and turn the answers into dashboards and scheduled alerts.",
+  "pw": "price up Dec 2026",
+  "pw_soort": "increase"
  },
  "WPForms": {
   "flags": [
@@ -10711,7 +10720,7 @@
   ],
   "price": "$24",
   "price_note": "Website · Website plan $24 / month billed monthly, $20 / month billed yearly…",
-  "verified": "2026-12-03",
+  "verified": "2026-12-31",
   "catch": "AI credits are capped; domain free for year one only.",
   "best": "Freelancers, consultants and small businesses that want an AI-generated site they can edit by chat, with optional intake forms."
  },
@@ -11835,7 +11844,7 @@
   ],
   "price": "$29",
   "price_note": "Build · Build $29/mo on gempages.net/pricing, read 28 November 2026",
-  "verified": "2026-12-03",
+  "verified": "2026-12-31",
   "catch": "Shopify page and funnel builder with a free plan (1 published page); paid plans from $29 a month.",
   "best": "Shopify merchants who want a drag-and-drop page and funnel builder with upsells and A/B offer testing."
  },
