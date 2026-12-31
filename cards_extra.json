@@ -12778,5 +12778,24 @@
   "verified": "2026-12-28",
   "catch": "The app is called Color Swatches, and we only tested buttons for sizes.",
   "best": "Shopify stores that want the same buttons for sizes and colors on every product."
+ },
+ "Datify": {
+  "verified": "2026-12-31",
+  "catch": "We saw the suggestions, not the result in Shopify, because we did not save them.",
+  "best": "Shopify stores that want to fill in missing product categories once, without a subscription."
+ },
+ "Smart Bulk Image Upload": {
+  "flags": [
+   [
+    "🆓",
+    "Free tier",
+    "free_tier"
+   ]
+  ],
+  "price": "$69",
+  "price_note": "Premium · per month on the Shopify App Store listing, for Shopify Basic, Grow…",
+  "verified": "2026-12-31",
+  "catch": "We have not tested the upload.",
+  "best": "Shopify stores with many product photos named by SKU or barcode that already keep them in Google Drive or Dropbox."
  }
 }
