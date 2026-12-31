@@ -5630,5 +5630,21 @@
   "desc": "Shopify app that shows sizes and colors as buttons and can link separate products to each other.",
   "link": "https://aibuildermarketplace.com/b2b/platmart-color-swatches-review/",
   "platform": "shopify"
+ },
+ {
+  "name": "Datify",
+  "category": "E-commerce",
+  "domain": "datify-app.com",
+  "desc": "Shopify app that suggests a product category for each item and writes alt text, titles and descriptions.",
+  "link": "https://aibuildermarketplace.com/b2b/datify-review/",
+  "platform": "shopify"
+ },
+ {
+  "name": "Smart Bulk Image Upload",
+  "category": "E-commerce",
+  "domain": "bulkimageupload.com",
+  "desc": "Shopify app that uploads product photos in bulk from Google Drive or Dropbox and matches them to products by SKU, barcode or title.",
+  "link": "https://aibuildermarketplace.com/b2b/smart-bulk-image-upload-review/",
+  "platform": "shopify"
  }
 ]
