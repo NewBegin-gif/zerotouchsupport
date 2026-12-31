@@ -370,6 +370,35 @@ var __AIBM_GROEN = (location.pathname.indexOf('/marketplace/') === 0) ? '#10b981
    Vuurt GA4-event 'affiliate_click' bij klik op elke a[rel~=sponsored].
    Volledig geisoleerd: een fout hier kan de rest van de pagina niet raken. */
 (function(){try{
+  /* 31 dec 2026 (F-1122): de reviews met #zus-lab-js tellen de klik zelf, maar zonder plek. Deze brug zet
+     de plek op de knop, vlak voor die teller hem leest. Telt zelf niets: een klik blijft een meting. */
+  if (window.__affTrack && document.getElementById('zus-lab-js')) {
+    document.addEventListener('click', function(e){
+      try{
+        var a = e.target && e.target.closest ? e.target.closest('[data-g],a[rel~="sponsored"]') : null;
+        if (!a || !a.matches('a[rel~="sponsored"]')) return;
+        var g = a.getAttribute('data-g') || 'affiliate_click';
+        if (g.split('|')[0] !== 'affiliate_click' || /\|link_location=/.test(g)) return;
+        var oud = /\|location=([^|]+)/.exec(g), loc = '', dl = a.closest('[data-loc]');
+        if (dl) loc = dl.getAttribute('data-loc') || '';
+        if (!loc.trim()) {
+          if (oud) loc = oud[1];
+          else if (a.id === 'aibm-cta-btn') loc = 'sticky';
+          else if (a.closest('.rv-kop')) loc = 'boven';
+          else {
+            var hs = document.querySelectorAll('h2'), sec = '';
+            for (var i = 0; i < hs.length; i++) {
+              if (hs[i].compareDocumentPosition(a) & 4) sec = hs[i].id || hs[i].textContent; else break;
+            }
+            if (/pricing|price|plans/i.test(sec)) loc = 'prijs';
+            else if (sec) loc = 'sectie-' + String(sec).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40);
+          }
+        }
+        loc = loc.trim().replace(/[|=]/g, '-') || 'tekst';
+        a.setAttribute('data-g', g + '|link_location=' + loc + (oud ? '' : '|location=' + loc));
+      }catch(_){}
+    }, true);
+  }
   if (window.__affTrack) return; window.__affTrack = 1;
   document.addEventListener('click', function(e){
     try{
