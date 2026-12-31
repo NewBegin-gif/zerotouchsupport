@@ -10067,10 +10067,6 @@
   "price_note": "Starter · per month on the Shopify App Store listing, billed in USD",
   "verified": "2026-12-18",
   "catch": "Launched May 2026 with no reviews yet; 4K and video use credits fast.",
-  "coupon": {
-   "code": "AIBUILDER",
-   "label": "10% off the first month's subscription on all Rewarx products…"
-  },
   "best": "Shopify sellers in fashion, beauty, jewellery and home goods who need many consistent product."
  },
  "FineVoice": {
@@ -11334,7 +11330,7 @@
    ]
   ],
   "price": "$19.99",
-  "price_note": "Professional · Free $0 with 100 tasks a month and two-step Zaps",
+  "price_note": "Professional · billed yearly ($29.99 monthly)",
   "verified": "2026-12-28",
   "catch": "Connects thousands of apps without code; free plan, paid from $19.99 a month billed yearly.",
   "best": "Small teams and founders who want to connect the apps they already use so data moves on its own, and are happy to pay per task as volume grows."
