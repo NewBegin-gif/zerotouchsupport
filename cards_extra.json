@@ -6788,7 +6788,7 @@
   ],
   "price": "$17",
   "price_note": "from · per month billed yearly ($204)",
-  "verified": "2026-12-23",
+  "verified": "2026-12-31",
   "catch": "There is no free plan after the 14-day trial and no cheaper tier: Pro at $22 a month billed monthly, or $17 billed yearly, per person, is the only self-serve option.",
   "best": "People whose problem is deciding what to do today rather than tracking what exists: it pulls from your existing tools and forces a daily plan, which is the whole product."
  },
@@ -6884,7 +6884,7 @@
   ],
   "price": "$56",
   "price_note": "Growth (100 responses) · per month, billed annually",
-  "verified": "2026-12-23",
+  "verified": "2026-12-31",
   "catch": "The plan is metered by response volume, not by surveys: a viral NPS month can push you a tier up, and the free plan's 30-day retention quietly deletes your history.",
   "best": "Product and CX teams running always-on feedback (NPS, CSAT and in-app surveys) piped into the CRM and analytics stack they already use (Salesforce and Marketo need Pro or higher, read 26 December 2026)."
  },
@@ -6924,7 +6924,7 @@
   ],
   "price": "$19",
   "price_note": "Starter · billed monthly",
-  "verified": "2026-12-23",
+  "verified": "2026-12-31",
   "catch": "The minute caps are tight: Starter gives about 22 minutes of Studio video a month at most: the free 10 minutes plus about 12 minutes from its 1,250 credits (pricing page, read 24 December 2026).",
   "best": "Teams making talking-head training, explainer and onboarding videos without cameras, actors or editing.",
   "pw": "price down Nov 2026",
@@ -7423,8 +7423,8 @@
   ],
   "price": "€36",
   "price_note": "Professional, 1 user · billed monthly",
-  "verified": "2026-12-23",
-  "catch": "You pay the Swiss-E2EE premium (noticeably above mainstream clouds and above Proton Drive per GB) and the encryption trade-offs are inherent: no server-side content search, more deliberate sharing flows, and credential/recovery discipline is on you.",
+  "verified": "2026-12-31",
+  "catch": "You pay the Swiss-E2EE premium (noticeably above mainstream clouds and above Proton Drive per GB) and the encryption trade-offs are inherent: no server-side content search, more deliberate sharing flows, and password recovery that only works if an admin set it up beforehand.",
   "best": "Businesses and professionals with confidentiality obligations (legal, health, finance) that need end-to-end-encrypted storage."
  },
  "Turbotic": {
@@ -7914,7 +7914,7 @@
   ],
   "price": "€99",
   "price_note": "Premium (75 viewers) · billed monthly",
-  "verified": "2026-12-23",
+  "verified": "2026-12-31",
   "catch": "The friendly €59 headline is the annual rate for 75 viewers, and the real cost lives in add-ons.",
   "best": "Marketing and sales teams running live and automated webinars in Europe who want a polished, GDPR-friendly platform with viewer-tier pricing."
  },
