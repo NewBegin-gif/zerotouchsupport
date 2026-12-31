@@ -225,7 +225,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Salesmessage
 - Review: https://zerotouchsupport.com/salesmessage-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
-- Verdict: Salesmsg: $330 for 500 credits a month (shown as $28 a month), $4,500 for 10,000 and $17,560 for 50,000. The price went up in November 2026.
+- Verdict: Salesmsg: $330 for 500 credits a month (shown as $28 a month), $4,500 for 10,000 and $17,560 for 50,000. The pricing page lists no rate for extra credits.
 - Price: (read 2026-11-23 on www.salesmessage.com/pricing, both billing modes, from the page's own tier data; earlier reads 8 August, 10 September, 13 October and 13 November 2026) Repriced since our 13 November reading. The Basic plan is gone: the page's own code says Basic is merged into Pro, so there is one self-serve plan, Pro, plus Enterprise, metered in message credits.
 
 ## Signal House
