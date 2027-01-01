@@ -316,11 +316,6 @@
     "📅",
     "Annual commit",
     "annual_lock"
-   ],
-   [
-    "🆓",
-    "Free tier",
-    "free_tier"
    ]
   ],
   "price": "$39",
@@ -2579,7 +2574,7 @@
   ],
   "price": "$14.99",
   "price_note": "All-in-One Basic… · per user per month on monthly billing",
-  "verified": "2026-11-16",
+  "verified": "2027-01-01",
   "catch": "The meter is contacts AND seats at once: prices are per user, and each tier caps contacts: Basic’s 500 contacts fills fast, and the Growth jump is steep ($15 → $65 per user).",
   "best": "Small teams that want CRM, email marketing, helpdesk and live chat in one affordable suite: the free tier is a genuine trial-for-life."
  },
@@ -6349,7 +6344,7 @@
   ],
   "price": "$10",
   "price_note": "from · per month billed yearly ($120/yr), single seat",
-  "verified": "2026-11-13",
+  "verified": "2027-01-01",
   "catch": "The $10 Personal plan is annual-billed and single-seat, and note that sign-unlimited is not send-unlimited: proper unlimited sending starts at Business, $20 per seat on a yearly commitment, while contract-management features gate at Business Pro, $30 per seat.",
   "best": "Small teams that want straightforward unlimited sending and signing per seat, with contract management one tier up."
  },
@@ -6966,7 +6961,7 @@
   ],
   "price": "$9.99",
   "price_note": "Business · per month on the Shopify Basic plan",
-  "verified": "2026-11-17",
+  "verified": "2027-01-01",
   "catch": "The price on the listing is a Shopify-Basic price, and almost nobody reads the line underneath it.",
   "best": "Shopify merchants on the Basic or Grow plan who want SEO audits, bulk metadata, image alt text and speed fixes out of one app instead of hiring a specialist."
  },
@@ -9210,7 +9205,7 @@
   ],
   "price": "€5.76",
   "price_note": "Cloud VPS 4 · per month on a 24-month term, excluding VAT, 4 vCPU, 8 GB RAM, 100 GB…",
-  "verified": "2026-12-25",
+  "verified": "2027-01-01",
   "catch": "The headline price requires a 24-month term. Backups and panels cost extra.",
   "best": "Developers and small teams who are comfortable running their own Linux server and want the most RAM and CPU for the money, and can commit to a longer term."
  },
@@ -10266,10 +10261,10 @@
     "addons_extra"
    ]
   ],
-  "price": "$4,990",
-  "price_note": "Basic · yearly billing only",
-  "verified": "2026-12-20",
-  "catch": "From $4,990 a year; a full event unlock costs 5,000 credits.",
+  "price": "$9,600",
+  "price_note": "Team · per year, billed annually",
+  "verified": "2027-01-01",
+  "catch": "From $9,600 a year; one unlocked contact costs 1 Lead Credit.",
   "best": "B2B sales and marketing teams that exhibit at or prospect around trade shows and want exhibitor and attendee lists per event."
  },
  "Yaps": {
@@ -10374,7 +10369,7 @@
   ],
   "price": "€49.99",
   "price_note": "Essentials · per year, one-year subscription for 1 computer, local backup only",
-  "verified": "2026-12-03",
+  "verified": "2027-01-01",
   "catch": "No cloud on Essentials; 250 GB pre-selected on Advanced; renewal price not shown.",
   "best": "Home users and small home offices who want full-system image backup and disk cloning, with an optional cloud copy, on one to five computers."
  },
@@ -10848,7 +10843,7 @@
  "Parallels": {
   "price": "€99.99",
   "price_note": "Standard · Standard subscription list price per year for one Mac, 8 GB vRAM…",
-  "verified": "2026-11-08",
+  "verified": "2027-01-01",
   "catch": "Windows licence not included; one licence covers one Mac.",
   "best": "Mac users who need to run Windows apps next to macOS apps, from home users on Standard to developers on Pro and small teams on Business."
  },
