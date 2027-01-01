@@ -5408,10 +5408,10 @@
  },
  {
   "name": "Consio",
-  "category": "E-commerce",
+  "category": "Communication & Voice",
   "domain": "consio.ai",
   "desc": "AI CRM and support agents for ecommerce brands: handles customer conversations by phone, SMS and iMessage.",
-  "link": "https://consio.ai/"
+  "link": "https://zerotouchsupport.com/consio-review.html"
  },
  {
   "name": "Insider Club",
@@ -5646,5 +5646,28 @@
   "desc": "Shopify app that uploads product photos in bulk from Google Drive or Dropbox and matches them to products by SKU, barcode or title.",
   "link": "https://aibuildermarketplace.com/b2b/smart-bulk-image-upload-review/",
   "platform": "shopify"
+ },
+ {
+  "name": "Rubik Combined Listings Swatch",
+  "category": "E-commerce",
+  "domain": "rubikcombinedlistings.com",
+  "desc": "Shopify app that shows separate products as color or design choices on one product page.",
+  "link": "https://aibuildermarketplace.com/b2b/rubik-combined-listings-swatch-review/",
+  "platform": "shopify"
+ },
+ {
+  "name": "Personizely",
+  "category": "E-commerce",
+  "domain": "personizely.net",
+  "desc": "Shopify app for A/B tests on themes, pages, prices, shipping and checkout, with popups and bars.",
+  "link": "https://aibuildermarketplace.com/b2b/personizely-review/",
+  "platform": "shopify"
+ },
+ {
+  "name": "GhostShield VPN",
+  "category": "IT & Productivity",
+  "domain": "ghostshield.ai",
+  "desc": "VPN for up to 10 devices on Windows, Mac, Linux, iPhone, Android and Google TV.",
+  "link": "https://aibuildermarketplace.com/b2b/ghostshield-vpn-review/"
  }
 ]
