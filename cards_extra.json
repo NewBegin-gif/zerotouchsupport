@@ -12434,6 +12434,20 @@
   },
   "best": "Founders and creators who want short vertical ads or image to video clips from several video models in one account, and who are happy to budget in credits."
  },
+ "Consio": {
+  "flags": [
+   [
+    "🧮",
+    "Usage-metered",
+    "usage_metered"
+   ]
+  ],
+  "price": "$30",
+  "price_note": "$30 plan · monthly balance for calls, AI, SMS and MMS",
+  "verified": "2027-01-01",
+  "catch": "We could not test calling.",
+  "best": "Shopify brands that sell by phone or text and want calls, SMS and an AI agent on one monthly balance."
+ },
  "Insider Club": {
   "flags": [
    [
@@ -12792,5 +12806,31 @@
   "verified": "2026-12-31",
   "catch": "We have not tested the upload.",
   "best": "Shopify stores with many product photos named by SKU or barcode that already keep them in Google Drive or Dropbox."
+ },
+ "Rubik Combined Listings Swatch": {
+  "flags": [
+   [
+    "🧮",
+    "Usage-metered",
+    "usage_metered"
+   ],
+   [
+    "🆓",
+    "Free tier",
+    "free_tier"
+   ]
+  ],
+  "price": "$10",
+  "price_note": "Starter · per month on the Shopify App Store listing, or $100 a year, 100 product…",
+  "verified": "2027-01-01",
+  "catch": "In our first test, on 14 December 2026, no choices showed on the product page and the app gave no warning.",
+  "best": "Shopify stores that sell every color or design as a separate product and want to link them on the page."
+ },
+ "Personizely": {
+  "price": "$39",
+  "price_note": "Essential · per month on the Shopify App Store listing, or $374.40 a year",
+  "verified": "2027-01-01",
+  "catch": "We did not run an experiment.",
+  "best": "Shopify stores with enough visitors to test themes, pages or prices that want popups in the same app."
  }
 }
