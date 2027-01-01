@@ -1,6 +1,6 @@
 # ZeroTouch Support
 
-> Independent reviews of customer support, business phone and AI voice software. 55 full reviews live here as the canonical version, 19 of them tested hands-on by us (listed below with the date and what we measured); prices are read on the vendor's page and dated. Last updated 2027-01-01.
+> Independent reviews of customer support, business phone and AI voice software. 56 full reviews live here as the canonical version, 19 of them tested hands-on by us (listed below with the date and what we measured); prices are read on the vendor's page and dated. Last updated 2027-01-01.
 
 AIBuilder Marketplace and its sister sites are run by Daniel Haket, a former banker. Every price is read on the vendor's own page and dated; every review says who should skip the tool. Affiliate links never change a verdict. Six sites, one owner.
 
@@ -49,7 +49,7 @@ We signed up and ran these tools ourselves. The date is the test date; the line 
 - [Jotform AI Agents](https://zerotouchsupport.com/jotform-ai-agents-review.html): tested 2026-10-09
 - [Freshchat](https://zerotouchsupport.com/freshchat-review.html): tested 2026-10-08
 
-## Reviews (55) — canonical versions
+## Reviews (56) — canonical versions
 - [800.com Review (2026): From $19/mo, Checked Oct 2026](https://zerotouchsupport.com/800-com-review.html): 800.com, On yearly billing: Startup $19/mo and Small Business $49/mo. The 1,000-minute allowance on Startup is about 33 minutes a day.
 - [Aircall Review (2026): From $30/mo, Checked Dec 2026](https://zerotouchsupport.com/aircall-review.html): Aircall: Essentials is $30 per license a month and Professional $50, both on annual billing. 'Unlimited calling' covers listed regions, check yours.
 - [Answering Service Care Review (2026): Price & Limits](https://zerotouchsupport.com/answering-service-care-review.html): Answering Service Care: Small Business $179 for 100 minutes, then $1.70. Do the arithmetic before you pick a tier, because their own page does not.
@@ -61,6 +61,7 @@ We signed up and ran these tools ourselves. The date is the test date; the line 
 - [CloudTalk Review (2026): From €25/mo, Checked Dec 2026](https://zerotouchsupport.com/cloudtalk-review.html): CloudTalk: Starter €25, Essential €29 and Expert €49 per user/mo on annual billing, or €34, €39 and €69 billed monthly. The per-seat price is only par
 - [Cloze Review (Tested Nov 2026): 25 Free Chats, Then $49/mo](https://zerotouchsupport.com/cloze-review.html) (tested hands-on): Cloze: Free forever with 50 conversations a month, Pro $29 a month and Business $79 a month. The second is the track record, or the absence of one.
 - [CometChat Review (2026): Free to Build, Live From $239/mo](https://zerotouchsupport.com/cometchat-review.html): CometChat: $298.75 and $448.75 at 1,000 MAU. The pricing cliff is the honest headline: the free plan is for building only.
+- [Consio Review: From $30 a Month, Calls Not Tested](https://zerotouchsupport.com/consio-review.html): Consio; The plan price is a monthly balance that you spend on calls, AI, SMS and MMS. The entry plan is $30 a month: $0.08 a call minute.
 - [CrankWheel Review (2026): Free Tier, Then $29/mo](https://zerotouchsupport.com/crankwheel-review.html): CrankWheel: A free plan with no payment details required. If you want an all-purpose meeting platform, this isn't it.
 - [EazyChat Review (2026): AI Website Chat From $29.99 per User](https://zerotouchsupport.com/eazychat-review.html) (tested hands-on): EazyChat charges per user per month. Pricing is per user, so a team of five pays five times the plan price.
 - [eDesk Review (2026): No Free Tier, Checked Dec 2026](https://zerotouchsupport.com/edesk-review.html): eDesk: The US cards still show $45/$55, $99/$125 and $129/$159 per seat and $0.99 per AI outcome. The per-agent price is the entry ticket.
@@ -69,7 +70,7 @@ We signed up and ran these tools ourselves. The date is the test date; the line 
 - [Freshworks Review (Tested): The Pricing Page Has No Prices](https://zerotouchsupport.com/freshworks-review.html) (tested hands-on): Freshworks, On Freshdesk the annual rates are unchanged since 1 August 2026: Growth $19 per agent per month, Pro $55, Enterprise $89, billed annually.
 - [Gorgias Review (2026): Never Priced Per Agent](https://zerotouchsupport.com/gorgias-review.html): Gorgias: The listing's $60 Basic is the $90 Basic without the AI Agent. Never priced per agent is a real advantage, but it starts one tier up.
 - [Help Scout Review (2026): Free for 5 Users, Standard $25 a Seat](https://zerotouchsupport.com/help-scout-review.html) (tested hands-on): Help Scout, Two changes since our 10 October read: the Free plan now lists 25 contacts a month, not 100. Standard stops at 25 users and Plus at 50.
-- [HelpCenter Review (2026): From $40/mo, Checked Nov 2026](https://zerotouchsupport.com/helpcenter-review.html): HelpCenter: Free to install, and the meter is tickets rather than agents. The free tier is the hook and the FAQ builder is the reason people stay.
+- [HelpCenter Review (2026): From $40/mo, Checked Jan 2027](https://zerotouchsupport.com/helpcenter-review.html): HelpCenter: Free to install, and the meter is tickets rather than agents. The free tier is the hook and the FAQ builder is the reason people stay.
 - [Intercom Review (Tested): Helpdesk With Fin AI, From $29](https://zerotouchsupport.com/intercom-review.html) (tested hands-on): Intercom: Essential $29 (new customers $19, 35% off), Advanced $85, Expert $132. The bill has seats plus usage.
 - [Jotform AI Agents Review (Tested): Conversations Are the Cap](https://zerotouchsupport.com/jotform-ai-agents-review.html) (tested hands-on): Jotform AI Agents: Bronze is $34 a month, Silver $39 and Gold $99, each billed annually, with 'save up to 20%' against monthly billing; Enterprise is 
 - [Kixie Review (2026): No Seat Price, and Minutes Bill Apart](https://zerotouchsupport.com/kixie-review.html): Kixie: Texts from $0.011 each ($11 per 1,000) on a registered 10DLC number, inbound free. Read the contract term before you sign.
@@ -95,7 +96,7 @@ We signed up and ran these tools ourselves. The date is the test date; the line 
 - [Textline Review (2026): Backup Credits Cost 33% More](https://zerotouchsupport.com/textline-review.html): Textline: Add-on message credits $0.03 each, bought in advance; backup message credits $0.04 each. Two costs are easy to miss and both are monthly.
 - [Tidio Review (Tested): Free Plan, Then $29/mo Human Only](https://zerotouchsupport.com/tidio-review.html) (tested hands-on): Tidio: Growth Human only runs from $49 for 200 conversations to $199 for 1,000. Our small Playground test answered nine of ten prepared questions.
 - [Tossable Digits Review (2026): Virtual Phone Numbers From $7/mo](https://zerotouchsupport.com/tossable-digits-review.html): Tossable Digits: Extra US or Canada numbers cost $3.49, $2.99, $2.19 or $1.49 a month and extra minutes $0.12, $0.10. Annual plans get no pro-rated re
-- [Pinpath (Trackr) Review (2026): From $10/mo, Checked Nov 2026](https://zerotouchsupport.com/trackr-review.html): Trackr: Four paid tiers, plus a Free plan with 50 shipments a month that the vendor's pricing page now lists (read 24 December 2026).
+- [Pinpath (Trackr) Review (2026): From $10/mo, Checked Nov 2026](https://zerotouchsupport.com/trackr-review.html): Trackr: Free with 50 shipments a month, Basic $10 or $96 a year, Standard $45 or $432, Advanced $150 or $1,440, unchanged.
 - [Typewise Review (Tested): From $99/mo Plus $1-2 a Resolution](https://zerotouchsupport.com/typewise-review.html) (tested hands-on): Typewise: Starter is $99 a month or $999 a year with 1 user, email and chat. The bill has two parts and both are published.
 - [UniTel Voice Review (2026): Extra Users Cost $7.99](https://zerotouchsupport.com/unitel-voice-review.html): UniTel Voice: Solo $9.99/mo, Team $19.99/mo and Office $29.99/mo, each with one toll-free or local number and unlimited calling and texting.
 - [Vanity Number Review (Tested 2026): One-Time Fee From $99.99](https://zerotouchsupport.com/vanity-number-review.html) (tested hands-on): Vanity Number: Double-repeater VIP numbers were listed at $2,000 to $3,000. The sale is final once the number is active on your carrier account.

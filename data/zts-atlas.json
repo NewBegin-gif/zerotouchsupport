@@ -1,10 +1,10 @@
 {
  "meta": {
-  "title": "Cost Traps in 59 Support and Phone Tools, With Sources (data)",
+  "title": "Cost Traps in 60 Support and Phone Tools, With Sources (data)",
   "source": "https://aibuildermarketplace.com/data/",
   "license": "CC BY 4.0",
-  "tools": 59,
-  "flags": 129,
+  "tools": 60,
+  "flags": 131,
   "note": "A slice of the AIBuilder Marketplace open dataset: the tools covered on zerotouchsupport.com. Every flag carries the dossier sentence it rests on."
  },
  "tools": [
@@ -81,7 +81,7 @@
    "entry_price": "$40",
    "entry_price_terms": "Starter · billed monthly",
    "pricing_status": "public",
-   "price_note": "(2026-09-10, re-verified 13 October 2026 on their own pricing page, both billing toggles) Four plans, priced on included minutes. Billed monthly: Starter $40 with zero minutes included and $1.75 per minute after that; Small Business $179 for 100 minutes, then $1.70; Pro $329 for 250 minutes, then $1.60; Enterprise $639 for 500 minutes, then $1.35. On 22 November 2026 we read the monthly live-answering cards again, and every figure in them was the same. Paying a year upfront takes about 10% off the monthly rate: $161, $296 and $575 for the three larger plans, while Starter stays at $40 (annual figures as read on 13 October 2026; on 22 November the page still says “Save up to 10% on all annual plans”). Setting up the account yourself is free. If ASC's team does it, there is a one-time fee of $50 for Live or $100 for AI or AI + Live (read 24 December 2026), absent from the plan cards; the page's FAQ says what it buys — customising the account, building your initial scripts and configuring routing. The plan cards no longer differ only in minutes (re-read 13 October 2026). Starter lists 24/7 cover, one phone number, call transfers, the portal and mobile app, email and SMS notifications, secure messaging, custom hold music, personalised greetings and usage reporting, with live multilingual answering shown at $1 a minute. Small Business adds one Follow Me number (valued at $15), a dedicated account manager and live chat at $5 a chat; Pro adds free call recording (valued at $10); Enterprise adds free appointment setting and one free integration (each valued at $50). The FAQ says there is no long-term contract and that you can upgrade, downgrade or cancel. The same page also sells an AI answering line on the same minute bundles. On 13 October 2026 it read $40 (0 minutes), $80 (100), $195 (250) and $350 (500) a month billed monthly, with AI minutes at $0.85, $0.80, $0.75 and $0.70. On 22 November 2026 the page heading says AI plans start at $25 a month and the FAQ puts extra AI minutes at $0.65 to $0.80, with calls escalated to a live agent billed at the tier's live rate of $1.35 to $1.75; we could not open the AI plan cards that day, so the per-plan AI prices are not confirmed. Until October 2026 the explanatory text below the table contradicted the table, quoting Pro at $319, Enterprise at $599 and Starter overage at $1.65; on 22 November 2026 that text quotes $329, $639 and $1.75, the same as the table.",
+   "price_note": "(2026-09-10, re-verified 13 October 2026 on their own pricing page, both billing toggles) Four plans, priced on included minutes. Billed monthly: Starter $40 with zero minutes included and $1.75 per minute after that; Small Business $179 for 100 minutes, then $1.70; Pro $329 for 250 minutes, then $1.60; Enterprise $639 for 500 minutes, then $1.35. On 22 November 2026 we read the monthly live-answering cards again, and every figure in them was the same. Paying a year upfront takes about 10% off the monthly rate: $161, $296 and $575 for the three larger plans, while Starter stays at $40 (annual figures as read on 13 October 2026; on 22 November the page still says “Save up to 10% on all annual plans”). Setting up the account yourself is free. If ASC's team does it, there is a one-time fee of $50 for Live or $100 for AI or AI + Live (read 24 December 2026), absent from the plan cards; the page's FAQ says what it buys — customising the account, building your initial scripts and configuring routing. The plan cards no longer differ only in minutes (re-read 13 October 2026). Starter lists 24/7 cover, one phone number, call transfers, the portal and mobile app, email and SMS notifications, secure messaging, custom hold music, personalised greetings and usage reporting, with live multilingual answering shown at $1 a minute. Small Business adds one Follow Me number (valued at $15), a dedicated account manager and live chat at $5 a chat; Pro adds free call recording (valued at $10); Enterprise adds free appointment setting and one free integration (each valued at $50). The FAQ says there is no long-term contract and that you can upgrade, downgrade or cancel. To cancel, the FAQ asks for written notice at least one full billing period in advance, and it refers to an annual maintenance fee listed in the Terms and Conditions without showing an amount (read 31 December 2026). The same page also sells an AI answering line on the same minute bundles. Read on 31 December 2026, billed monthly: Starter is $0 to start with 25 free AI minutes to use within 30 days (an optional $25 a month Starter plan adds AI minutes at $0.80), Small Business is $75 with 100 AI minutes and $0.75 per extra minute, Pro $175 with 250 and $0.70, and Enterprise $325 with 500 and $0.65. Billed yearly, Pro is $1,884 a year and Enterprise $3,504. Calls handed to a live agent are billed at the tier's live rate of $1.35 to $1.75 a minute. Until October 2026 the explanatory text below the table contradicted the table, quoting Pro at $319, Enterprise at $599 and Starter overage at $1.65; on 22 November 2026 that text quotes $329, $639 and $1.75, the same as the table.",
    "flags": [
     {
      "flag": "usage_metered",
@@ -89,11 +89,19 @@
      "evidence_excerpt": "Billed monthly: Starter $40 with zero minutes included and $1.75 per minute after that; Small Business $179 for 100 minutes, then $1.70; Pro $329 for 250 minutes, then $1.60; Enterprise $639 for 500 …",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-22"
+     "verified_at": "2026-12-31"
+    },
+    {
+     "flag": "free_tier",
+     "evidence": "Read on 31 December 2026, billed monthly: Starter is $0 to start with 25 free AI minutes to use within 30 days (an optional $25 a month Starter plan adds AI minutes at $0.80), Small Business is $75 with 100 AI minutes and $0.75 per extra minute, Pro $175 with 250 and $0.70, and Enterprise $325 with 500 and $0.65.",
+     "evidence_excerpt": "Read on 31 December 2026, billed monthly: Starter is $0 to start with 25 free AI minutes to use within 30 days (an optional $25 a month Starter plan adds AI minutes at $0.80), Small Business is $75 w…",
+     "source_url": null,
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-12-31"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-22",
+   "price_verified_at": "2026-12-31",
    "first_observed_at": "2026-09-10"
   },
   {
@@ -161,7 +169,7 @@
    "entry_price": "£7",
    "entry_price_terms": "Starter · per user a month plus VAT",
    "pricing_status": "public",
-   "price_note": "(read 2026-10-06 and re-read 2026-11-13 on bonline.com/pricing, prices in GBP excluding VAT) Four plans, priced per user a month; the fourth, AI Hero, appeared between the two readings. Starter is £7.00 and gives a digital phone line and number, unlimited inbound calls, 100 outbound landline minutes and 40+ VoIP features. Unlimited Calling is £13.95 and adds unlimited UK landline and mobile calls (marked with an asterisk, and bOnline publishes a separate fair use policy), on-demand call recording and 45+ features. AI For Business Calls is £19.95, shown against a struck-through £21.95, and records every call, stores it for a year, and transcribes, summarises, scores and indexes it with AI. AI Hero is £29.95 and adds an AI receptionist that answers the calls you would otherwise miss, with you choosing when it answers; it includes everything in AI For Business Calls. Add-ons are billed monthly, and the 13 November reading also lists an AI Receptionist add-on at £10 a month, with no per-user or per-account basis stated: AI call recording £8, CRM integrations £8 (HubSpot, Zoho, Odoo, Pipedrive, Salesforce and 200 more), and international bundles at £6 for 500 minutes to 100 destinations, £10 for 1,000 minutes, or £5 for unlimited minutes to 14 destinations. The page offers a free trial with no card and no commitment, a price match guarantee and a 14-day 'love it' guarantee, and bOnline offers to cover up to £100 of exit fees from a previous provider. The pricing page does not state a contract length.",
+   "price_note": "(read 2026-10-06 and re-read 2026-11-13 on bonline.com/pricing, prices in GBP excluding VAT) Four plans, priced per user a month; the fourth, AI Hero, appeared between the two readings. Starter is £7.00 and gives a digital phone line and number, unlimited inbound calls, 100 outbound landline minutes and 40+ VoIP features. Unlimited Calling is £13.95 and adds unlimited UK landline and mobile calls (marked with an asterisk, and bOnline publishes a separate fair use policy), on-demand call recording and 45+ features. AI For Business Calls is £19.95, shown against a struck-through £21.95, and records every call, stores it for a year, and transcribes, summarises, scores and indexes it with AI. AI Hero is £29.95 and adds an AI receptionist that answers the calls you would otherwise miss, with you choosing when it answers; it includes everything in AI For Business Calls. Add-ons are billed monthly, and the 13 November reading also lists an AI Receptionist add-on at £10 a month, with no per-user or per-account basis stated: AI call recording £8, CRM integrations £8 (HubSpot, Zoho, Odoo, Pipedrive, Salesforce and 200 more), and international bundles at £6 for 500 minutes to 100 destinations, £10 for 1,000 minutes, or £5 for unlimited minutes to 14 destinations. The page offers a free trial with no card and no commitment, a price match guarantee and a 14-day 'love it' guarantee, and bOnline offers to cover up to £100 of exit fees from a previous provider. The pricing page does not state a contract length. Re-read 1 January 2027 on bonline.com/pricing: the four plans at £7.00, £13.95, £19.95 and £29.95 and the add-ons are unchanged, and the page text no longer carries the £21.95 comparison price. bOnline's fair use policy (dated 31 July 2025) sets the unlimited UK calls at 2,800 minutes, 2,000 to landlines and 800 to mobiles, with calls of up to 60 minutes. Its 2025 schedule of charges lists a £25 disconnection fee when a phone user is removed and a yearly April rise of £1.50 a month for VoIP.",
    "flags": [
     {
      "flag": "per_seat",
@@ -169,7 +177,7 @@
      "evidence_excerpt": null,
      "source_url": "https://bonline.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-13"
+     "verified_at": "2027-01-01"
     },
     {
      "flag": "addons_extra",
@@ -177,11 +185,11 @@
      "evidence_excerpt": "Add-ons are billed monthly, and the 13 November reading also lists an AI Receptionist add-on at £10 a month, with no per-user or per-account basis stated: AI call recording £8, CRM integrations £8 (H…",
      "source_url": "https://bonline.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-13"
+     "verified_at": "2027-01-01"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-13",
+   "price_verified_at": "2027-01-01",
    "first_observed_at": "2026-10-06"
   },
   {
@@ -431,6 +439,30 @@
    "researched": "2026-07",
    "price_verified_at": "2026-11-29",
    "first_observed_at": "2026-08-17"
+  },
+  {
+   "name": "Consio",
+   "category": "Communication & Voice",
+   "domain": "consio.ai",
+   "review_url": "https://aibuildermarketplace.com/b2b/consio-review/",
+   "from_price_usd_mo": 30.0,
+   "entry_price": "$30",
+   "entry_price_terms": "$30 plan · monthly balance for calls, AI, SMS and MMS",
+   "pricing_status": "public",
+   "price_note": "(read 2027-01-01 on www.consio.ai/pricing, US dollars) The plan price is a monthly balance that you spend on calls, AI, SMS and MMS. The entry plan is $30 a month: $0.08 a call minute, and $0.28 a minute with the AI voice agent. Larger plans have lower rates; the $300 plan shows $0.075 a call minute and covers up to 4,000 call minutes. One phone line is included, extra lines are $6 a month, users are unlimited and unused balance does not roll over. SMS and MMS carry a $0.005 carrier fee per message. Month to month, no cancellation fee.",
+   "flags": [
+    {
+     "flag": "usage_metered",
+     "evidence": "SMS and MMS carry a $0.005 carrier fee per message.",
+     "evidence_excerpt": null,
+     "source_url": "https://www.consio.ai/pricing",
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2027-01-01"
+    }
+   ],
+   "researched": "2026-07",
+   "price_verified_at": "2027-01-01",
+   "first_observed_at": "2027-01-01"
   },
   {
    "name": "CrankWheel",
@@ -825,7 +857,7 @@
    "entry_price": "$40",
    "entry_price_terms": "Standard · per month, or $400 a year",
    "pricing_status": "public",
-   "price_note": "(re-verified 2026-11-01 and again, unchanged, on 2026-11-12 on apps.shopify.com/helpcenter) Free to install, and the meter is tickets rather than agents. The plan ladder changed since our earlier reading: the small Basic tier is gone, so the first paid step is now Standard. Free covers 10 tickets a month. The App Store listing (read 3 Dec 2026) says $0.25 for each ticket after the first 10; in our session on 17 Nov 2026 the Helpdesk tab on Free said top-ups are only available on paid plans, and we did not test billing past ten tickets, so we cannot confirm that overage works on Free. Standard is $40 a month or $400 a year (the listing says this saves 17%) for 500 tickets, then $0.15 each, with unlimited seats. Advanced is $70 or $700 a year for 1,000 tickets, then $0.12. Enterprise is $120 or $1,200 a year for 2,000 tickets, then $0.10 per ticket (the listing prints it as “0.1 per ticket”), and adds a dedicated account manager. Every paid tier carries a 14-day free trial and all charges are billed in USD. Which means the jump from free to paid is now $0 to $40: on Free, 170 tickets a month cost $40 in overage, so below that volume staying on Free is cheaper than Standard. The App Store lists it as “SB: Helpdesk, Live Chat & FAQs” from Shark Byte, Inc — the product calls itself HelpCenter, so you will see both names. Rating 4.6 from 318 reviews on 1 November and again on 12 November 2026. Not on the listing: HelpCenter's own pricing page (helpcenterapp.com/pricing, read 12 November 2026) also sells an Unlimited plan at $200 a month, or $1,999.92 billed annually, with unlimited tickets.",
+   "price_note": "(re-verified 2026-11-01 and again, unchanged, on 2026-11-12 on apps.shopify.com/helpcenter) Free to install, and the meter is tickets rather than agents. The plan ladder changed since our earlier reading: the small Basic tier is gone, so the first paid step is now Standard. Free covers 10 tickets a month. The App Store listing (read 3 Dec 2026) says $0.25 for each ticket after the first 10; in our session on 17 Nov 2026 the Helpdesk tab on Free said top-ups are only available on paid plans, and we did not test billing past ten tickets, so we cannot confirm that overage works on Free. Standard is $40 a month or $400 a year (the listing says this saves 17%) for 500 tickets, then $0.15 each, with unlimited seats. Advanced is $70 or $700 a year for 1,000 tickets, then $0.12. Enterprise is $120 or $1,200 a year for 2,000 tickets, then $0.10 per ticket (the listing prints it as “0.1 per ticket”), and adds a dedicated account manager. Every paid tier carries a 14-day free trial and all charges are billed in USD. Which means the jump from free to paid is now $0 to $40: on Free, 170 tickets a month cost $40 in overage, so below that volume staying on Free is cheaper than Standard. The App Store lists it as “SB: Helpdesk, Live Chat & FAQs” from Shark Byte, Inc — the product calls itself HelpCenter, so you will see both names. Rating 4.6 from 318 reviews on 1 November and again on 12 November 2026. Not on the listing: HelpCenter's own pricing page (helpcenterapp.com/pricing, read 12 November 2026) also sells an Unlimited plan at $200 a month, or $1,999.92 billed annually, with unlimited tickets. Re-read 1 January 2027 on apps.shopify.com/helpcenter: Free, Standard $40, Advanced $70 and Enterprise $120, the yearly prices and the rates per extra ticket are unchanged; the rating is 4.6 from 315 reviews. HelpCenter's own pricing page did not open for us that day, so the Unlimited plan above still dates from 12 November 2026.",
    "flags": [
     {
      "flag": "usage_metered",
@@ -833,7 +865,7 @@
      "evidence_excerpt": null,
      "source_url": "https://apps.shopify.com/helpcenter",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-12"
+     "verified_at": "2027-01-01"
     },
     {
      "flag": "free_tier",
@@ -841,11 +873,11 @@
      "evidence_excerpt": null,
      "source_url": "https://apps.shopify.com/helpcenter",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-12"
+     "verified_at": "2027-01-01"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-12",
+   "price_verified_at": "2027-01-01",
    "first_observed_at": "2026-11-01"
   },
   {
@@ -1645,7 +1677,7 @@
    "entry_price": "$10",
    "entry_price_terms": "per month or $96/yr (400 shipments/mo)",
    "pricing_status": "public",
-   "price_note": "(read 2026-11-18 on apps.shopify.com/trackr and parceltrackr.com/pricing and in our own test that day; earlier: price re-read 2026-10-13) Four paid tiers, plus a Free plan with 50 shipments a month that the vendor's pricing page now lists (read 24 December 2026), billed in USD every 30 days through Shopify: Basic $10 a month or $96 a year for 400 shipments a month, Standard $45 or $432 for 2,000, Advanced $150 or $1,440 for 9,000 and Enterprise $250 or $2,400 for 18,000. Annual billing saves 20% and every tier carries a 14-day trial. The feature list is identical on all four — branded tracking page, estimated delivery dates, email, WhatsApp and US-only SMS updates, Apple and Google Wallet tracking, Klaviyo, Omnisend, Segment and chatbot integrations, product upsell and translation — so the only thing the ladder sells is shipment volume. The Shopify listing does not say what happens past your allowance. The vendor's own page does: parceltrackr.com/pricing, read the same day, prints $0.05 per extra shipment on every tier. That number decides whether you upgrade or overrun, because in-plan a shipment costs 2.5 cents on Basic, 2.25 on Standard, 1.7 on Advanced and 1.4 on Enterprise — so an overrun is priced at two to four times what the same shipment costs inside the plan. The vendor page prints 200, 1,000, 3,000 and 5,000 bonus trackings in the 14-day trial on Basic, Standard, Advanced and Enterprise (read 24 December 2026). Re-read on 13 October 2026, the vendor page also contradicts itself on annual billing: the plan cards say $96 a year for Basic and $432 for Standard (20% off), while the text below them says $108 ($9 a month) and $486 ($40.50 a month), which is 10% off; the Shopify listing matches the cards. Past the allowance you can buy extra shipments without changing plan, or switch on auto top-up with a maximum monthly budget you approve. Read again on 18 November 2026: the Shopify listing is now titled Pinpath Order Tracking (Shark Byte, Inc), the app that was Trackr, and reads From $10/month with a free trial and 4.2 over 55 reviews. It shows the same four plans and yearly prices (Basic $10 or $96 a year for 400 shipments, Standard $45 or $432 for 2,000, Advanced $150 or $1,440 for 9,000, Enterprise $250 or $2,400 for 18,000) and prints no overage rate. The vendor's pricing page (parceltrackr.com/pricing, which calls the app Pinpath) still prints $0.05 per extra shipment on every plan. In our own test the same day on a Shopify development store, the app's plan screen opened with a banner reading Mega Sale, Limited time, 50% off on all plans, and showed Basic $10 struck through next to $5 a month (Billed as $5.00 for 1 month, then $10.00 monthly), Standard $45 next to $22.50, Advanced $150 next to $75 and Enterprise $250 next to $125, with a line reading $0.05 per extra shipment, a 14 day free trial with 200 free shipments on Basic and 5000 on Enterprise, and an annual toggle reading Annually (20% + 50% Off). The Mega Sale is a limited time promotion that is on neither the listing nor the vendor's plan cards, so we do not count it as the price: the plans stay $10, $45, $150 and $250 a month. Shopify's approval screen for Basic read a 14 day free trial ending on 2 December, a subtotal of $10.00, 50% off and a total of $5.00 due on 2 December, with an app spending limit of a maximum of $20.00 per 30 days; it listed an Add payment method row and did not carry the line saying the charge would not be billed, so we did not approve it. The app does not open without an approved plan, so we could not test the tracking page.",
+   "price_note": "(re-read 2027-01-01 on apps.shopify.com/pinpath-order-tracking: Free with 50 shipments a month, Basic $10 or $96 a year, Standard $45 or $432, Advanced $150 or $1,440, unchanged; the Enterprise plan sits behind See all pricing options, which we did not open on this date) (read 2026-11-18 on apps.shopify.com/trackr and parceltrackr.com/pricing and in our own test that day; earlier: price re-read 2026-10-13) Four paid tiers, plus a Free plan with 50 shipments a month that the vendor's pricing page now lists (read 24 December 2026), billed in USD every 30 days through Shopify: Basic $10 a month or $96 a year for 400 shipments a month, Standard $45 or $432 for 2,000, Advanced $150 or $1,440 for 9,000 and Enterprise $250 or $2,400 for 18,000. Annual billing saves 20% and every tier carries a 14-day trial. The feature list is identical on all four — branded tracking page, estimated delivery dates, email, WhatsApp and US-only SMS updates, Apple and Google Wallet tracking, Klaviyo, Omnisend, Segment and chatbot integrations, product upsell and translation — so the only thing the ladder sells is shipment volume. The Shopify listing does not say what happens past your allowance. The vendor's own page does: parceltrackr.com/pricing, read the same day, prints $0.05 per extra shipment on every tier. That number decides whether you upgrade or overrun, because in-plan a shipment costs 2.5 cents on Basic, 2.25 on Standard, 1.7 on Advanced and 1.4 on Enterprise — so an overrun is priced at two to four times what the same shipment costs inside the plan. The vendor page prints 200, 1,000, 3,000 and 5,000 bonus trackings in the 14-day trial on Basic, Standard, Advanced and Enterprise (read 24 December 2026). Re-read on 13 October 2026, the vendor page also contradicts itself on annual billing: the plan cards say $96 a year for Basic and $432 for Standard (20% off), while the text below them says $108 ($9 a month) and $486 ($40.50 a month), which is 10% off; the Shopify listing matches the cards. Past the allowance you can buy extra shipments without changing plan, or switch on auto top-up with a maximum monthly budget you approve. Read again on 18 November 2026: the Shopify listing is now titled Pinpath Order Tracking (Shark Byte, Inc), the app that was Trackr, and reads From $10/month with a free trial and 4.2 over 55 reviews. It shows the same four plans and yearly prices (Basic $10 or $96 a year for 400 shipments, Standard $45 or $432 for 2,000, Advanced $150 or $1,440 for 9,000, Enterprise $250 or $2,400 for 18,000) and prints no overage rate. The vendor's pricing page (parceltrackr.com/pricing, which calls the app Pinpath) still prints $0.05 per extra shipment on every plan. In our own test the same day on a Shopify development store, the app's plan screen opened with a banner reading Mega Sale, Limited time, 50% off on all plans, and showed Basic $10 struck through next to $5 a month (Billed as $5.00 for 1 month, then $10.00 monthly), Standard $45 next to $22.50, Advanced $150 next to $75 and Enterprise $250 next to $125, with a line reading $0.05 per extra shipment, a 14 day free trial with 200 free shipments on Basic and 5000 on Enterprise, and an annual toggle reading Annually (20% + 50% Off). The Mega Sale is a limited time promotion that is on neither the listing nor the vendor's plan cards, so we do not count it as the price: the plans stay $10, $45, $150 and $250 a month. Shopify's approval screen for Basic read a 14 day free trial ending on 2 December, a subtotal of $10.00, 50% off and a total of $5.00 due on 2 December, with an app spending limit of a maximum of $20.00 per 30 days; it listed an Add payment method row and did not carry the line saying the charge would not be billed, so we did not approve it. The app does not open without an approved plan, so we could not test the tracking page.",
    "flags": [
     {
      "flag": "usage_metered",
@@ -1653,7 +1685,7 @@
      "evidence_excerpt": null,
      "source_url": "https://apps.shopify.com/trackr",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-18"
+     "verified_at": "2027-01-01"
     },
     {
      "flag": "annual_lock",
@@ -1661,20 +1693,20 @@
      "evidence_excerpt": null,
      "source_url": "https://apps.shopify.com/trackr",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-18"
+     "verified_at": "2027-01-01"
     },
     {
      "flag": "free_tier",
-     "evidence": "(read 2026-11-18 on apps.shopify.com/trackr and parceltrackr.com/pricing and in our own test that day; earlier: price re-read 2026-10-13) Four paid tiers, plus a Free plan with 50 shipments a month that the vendor's pricing page now lists (read 24 December 2026), billed in USD every 30 days through Shopify: Basic $10 a month or $96 a year for 400 shipments a month, Standard $45 or $432 for 2,000, Advanced $150 or $1,440 for 9,000 and Enterprise $250 or $2,400 for 18,000.",
-     "evidence_excerpt": "(read 2026-11-18 on apps.shopify.com/trackr and parceltrackr.com/pricing and in our own test that day; earlier: price re-read 2026-10-13) Four paid tiers, plus a Free plan with 50 shipments a month t…",
+     "evidence": "(re-read 2027-01-01 on apps.shopify.com/pinpath-order-tracking: Free with 50 shipments a month, Basic $10 or $96 a year, Standard $45 or $432, Advanced $150 or $1,440, unchanged; the Enterprise plan sits behind See all pricing options, which we did not open on this date) (read 2026-11-18 on apps.shopify.com/trackr and parceltrackr.com/pricing and in our own test that day; earlier: price re-read 2026-10-13) Four paid tiers, plus a Free plan with 50 shipments a month that the vendor's pricing page now lists (read 24 December 2026), billed in USD every 30 days through Shopify: Basic $10 a month or $96 a year for 400 shipments a month, Standard $45 or $432 for 2,000, Advanced $150 or $1,440 for 9,000 and Enterprise $250 or $2,400 for 18,000.",
+     "evidence_excerpt": "(re-read 2027-01-01 on apps.shopify.com/pinpath-order-tracking: Free with 50 shipments a month, Basic $10 or $96 a year, Standard $45 or $432, Advanced $150 or $1,440, unchanged; the Enterprise plan …",
      "source_url": "https://apps.shopify.com/trackr",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-18"
+     "verified_at": "2027-01-01"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-18",
-   "first_observed_at": "2026-11-18"
+   "price_verified_at": "2027-01-01",
+   "first_observed_at": "2027-01-01"
   },
   {
    "name": "Typewise",

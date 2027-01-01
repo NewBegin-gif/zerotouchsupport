@@ -3376,7 +3376,7 @@
   ],
   "price": "$40",
   "price_note": "Standard · per month, or $400 a year",
-  "verified": "2026-11-12",
+  "verified": "2027-01-01",
   "catch": "No small paid tier any more: after Free (10 tickets; the listing says $0.25 each after that, which we did not test) the next step is Standard at $40 a month for 500 tickets.",
   "best": "Small Shopify stores that want ticketing, live chat and a searchable FAQ page from one app rather than bolting three together.",
   "pw": "plans rebuilt Nov 2026",
@@ -3985,7 +3985,7 @@
   "best": "Shopify merchants selling across several European marketplaces (Bol, Zalando, Allegro, Cdiscount."
  },
  "Kopage": {
-  "verified": "2026-11-13",
+  "verified": "2027-01-01",
   "catch": "Solo covers 5 client sites; refunds are generally not given.",
   "best": "Freelancers and small agencies that build simple websites for local clients and want to sell them under their own brand, with hosting included."
  },
@@ -5415,8 +5415,8 @@
    ]
   ],
   "price": "$9.99",
-  "price_note": "Starter · per month, or $94.68 a year",
-  "verified": "2026-11-17",
+  "price_note": "Build · per month, or $94.68 a year",
+  "verified": "2027-01-01",
   "catch": "The Free plan is smaller than the listing suggests: in our own test on 17 November 2026 the app called it a 'Lifetime limit of $300 in bundle revenue' and left out Buy X Get Y, Mix and Match, upsells, free shipping goals and the countdown timer, so BOGO-style offers are not on Free.",
   "best": "Shopify stores that want bundles, quantity breaks and volume discounts without touching code."
  },
@@ -5553,7 +5553,7 @@
   ],
   "price": "$5",
   "price_note": "from · per user a month ($48/yr), unlimited documents",
-  "verified": "2026-11-13",
+  "verified": "2027-01-01",
   "catch": "The price is the argument, and the legal ceiling is the limit.",
   "best": "Cost-conscious teams that want certified e-signing (ISO 27001, AATL) with unlimited documents from ~$5/mo and a real free tier."
  },
@@ -8260,7 +8260,7 @@
   ],
   "price": "$10",
   "price_note": "from · per month or $96/yr (400 shipments/mo)",
-  "verified": "2026-11-18",
+  "verified": "2027-01-01",
   "catch": "The reviews are split rather than soft, 45 five-star and seven one-star of 56 on 12 September 2026, and the complaints name downtime on the page customers open when they are already worried about a parcel.",
   "best": "Shopify stores shipping a few hundred to a few thousand parcels a month that want where-is-my-order traffic off the support desk.",
   "pw": "price held",
@@ -9083,8 +9083,8 @@
   ],
   "price": "£7",
   "price_note": "Starter · per user a month plus VAT",
-  "verified": "2026-11-13",
-  "catch": "The pricing page does not state a contract length, Starter includes only 100 outbound minutes a month, and every price is excluding VAT.",
+  "verified": "2027-01-01",
+  "catch": "Most products have a minimum contract of 12, 18 or 24 months, Starter includes only 100 outbound minutes a month, and every price is excluding VAT.",
   "best": "UK sole traders and small businesses of one to a few people who want a business number on their mobile, a desk phone if needed."
  },
  "Zoviz": {
@@ -9461,7 +9461,7 @@
   ],
   "price": "$22.33",
   "price_note": "from · per month billed annually ($26 monthly)",
-  "verified": "2026-11-13",
+  "verified": "2027-01-01",
   "catch": "Pagecloud AI has no native blog or store on Launch, Grow or Optimize; AI usage is given only as multipliers.",
   "coupon": {
    "code": "",
@@ -11512,7 +11512,7 @@
     "free_tier"
    ]
   ],
-  "verified": "2026-11-18",
+  "verified": "2027-01-01",
   "catch": "SEO suite with a free Basic account; Premium from 59.90 EUR a month.",
   "best": "Small businesses, freelancers and agencies that want a website audit, rank tracking and backlink monitoring in one suite, with a free account to start."
  },
@@ -12604,7 +12604,7 @@
   ],
   "price": "$30",
   "price_note": "Result band +20% · per site per month at the first band, read 22 December 2026",
-  "verified": "2026-12-22",
+  "verified": "2027-01-01",
   "catch": "Free AI readiness scan of your site in about ten seconds with no account; paid fixes only bill when Fecto's own count shows the result, up to $100 a month.",
   "best": "Owners of small sites who want a free ten second AI readiness scan with no account, and who are open to paying only when a measured rise is reached."
  },
@@ -12705,8 +12705,8 @@
    ]
   ],
   "price": "€19",
-  "price_note": "Starter · per month excluding VAT on bavnscan.com/pricing, read 27 December…",
-  "verified": "2026-12-27",
+  "price_note": "Starter · per month excluding VAT on bavnscan.com/pricing, read 1 January…",
+  "verified": "2027-01-01",
   "catch": "Self-serve security scanner for websites, code and networks on ten open-source engines; free for 2 websites, then from EUR 19 a month.",
   "coupon": {
    "code": "aibuil",

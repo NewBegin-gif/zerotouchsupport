@@ -1,16 +1,17 @@
 name,category,domain,from_price_usd_mo,flags,review_url,researched,entry_price,entry_price_terms,pricing_status,price_verified_at
 800.com,Communication & Voice,800.com,19.0,usage_metered,https://aibuildermarketplace.com/b2b/800-com-review/,2026-07,$19,per month on yearly billing ($23 month to month),public,2026-12-07
 Aircall,Communication & Voice,aircall.io,30.0,per_seat|addons_extra|annual_lock,https://aibuildermarketplace.com/b2b/aircall-review/,2026-07,$30,"Essentials, per licence · per licence per month on annual billing, minimum 3 licences",public,2026-12-28
-Answering Service Care,Communication & Voice,answeringservicecare.com,40.0,usage_metered,https://aibuildermarketplace.com/b2b/answering-service-care-review/,2026-07,$40,Starter · billed monthly,public,2026-11-22
+Answering Service Care,Communication & Voice,answeringservicecare.com,40.0,usage_metered|free_tier,https://aibuildermarketplace.com/b2b/answering-service-care-review/,2026-07,$40,Starter · billed monthly,public,2026-12-31
 AskNest,Customer Support,ecommercestorez.us,4.99,usage_metered|free_tier,https://aibuildermarketplace.com/b2b/asknest-review/,2026-07,$4.99,Starter · per month for 500 AI replies with automatic shopper-language detection…,public,2026-11-19
 Ava AI,E-commerce,avasales.ai,29.0,usage_metered,https://aibuildermarketplace.com/b2b/ava-ai-review/,2026-07,$29,"a month, includes 100 call minutes, then $0.10 a minute overage",public,2026-12-20
-bOnline,Communication & Voice,bonline.com,,per_seat|addons_extra,https://aibuildermarketplace.com/b2b/bonline-review/,2026-07,£7,Starter · per user a month plus VAT,public,2026-11-13
+bOnline,Communication & Voice,bonline.com,,per_seat|addons_extra,https://aibuildermarketplace.com/b2b/bonline-review/,2026-07,£7,Starter · per user a month plus VAT,public,2027-01-01
 Calilio,Communication & Voice,calilio.com,12.0,per_seat|usage_metered|annual_lock,https://aibuildermarketplace.com/b2b/calilio-review/,2026-07,$12,per user a month billed annually ($15 monthly),public,2026-12-03
 CallHippo,Communication & Voice,callhippo.com,19.0,per_seat|usage_metered|addons_extra|annual_lock,https://aibuildermarketplace.com/b2b/callhippo-review/,2026-07,$19,"per user a month billed annually, or $25 month-to-month",public,2026-10-14
 Chatwith,Customer Support,chatwith.tools,9.0,usage_metered|addons_extra|annual_lock,https://aibuildermarketplace.com/b2b/chatwith-review/,2026-07,$9,per month (250 message credits),public,2026-11-16
 CloudTalk,Communication & Voice,cloudtalk.io,,per_seat|usage_metered|addons_extra|annual_lock,https://aibuildermarketplace.com/b2b/cloudtalk-review/,2026-07,€25,Starter · per user per month on annual billing,public,2026-12-23
 Cloze,Customer Support,cloze.bot,49.0,usage_metered|free_tier,https://aibuildermarketplace.com/b2b/cloze-review/,2026-07,$49,Starter · per month for 250 AI conversations on the App Store listing…,public,2026-11-16
 CometChat,Communication & Voice,cometchat.com,239.0,usage_metered|addons_extra|free_tier,https://aibuildermarketplace.com/b2b/cometchat-review/,2026-07,$239,"a month at 1,000 MAU billed yearly ($298.75 monthly)",public,2026-11-29
+Consio,Communication & Voice,consio.ai,30.0,usage_metered,https://aibuildermarketplace.com/b2b/consio-review/,2026-07,$30,"$30 plan · monthly balance for calls, AI, SMS and MMS",public,2027-01-01
 CrankWheel,Communication & Voice,crankwheel.com,29.0,free_tier,https://aibuildermarketplace.com/b2b/crankwheel-review/,2026-07,$29,"per month, 1 user, unlimited usage",public,2026-11-29
 Dondy,Marketing,dondy.net,6.99,usage_metered|free_tier,https://aibuildermarketplace.com/b2b/dondy-review/,2026-07,$6.99,Pro · per month for the chat button and messages you send by hand,public,2026-11-17
 EazyChat,Customer Support,eazychat.io,29.99,per_seat|addons_extra,https://aibuildermarketplace.com/b2b/eazychat-review/,2026-07,$29.99,"Launch · per user per month, 100 AI conversations a month, unlimited human…",public,2026-11-18
@@ -21,7 +22,7 @@ Freshservice,IT & Productivity,freshservice.com,19.0,per_seat|usage_metered|addo
 Freshworks,Customer Support,freshworks.com,19.0,per_seat|usage_metered|addons_extra,https://aibuildermarketplace.com/b2b/freshworks-review/,2026-07,$19,Freshdesk Growth · per agent per month billed annually,public,2026-11-20
 Gorgias,Customer Support,gorgias.com,40.0,usage_metered|addons_extra,https://aibuildermarketplace.com/b2b/gorgias-review/,2026-07,$40,"Starter · per month with the AI Agent included, monthly billing…",public,2026-12-30
 Help Scout,Customer Support,helpscout.com,25.0,per_seat|addons_extra|annual_lock|free_tier,https://aibuildermarketplace.com/b2b/help-scout-review/,2026-07,$25,Standard · per user per month billed yearly,public,2026-12-02
-HelpCenter,Customer Support,helpcenterapp.com,,usage_metered|free_tier,https://aibuildermarketplace.com/b2b/helpcenter-review/,2026-07,$40,"Standard · per month, or $400 a year",public,2026-11-12
+HelpCenter,Customer Support,helpcenterapp.com,,usage_metered|free_tier,https://aibuildermarketplace.com/b2b/helpcenter-review/,2026-07,$40,"Standard · per month, or $400 a year",public,2027-01-01
 Intercom,Customer Support,intercom.com,29.0,per_seat|annual_lock,https://aibuildermarketplace.com/b2b/intercom-review/,2026-07,$29,Essential · per seat per month,public,2026-12-03
 Jotform AI Agents,Customer Support,jotform.com,34.0,usage_metered|renewal_jump|addons_extra|free_tier,https://aibuildermarketplace.com/b2b/jotform-ai-agents-review/,2026-07,$34,"a month billed annually (25 agents, 1,000 conversations/mo)",public,2026-12-03
 Kixie,Communication & Voice,kixie.com,,quote_only|per_seat|addons_extra,https://aibuildermarketplace.com/b2b/kixie-review/,2026-07,,,quote_only,2026-12-04
@@ -48,7 +49,7 @@ SupportYourApp,Customer Support,supportyourapp.com,,quote_only|per_seat|usage_me
 Textline,Communication & Voice,textline.com,,quote_only|usage_metered|addons_extra,https://aibuildermarketplace.com/b2b/textline-review/,2026-07,,,quote_only,2026-11-20
 Tidio,Customer Support,tidio.com,29.0,addons_extra|annual_lock|free_tier,https://aibuildermarketplace.com/b2b/tidio-review/,2026-07,$29,"Starter, human only, a month, billed monthly",public,2026-11-20
 Tossable Digits,Communication & Voice,tossabledigits.com,,usage_metered,https://aibuildermarketplace.com/b2b/tossable-digits-review/,2026-07,,,see_details,2026-11-15
-Trackr,Customer Support,parceltrackr.com,10.0,usage_metered|annual_lock|free_tier,https://aibuildermarketplace.com/b2b/trackr-review/,2026-07,$10,per month or $96/yr (400 shipments/mo),public,2026-11-18
+Trackr,Customer Support,parceltrackr.com,10.0,usage_metered|annual_lock|free_tier,https://aibuildermarketplace.com/b2b/trackr-review/,2026-07,$10,per month or $96/yr (400 shipments/mo),public,2027-01-01
 Typewise,Customer Support,typewise.app,99.0,per_seat|usage_metered|addons_extra|annual_lock,https://aibuildermarketplace.com/b2b/typewise-review/,2026-07,$99,Starter · base fee per month with 1 user ($999 a year),public,2026-11-27
 UniTel Voice,Communication & Voice,unitelvoice.com,9.99,per_seat|usage_metered,https://aibuildermarketplace.com/b2b/unitel-voice-review/,2026-07,$9.99,"per month (1 user, unlimited minutes, one phone number)",public,2026-11-18
 Vanity Number,Communication & Voice,vanitynumber.com,,,https://aibuildermarketplace.com/b2b/vanity-number-review/,2026-07,$99.99,"cheapest number · one-time search and acquisition fee per number, rising with how…",public,2026-12-02
