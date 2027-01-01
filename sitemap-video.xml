@@ -173,7 +173,7 @@ Count a normal month&#x27;s tickets and a busy month&#x27;s, and price both. The
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/8t4Cs8Mn0Yk/hqdefault.jpg</video:thumbnail_loc>
       <video:title>HelpCenter Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>The free tier is the hook and the FAQ builder is the reason people stay. But the meter is tickets, not agents, and since the ladder changed there is no small paid tier any more: the first step up from Free is Standard at $40 a month. The listing says Free charges $0.25 for every ticket past ten, which would put a store doing around 170 tickets a month level with Standard at $40, but our session saw top-ups only on paid plans, so check how overage works on Free before you rely on it. One dependency worth knowing: translating FAQs into many languages is handed off to a separate app (LangShop), so a multilingual store can end up with two subscriptions.</video:description>
+      <video:description>The free tier is the hook and the FAQ builder is the reason people stay. But the meter is tickets, not agents, and since the ladder changed there is no small paid tier any more: the first step up from Free is Standard at $40 a month. The listing says Free charges $0.25 for every ticket past ten, which would put a store doing around 170 tickets a month level with Standard at $40, but our session saw top-ups only on paid plans, so check how overage works on Free before you rely on it. Translation is a reason to read the plans closely: Standard stops at five FAQ translations and Advanced lists them as unlimited (read 1 January 2027).</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/8t4Cs8Mn0Yk</video:player_loc>
     <video:publication_date>2026-09-14T00:00:00+00:00</video:publication_date>
     </video:video>
@@ -472,16 +472,6 @@ In our own test </video:description>
       <video:description>Three separate multipliers sit on top of the number you first see. The prices shown are annual-billed: month-to-month costs more: €25, €69 and €149 per agent against €19, €55 and €115, read from the Netherlands on 7 October 2026. Copilot, the AI the product is currently sold on, is a $50 per-agent add-on that their own page restricts to Professional and higher: the $19 and $55 tiers cannot have it at any price, and on the $115 Professional seat it is a 43% uplift. And the AI agents that are included are metered by automated resolutions: past the allowance you pay per resolution, so the bill moves with how well the AI works rather than with how many people you hire. App Builder and Voice are metered on consumption alongside it. Price the tier you need with the add-ons you actually want switched on, because the $19 entry and a working configuration are far apart.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/qRgZQQCp7CE</video:player_loc>
     <video:publication_date>2026-09-04T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://zerotouchsupport.com/bonline-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/BKJZs-QAmOE/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>bOnline Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>bOnline does not put its contract length on the pricing page: the trial needs no card or commitment, but the help centre says most products have a minimum term of 12, 18 or 24 months, with the remaining months charged if you leave early (read 1 January 2027). Starter at £7 a user includes only 100 outbound landline minutes a month, the &#x27;unlimited&#x27; UK calls on the next plan stop at 2,800 minutes under the fair use policy, and all prices exclude VAT. It is built for UK numbers and UK calls; international minutes are bundles on top. The reviews on the pricing page are chosen by bOnline, and the 50,000-business figure is its own claim. We have not used bOnline ourselves.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/BKJZs-QAmOE</video:player_loc>
-    <video:publication_date>2026-10-14T00:00:00+00:00</video:publication_date>
     </video:video>
   </url>
   <url>
