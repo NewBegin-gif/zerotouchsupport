@@ -7613,16 +7613,11 @@
     "🪑",
     "Per-seat pricing",
     "per_seat"
-   ],
-   [
-    "📅",
-    "Annual commit",
-    "annual_lock"
    ]
   ],
   "price": "$30",
-  "price_note": "from · per user per month",
-  "verified": "2026-11-15",
+  "price_note": "from · per user a month, or $25 billed annually",
+  "verified": "2027-01-01",
   "catch": "The pitch is unusually bold: an AI that learns your business the way a great employee would, finds the constraint keeping you stuck, and helps you solve it.",
   "best": "Hands-on entrepreneurs and small-business owners buried in operational detail who want AI that learns their specific business and helps surface what's actually holding it back: explicitly not enterprise software.",
   "pw": "plans rebuilt Sep 2026",
