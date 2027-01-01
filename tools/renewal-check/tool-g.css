@@ -1,0 +1,158 @@
+/* Generieke stijllaag voor de gratis tools (28 dec 2026): zelfde taal als tool.css, zonder de rekenmachines te vervangen.
+   Alles staat onder body[data-tg]; html ervoor zodat dit wint van de stijlblokken verderop in de pagina. */
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("/assets/fonts/bricolage-grotesque-latin-wght.woff2") format("woff2");
+  font-weight: 400 800;
+  font-display: swap;
+}
+html body[data-tg] {
+  --tg-signal: #1f3fe0; --tg-hero: #a9eecb;
+  --tg-paper: #fffefa; --tg-ink: #0e1a17; --tg-muted: #43504b; --tg-rule: #cbd0c9;
+  --tg-input: #78827c; --tg-soft: #f3f4ef; --tg-pad: clamp(16px, 4vw, 48px);
+  --tg-head: "Bricolage Grotesque", system-ui, sans-serif;
+  --tg-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: var(--tg-paper); color: var(--tg-ink); font: 1rem/1.55 var(--tg-sans); margin: 0;
+}
+html body[data-tg="mss"] { --tg-signal: #85275f; --tg-hero: #fffefa; }
+html body[data-tg="osm"] { --tg-signal: #0f5560; --tg-hero: #ddeff0; }
+html body[data-tg="zts"] { --tg-signal: #11634f; --tg-hero: #d9efe6; }
+html body[data-tg], html body[data-tg] .wrap {
+  --accent: var(--tg-signal); --border: var(--tg-rule); --muted: var(--tg-muted); --text2: var(--tg-ink);
+}
+
+/* kopband */
+html body[data-tg] .tg-kop { background: var(--tg-hero); border-bottom: 1px solid var(--tg-rule); }
+html body[data-tg="mss"] .tg-kop { border-bottom-color: var(--tg-signal); }
+html body[data-tg] .tg-shell {
+  width: min(71.25rem, calc(100% - var(--tg-pad) * 2)); margin-inline: auto; padding: 12px 0 24px;
+}
+html body[data-tg] .tg-kop .bc { color: var(--tg-muted); font-size: 1rem; line-height: 1.25; margin: 0 0 4px; }
+html body[data-tg] .tg-kop .bc a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; color: inherit; }
+html body[data-tg] .tg-kop h1 {
+  font-family: var(--tg-head); font-size: clamp(2.18rem, 5vw, 3.65rem); font-weight: 800; line-height: 1.02;
+  letter-spacing: -.045em; margin: 9px 0 12px; padding: 0; color: var(--tg-ink); overflow-wrap: anywhere;
+}
+html body[data-tg] .tg-kop .h1ico { display: none; }
+html body[data-tg] .tg-kop .lede {
+  max-width: 60ch; font-size: clamp(1rem, 1.5vw, 1.1875rem); line-height: 1.42; color: var(--tg-ink); margin: 0 !important;
+}
+html body[data-tg] .tg-kop .tag, html body[data-tg] .tg-kop .kicker {
+  display: block; background: none; border: 0; padding: 0; margin: -6px 0 4px; font-size: .9375rem; font-weight: 650;
+  color: var(--tg-muted); letter-spacing: 0; text-transform: none;
+}
+html body[data-tg] .tg-kop .tag a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; color: inherit; }
+
+/* kolom en tekst */
+html body[data-tg] .wrap { font-family: var(--tg-sans); max-width: none; width: min(71.25rem, calc(100% - var(--tg-pad) * 2)); margin-inline: auto; padding-inline: 0; }
+html body[data-tg] .tg-kop + .wrap { padding-top: 0; }
+html body[data-tg] :is(.wrap, main) :is(h1, h2, h3) { font-family: var(--tg-head); color: var(--tg-ink); }
+html body[data-tg] .wrap > h2 {
+  font-size: clamp(1.38rem, 3vw, 1.8rem); line-height: 1.22; letter-spacing: -.025em; border: 0; padding: 0; margin: 30px 0 9px;
+}
+html body[data-tg] .wrap .tg-vlak > .box, html body[data-tg] .wrap > :is(p, ul, ol, h2, h3, .box, .faq-item, .disc, .note, .nlbox, details) { max-width: 71ch; }
+html body[data-tg] .wrap > :is(p, ul, ol) { margin: 9px 0; }
+html body[data-tg] :is(.wrap, main) :is(p, li) { color: var(--tg-ink); }
+html body[data-tg] :is(.wrap, main) :is(.muted, .hint, .lede + .muted) { color: var(--tg-muted); }
+html body[data-tg] :is(.wrap, main) a:not(.btn):not(.cta):not(.rel-card) { color: var(--tg-signal); text-decoration: underline; text-underline-offset: .18em; }
+html body[data-tg] :is(.wrap, main) :is(p, li, .muted, .disc, figcaption, td) > a:not(.btn):not(.cta) {
+  display: inline-block; align-content: center; min-height: 44px; min-width: 44px;
+}
+html body[data-tg] :is(.wrap, main) p > :is(b, em, strong) > a { display: inline-block; align-content: center; min-height: 44px; min-width: 44px; }
+html body[data-tg] :is(.wrap, main) :is(a.cta, a.fun-review) { display: inline-flex; align-items: center; min-height: 44px; }
+html body[data-tg] .wrap a.rel-card { min-height: 44px; }
+html body[data-tg] :is(.wrap, main) summary { min-height: 44px; align-content: center; }
+html body[data-tg] :focus-visible { outline: 3px solid var(--tg-signal); outline-offset: 3px; }
+
+/* velden en knoppen */
+html body[data-tg] :is(.wrap, main) label { font-size: 1rem; font-weight: 680; line-height: 1.3; color: var(--tg-ink); }
+html body[data-tg] :is(.wrap, main) :is(input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=color]):not([type=file]):not([type=hidden]), select, textarea) {
+  min-height: 46px; border: 1px solid var(--tg-input); border-radius: 5px; background-color: var(--tg-paper);
+  color: var(--tg-ink); font-size: 1rem; padding: 8px 10px; box-sizing: border-box; max-width: 100%;
+}
+html body[data-tg] :is(.wrap, main) input[type=color] { min-height: 46px; min-width: 46px; }
+html body[data-tg] :is(.wrap, main) input[type=range] { min-height: 44px; accent-color: var(--tg-signal); }
+html body[data-tg] :is(.wrap, main) input[type=file] { min-height: 44px; max-width: 100%; font-size: 1rem; }
+html body[data-tg] :is(.wrap, main) input[type=file]::file-selector-button { min-height: 44px; }
+html body[data-tg] :is(.wrap, main) input:is([type=checkbox], [type=radio]) { width: 20px; height: 20px; min-width: 20px; accent-color: var(--tg-signal); }
+html body[data-tg] :is(.wrap, main) label:has(> input:is([type=checkbox], [type=radio])) { display: flex; align-items: center; gap: 8px; min-height: 44px; }
+html body[data-tg] :is(.wrap, main) input:is([type=checkbox], [type=radio]) + label { display: inline-flex; align-items: center; min-height: 44px; }
+html body[data-tg] :is(.wrap, main) :is(button, .btn, a.btn, .cta, a.cta, .ws-b) {
+  min-height: 44px; min-width: 44px; border-radius: 5px; font-size: 1rem; font-weight: 700; box-sizing: border-box;
+}
+html body[data-tg] :is(.wrap, main) :is(.btn:not(.ghost):not(.sec), .cta, .ws-b.prim) {
+  background: var(--tg-signal); border: 1px solid var(--tg-signal); color: #fff; box-shadow: none;
+}
+html body[data-tg] :is(.wrap, main) :is(.btn.ghost, .btn.sec, .ws-b:not(.prim)) {
+  background: var(--tg-paper); border: 1px solid var(--tg-input); color: var(--tg-ink); box-shadow: none;
+}
+
+/* rekenvlak: invoer links, uitkomst rechts, zonder kaartjes */
+html body[data-tg] .wrap .ws {
+  width: 100%; margin: 0 0 24px; padding: 32px 0 38px; border-bottom: 1px solid var(--tg-rule); font-size: 1rem;
+}
+@media (min-width: 960px) {
+  html body[data-tg] .ws[data-type] .ws-grid { grid-template-columns: minmax(0, 4fr) minmax(0, 6fr); column-gap: clamp(28px, 5vw, 76px); }
+}
+html body[data-tg] .ws .tool { background: none; border: 0; border-radius: 0; padding: 0; margin: 0; box-shadow: none; min-width: 0; }
+html body[data-tg] .ws .ws-res {
+  background: var(--tg-soft); border: 0; border-top: 3px solid var(--tg-signal); border-bottom: 1px solid var(--tg-rule);
+  border-radius: 5px 5px 0 0; box-shadow: none; padding: 16px 18px 20px;
+}
+html body[data-tg] .ws .ws-res::before { content: none; }
+html body[data-tg] .ws .ws-k { color: var(--tg-signal); font-size: 1rem; font-weight: 720; letter-spacing: 0; text-transform: none; }
+html body[data-tg] .ws .ws-k::before { content: none; }
+html body[data-tg] .ws :is(.ws-res .big, .scv-v) { font-family: var(--tg-head); letter-spacing: -.035em; overflow-wrap: anywhere; }
+html body[data-tg] .ws .ws-cmp { background: none; border: 0; border-top: 1px solid var(--tg-rule); border-radius: 0; padding: 18px 0 0; }
+html body[data-tg] .ws .ws-t button { min-height: 44px; min-width: 44px; }
+html body[data-tg] .wrap > .tool {
+  max-width: 50rem; background: var(--tg-soft); border: 0; border-top: 3px solid var(--tg-signal);
+  border-bottom: 1px solid var(--tg-rule); border-radius: 5px 5px 0 0; box-shadow: none; margin: 32px 0 24px;
+}
+html body[data-tg] .tool { min-width: 0; }
+html body[data-tg] .tool table { max-width: 100%; }
+
+/* uitkomstbalk (telefoon): onder het menu */
+html body[data-tg] .tg-readout { display: none; }
+@media screen and (max-width: 760px) {
+  html { scroll-padding-top: 132px; }
+  html body[data-tg] .tg-readout:not([hidden]) {
+    display: flex; justify-content: space-between; align-items: center; gap: 8px 16px;
+    position: sticky; top: var(--nav-h, 56px); z-index: 20; margin: 0 calc(-1 * var(--tg-pad)) 16px; padding: 8px var(--tg-pad) 10px;
+    background: var(--tg-soft); border-top: 3px solid var(--tg-signal); border-bottom: 1px solid var(--tg-rule);
+    font-variant-numeric: tabular-nums;
+  }
+  html body[data-tg] .wrap .ws { padding-top: 0; }
+  html body[data-tg] .tg-readout > div { min-width: 0; }
+  html body[data-tg] .tg-readout p { margin: 0; line-height: 1.2; }
+  html body[data-tg] .tg-readout .label { color: var(--tg-signal); font-weight: 720; }
+  html body[data-tg] .tg-readout .reading { font: 800 2rem/1.05 var(--tg-head); letter-spacing: -.04em; overflow-wrap: anywhere; }
+  html body[data-tg] .tg-readout .reading.is-long { font-size: 1.25rem; letter-spacing: -.01em; }
+  html body[data-tg] .tg-readout .readout-side { text-align: right; max-width: 45%; }
+  html body[data-tg] .tg-readout .readout-side span { display: block; color: var(--tg-muted); font-size: .9375rem; }
+  html body[data-tg] .tg-readout .readout-side strong { display: block; font-size: 1.1rem; overflow-wrap: anywhere; }
+  html body[data-tg] .tg-kop .tg-shell { padding: 4px 0 15px; }
+  html body[data-tg] .tg-kop .bc .bc-nu { display: none; }
+}
+
+/* eigen planners (vernieuwingscheck, proefrit): alleen de kop in de huisstijl */
+html body[data-tg] :is(.rc-hero, .td-hero) { border-bottom: 1px solid var(--tg-rule); }
+html body[data-tg] :is(.rc-hero, .td-hero) h1 { font-size: clamp(2.18rem, 5vw, 3.65rem); line-height: 1.04; letter-spacing: -.045em; }
+html body[data-tg] :is(.rc-hero, .td-hero) .grad { background: none; -webkit-text-fill-color: currentColor; color: var(--tg-signal); }
+
+/* menu en voet: tikdoelen 44px (zelfde als tool.css) */
+@media screen {
+  html body[data-tg] nav.snav :is(a.snav-merk, a.snav-cta, a.snav-cta2, button.snav-menu) { min-height: 44px; align-content: center; }
+  html body[data-tg] nav.snav.open .snav-links a, html body[data-tg] nav.snav .snav-meer-lijst a { min-height: 44px; display: flex; align-items: center; }
+  html body[data-tg] footer a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; }
+  @media (min-width: 1051px) {
+    html body[data-tg] nav.snav .snav-links a, html body[data-tg] nav.snav .snav-meer > button { min-height: 44px; display: inline-flex; align-items: center; }
+  }
+}
+@media print { html body[data-tg] .tg-readout { display: none !important; } html body[data-tg] .tg-kop { background: #fff; border: 0; } }
+html body[data-tg] .nlbox :is(input:not([type=hidden]), button) { min-height: 44px !important; }
+/* tikdoelen: voorbeeldkaarten, kennisbanklinks en vinkjes */
+html body[data-tg] :is(.wrap, main) a:is(.cs-naam, .cs-try, .cs-lees, .cs-deal), html body[data-tg] :is(.kb-klein, .rc-cta) a {
+  display: inline-flex; align-items: center; min-height: 44px; min-width: 44px;
+}
+html body[data-tg] :is(.wrap, main) label:has(> input:is([type=checkbox], [type=radio])) { min-width: 44px; }
