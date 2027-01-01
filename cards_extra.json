@@ -2627,13 +2627,6 @@
   "best": "Shopify stores with genuine repeat business that want a loyalty programme priced on the orders it influences rather than on total volume."
  },
  "Evey Events": {
-  "flags": [
-   [
-    "🆓",
-    "Free tier",
-    "free_tier"
-   ]
-  ],
   "price": "$19",
   "price_note": "Growth · Growth $19 a month plus $0.75 per ticket",
   "verified": "2026-11-26",
@@ -10753,6 +10746,10 @@
   "price_note": "Starter · Starter billed monthly, for one business or a few clients",
   "verified": "2026-12-03",
   "catch": "Usage and add-on fees come on top of the plan.",
+  "coupon": {
+   "code": "",
+   "label": "via our link: 50% off your first 3 monthly payments on every plan"
+  },
   "best": "Marketing agencies and consultants who manage several clients and want CRM, funnels, texting, email and automation in one white-label platform."
  },
  "Upwork": {
