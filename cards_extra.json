@@ -6855,7 +6855,7 @@
   ],
   "price": "$19",
   "price_note": "from · per month equivalent, billed yearly",
-  "verified": "2026-11-26",
+  "verified": "2027-01-01",
   "catch": "The conversational-survey UX is the draw, but response limits on lower tiers and the 'contact sales' wall on advanced features (API, higher volume) make budgeting fiddly, and there's no true monthly billing.",
   "best": "Teams that want engaging, conversational surveys and NPS with a polished respondent experience."
  },
@@ -12119,7 +12119,7 @@
   ],
   "price": "$9.99",
   "price_note": "Unlimited · per month, Unlimited $9.99 / month with a 7 day free trial on the Shopify App…",
-  "verified": "2026-11-24",
+  "verified": "2026-12-30",
   "catch": "Shopify app that sends tracking numbers to PayPal and Stripe and adds a tracking page; paid plans from $9.99 a month.",
   "best": "Shopify stores that take PayPal or Stripe payments and want tracking numbers pushed to the payment account without copy pasting."
  },
@@ -12832,5 +12832,16 @@
   "verified": "2027-01-01",
   "catch": "We did not run an experiment.",
   "best": "Shopify stores with enough visitors to test themes, pages or prices that want popups in the same app."
+ },
+ "GhostShield VPN": {
+  "price": "$6.99",
+  "price_note": "Monthly · per month, month to month, up to 10 devices",
+  "verified": "2027-01-01",
+  "catch": "We did not test GhostShield, so we cannot say how fast or stable it is.",
+  "coupon": {
+   "code": "",
+   "label": "via our link: 20% off the first year of the 1 year plan"
+  },
+  "best": "Households that want one VPN on up to 10 devices at a low yearly price and do not mind a young service."
  }
 }
