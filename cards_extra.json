@@ -3530,7 +3530,7 @@
   "price_note": "from · per month at 500 contacts",
   "verified": "2027-01-02",
   "catch": "Pricing feels a touch high for what you get, and the Standard plan's hard caps on automations and landing pages push growing teams to upgrade sooner than expected.",
-  "best": "Small businesses and nonprofits who want a simple email tool, with chat and email support on every plan and phone support from Premium."
+  "best": "Small businesses and nonprofits who want a simple email tool, with chat and email support from Standard up and phone support from Premium."
  },
  "IDrive": {
   "flags": [
@@ -5752,7 +5752,7 @@
   ],
   "price": "$49",
   "price_note": "Email Volume… · per user per month billed annually, by active contacts",
-  "verified": "2026-12-30",
+  "verified": "2027-01-02",
   "catch": "The $89 is the Multichannel track on annual billing, and it does include LinkedIn, calls, SMS and WhatsApp: $99 month to month.",
   "best": "Sales teams running structured multichannel outbound (email + LinkedIn + calls) who want sequences, warmup and a B2B database in one platform."
  },
@@ -9552,7 +9552,7 @@
   ],
   "price": "$9",
   "price_note": "Standard · per month billed monthly at the lowest subscriber step, excluding VAT",
-  "verified": "2026-12-13",
+  "verified": "2027-01-02",
   "catch": "Free covers 2,500 subscribers, but the paid prices on the cards are for 500; slide to your real list size before you compare.",
   "best": "Small businesses, shops and creators with lists up to a few thousand subscribers who want newsletters, automation, forms and SMS at a low price."
  },
@@ -9892,7 +9892,7 @@
  "EliteCart": {
   "price": "$29.99",
   "price_note": "Essentials · per month, billed every 30 days through Shopify in USD",
-  "verified": "2026-12-05",
+  "verified": "2027-01-02",
   "catch": "No free plan; the price climbs with orders, up to $199.99 on Essentials.",
   "best": "Shopify stores that want a designed cart drawer with one-click add-ons, a reward bar and in-cart upsells."
  },
