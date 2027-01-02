@@ -3530,7 +3530,7 @@
   "price_note": "from · per month at 500 contacts",
   "verified": "2027-01-02",
   "catch": "Pricing feels a touch high for what you get, and the Standard plan's hard caps on automations and landing pages push growing teams to upgrade sooner than expected.",
-  "best": "Small businesses and nonprofits who want a simple, reliable email tool with strong deliverability and a real marketing advisor included on every paid plan."
+  "best": "Small businesses and nonprofits who want a simple email tool, with chat and email support on every plan and phone support from Premium."
  },
  "IDrive": {
   "flags": [
@@ -12847,12 +12847,5 @@
    "label": "via our link: 20% off the first year of the 1 year plan"
   },
   "best": "Households that want one VPN on up to 10 devices at a low yearly price and do not mind a young service."
- },
- "Order Up": {
-  "price": "$39",
-  "price_note": "Basic · per month on the Shopify App Store listing, up to 2,500 orders a month…",
-  "verified": "2027-01-02",
-  "catch": "Upsell and order editing app; a paid plan is needed before you can create a first offer.",
-  "best": "Shopify stores that want offers before and after checkout in one app and can work with a developer based in Brazil."
  }
 }
