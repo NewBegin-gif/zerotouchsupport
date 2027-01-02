@@ -3519,9 +3519,16 @@
   "best": "Agencies and brands that want deep social analytics, reporting and competitor benchmarking alongside scheduling, especially Instagram-first teams."
  },
  "iContact": {
+  "flags": [
+   [
+    "🧮",
+    "Usage-metered",
+    "usage_metered"
+   ]
+  ],
   "price": "$9",
   "price_note": "from · per month at 500 contacts",
-  "verified": "2026-12-28",
+  "verified": "2027-01-02",
   "catch": "Pricing feels a touch high for what you get, and the Standard plan's hard caps on automations and landing pages push growing teams to upgrade sooner than expected.",
   "best": "Small businesses and nonprofits who want a simple, reliable email tool with strong deliverability and a real marketing advisor included on every paid plan."
  },
@@ -12447,8 +12454,8 @@
    ]
   ],
   "price": "$19.99",
-  "price_note": "Growth · per month billed monthly on insider-club.app/pricing, read 17 December…",
-  "verified": "2026-12-17",
+  "price_note": "Growth · per month billed monthly on insider-club.app/pricing, read 2 January…",
+  "verified": "2027-01-02",
   "catch": "Forum app for Shopify stores, free to start; Growth at $19.99 a month adds photos, polls and roles.",
   "best": "Shopify store owners who want a customer forum on a page of their own store, with categories and a login through the store account."
  },
@@ -12656,19 +12663,26 @@
   "best": "Shopify stores that change prices or run sales across many variants and want a quick rollback if a change goes wrong."
  },
  "Calcurates": {
-  "verified": "2026-12-26",
+  "flags": [
+   [
+    "🧮",
+    "Usage-metered",
+    "usage_metered"
+   ]
+  ],
+  "verified": "2027-01-02",
   "catch": "Shopify shipping rate calculator: weight and postcode tables or live carrier rates; from $0.02 per rate shown.",
   "best": "Shopify stores with heavy, large or mixed products that need shipping rates by weight, size or postcode, or live carrier rates."
  },
  "Happy Birthday Discounts": {
   "price": "$10",
-  "price_note": "Base · per month on the Shopify App Store listing, read 26 December 2026",
-  "verified": "2026-12-26",
+  "price_note": "Base · per month on the Shopify App Store listing, read 2 January 2027",
+  "verified": "2027-01-02",
   "catch": "Shopify app that collects birthdays and sends a birthday email with a discount code; from $10 a month with a 28 day free trial.",
   "best": "Small Shopify stores that want an automated birthday email with a discount code and are happy to start a 28 day trial to see it."
  },
  "Hagl": {
-  "verified": "2026-12-27",
+  "verified": "2027-01-02",
   "catch": "Shopify app that adds a Make an Offer button with counter offers above a hidden minimum price; no monthly fee, 1% of each sale.",
   "best": "Shopify stores with higher prices or one off items, where shoppers already ask for a deal and you would rather counter than send one coupon to everyone."
  },
@@ -12833,5 +12847,12 @@
    "label": "via our link: 20% off the first year of the 1 year plan"
   },
   "best": "Households that want one VPN on up to 10 devices at a low yearly price and do not mind a young service."
+ },
+ "Order Up": {
+  "price": "$39",
+  "price_note": "Basic · per month on the Shopify App Store listing, up to 2,500 orders a month…",
+  "verified": "2027-01-02",
+  "catch": "Upsell and order editing app; a paid plan is needed before you can create a first offer.",
+  "best": "Shopify stores that want offers before and after checkout in one app and can work with a developer based in Brazil."
  }
 }
